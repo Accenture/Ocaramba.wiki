@@ -23,7 +23,7 @@ Test Framework was designed in Objectivity to propose common way how people shou
 *     Logging (including selenium events)
 *     Ready for parallel tests execution
 
-Projects examples of using Test Framework :
+Projects examples of using Test Framework:
 
 *     Objectivity.Test.Automation.Features for Specflow
 *     Objectivity.Test.Automation.MsTests for MSTest
