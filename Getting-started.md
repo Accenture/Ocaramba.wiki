@@ -1,15 +1,5 @@
 
-To get started using **Objectivity Test Framework** you can use one of example subprojects and modify it according to your needs (1) or create new class library project in Visual Studio and install Objectivity.Test.Automation.Common as nuget package (2).
-
-### 1. Change one of example project
-
-*     Objectivity.Test.Automation.Features for Specflow
-*     Objectivity.Test.Automation.MsTests for MSTest
-*     Objectivity.Test.Automation.NunitTests for NUnit
-
-You can also replace framework Objectivity.Test.Automation.Common source code by removing it from solution in Visual Studio and installing as a nuget package, instruction how to do that you can find in (2.2).
-
-### 2. Create project in Visual Studio 
+To get started using **Objectivity Test Framework** create new class library project in Visual Studio and install Objectivity.Test.Automation.Common as nuget package:
 
 2.1  Create a new class library project in Visual Studio
 
@@ -25,6 +15,7 @@ PM> Install-Package Selenium.WebDriver
 PM> Install-Package NLog 
 PM> Install-Package Objectivity.Test.Automation.Common
 ```
+
 2.3 Add to your project _App.config_ file by selecting in Visual Studio _Add>New Item>Application Configuration File_
 ```
 <?xml version="1.0" encoding="utf-8"?>
