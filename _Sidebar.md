@@ -9,3 +9,4 @@
 * [Performance measures](Performance measures)
 * [DataDriven tests](DataDriven tests)
 * [Screen shots: full desktop, selenium](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium)
+* [Logging (including selenium events)](Logging (including selenium events))
