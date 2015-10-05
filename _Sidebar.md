@@ -2,3 +2,4 @@
 * [Getting started](Getting started)
   * [Change of example project](https://github.com/ObjectivityBSS/Test.Automation/wiki/Getting%20started#1-change-one-of-example-project)
   * [Create project in Visual Studio](https://github.com/ObjectivityBSS/Test.Automation/wiki/Getting%20started#2-create-project-in-visual-studio)
+* [Webdriver Extends](Webdriver Extends)
