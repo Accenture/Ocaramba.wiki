@@ -21,6 +21,7 @@ Test Framework was designed in Objectivity to propose common way how people shou
 *     DataDriven for NUnit and MSTest with examples
 *     Possibility to take full desktop screen shot
 *     Logging (including selenium events)
+*     Ready for parallel tests execution
 
 #### Where to start?
 -------------
