@@ -1,4 +1,4 @@
-# Objectivity Test.Automation
+## Objectivity.Test.Automation.Common
 
 Framework to automate tests using **Selenium WebDriver**
 
