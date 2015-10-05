@@ -8,3 +8,4 @@
 * [Verify along with Assert](Verify along with Assert)
 * [Performance measures](Performance measures)
 * [DataDriven tests](DataDriven tests)
+* [Screen shots: full desktop, selenium](Screen shots: full desktop, selenium)
