@@ -5,3 +5,4 @@
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Interact with kendo controls](Interact with kendo controls)
+* [Verify along with Assert](Verify along with Assert)
