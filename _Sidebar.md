@@ -4,3 +4,4 @@
   * [Create project in Visual Studio](https://github.com/ObjectivityBSS/Test.Automation/wiki/Getting%20started#2-create-project-in-visual-studio)
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
+* [Interact with kendo controls](Interact with kendo controls)
