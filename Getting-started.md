@@ -16,7 +16,7 @@ PM> Install-Package NLog
 PM> Install-Package Objectivity.Test.Automation.Common
 ```
 
-2.3 Edit _App.config_ added from Objectivity.Test.Automation.Common nuget package
+2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
