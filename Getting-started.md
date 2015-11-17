@@ -16,7 +16,7 @@ PM> Install-Package NLog
 PM> Install-Package Objectivity.Test.Automation.Common
 ```
 
-2.3 Add to your project _App.config_ file by selecting in Visual Studio _Add>New Item>Application Configuration File_
+2.3 Edit _App.config_ added from Objectivity.Test.Automation.Common nuget package
 ```
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
