@@ -24,22 +24,24 @@ PM> Install-Package Objectivity.Test.Automation.Common
   </configSections>
   <appSettings>
     <!--mandatory keys-->
-    <add key="protocol" value="http" />
-    <add key="host" value="msdn.microsoft.com" />
-    <add key="url" value="/en-gb/default.aspx" />
+    <add key="protocol" value="https" />
+    <add key="host" value="github.com" />
+    <add key="url" value="/ObjectivityBSS/Test.Automation" />
     <!--<add key="browser" value="Chrome" />-->
     <!--<add key="browser" value="InternetExplorer" />-->
+    <!--<add key="browser" value="Firefox" />-->
     <add key="browser" value="Firefox" />
     <add key="longTimeout" value="30" />
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
     <add key="username" value="null" />
     <add key="password" value="null" />
-    <add key="TestFolder" value="TestFolder"/>
     <add key="FullDesktopScreenShotEnabled" value="true"/>
     <add key="SeleniumScreenShotEnabled" value="true"/>
+    <add key="TestFolder" value="TestResults"/>
+    <add key="UseCurrentDirectory" value="true"/>
+    <add key="DownloadFolder" value="Results"/>
     <add key="GetPageSourceEnabled" value="true"/>
-    <add key="DataDrivenFile" value="DataDriven\DataDriven.xml" />
   </appSettings>
   <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -52,8 +54,9 @@ PM> Install-Package Objectivity.Test.Automation.Common
       <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${logger}|${message}"/>
     </targets>
     <rules>
-      <logger name="*" minlevel="Trace" writeTo="logfile" />
-      <logger name="*" minlevel="Debug" writeTo="console" />
+      <logger name="TEST" minlevel="Trace" writeTo="logfile" />
+      <logger name="TEST" minlevel="Debug" writeTo="console" />
+      <logger name="DRIVER" minlevel="Trace" writeTo="logfile" />
     </rules>
   </nlog>
 </configuration>
