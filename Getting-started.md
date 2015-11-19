@@ -15,7 +15,7 @@ PM> Install-Package Objectivity.Test.Automation.Common
 ```
 
 2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
   <configSections>
