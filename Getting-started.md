@@ -5,14 +5,12 @@ To get started using **Objectivity Test Framework** create new class library pro
 
 2.2 Install all necessary libraries including unit tests, Objectivity.Test.Automation.Common and any **Selenium WebDriver**. 
 
-In this tutorial we will install [NUnit](https://www.nuget.org/packages/NUnit/2.6.4), [NUnitTestAdapter](https://www.nuget.org/packages/NUnitTestAdapter/), [Selenium WebDriver](https://www.nuget.org/packages/Selenium.WebDriver/), [NLog](https://www.nuget.org/packages/NLog/) for logging and [Objectivity.Test.Automation.Common](https://www.nuget.org/packages/Objectivity.Test.Automation.Common/).
+In this tutorial we will install [NUnit](https://www.nuget.org/packages/NUnit/2.6.4), [NUnitTestAdapter](https://www.nuget.org/packages/NUnitTestAdapter/) and [Objectivity.Test.Automation.Common](https://www.nuget.org/packages/Objectivity.Test.Automation.Common/).
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 
 ```
 PM> Install-Package NUnit -Version 2.6.4
 PM> Install-Package NUnitTestAdapter
-PM> Install-Package Selenium.WebDriver
-PM> Install-Package NLog 
 PM> Install-Package Objectivity.Test.Automation.Common
 ```
 
