@@ -1,6 +1,6 @@
-Objectivity.Test.Automation.Common.NUnit
-Objectivity.Test.Automation.Common.Features
-Objectivity.Test.Automation.Common.MsTest
+* **Objectivity.Test.Automation.Common.NUnit**
+* **Objectivity.Test.Automation.Common.Features**
+* **Objectivity.Test.Automation.Common.MsTest**
 
 Framework to automate tests using **Selenium WebDriver**
 
