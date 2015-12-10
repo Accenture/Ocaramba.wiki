@@ -1,4 +1,6 @@
-## Objectivity.Test.Automation.Common
+Objectivity.Test.Automation.Common.NUnit
+Objectivity.Test.Automation.Common.Features
+Objectivity.Test.Automation.Common.MsTest
 
 Framework to automate tests using **Selenium WebDriver**
 
@@ -26,9 +28,9 @@ Test Framework was designed in Objectivity to propose common way how people shou
 
 Projects examples of using Test Framework:
 
-*     Objectivity.Test.Automation.Features for Specflow
-*     Objectivity.Test.Automation.MsTests for MSTest
-*     Objectivity.Test.Automation.NunitTests for NUnit
+*     Objectivity.Test.Automation.Tests.Features for Specflow
+*     Objectivity.Test.Automation.Tests.MsTests for MSTest
+*     Objectivity.Test.Automation.Tests.NUnit for NUnit
 
 #### Where to start?
 -------------
