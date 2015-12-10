@@ -9,9 +9,7 @@ In this tutorial we will install [NUnit](https://www.nuget.org/packages/NUnit/2.
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 
 ```
-PM> Install-Package NUnit -Version 2.6.4
-PM> Install-Package NUnitTestAdapter
-PM> Install-Package Objectivity.Test.Automation.Common
+PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
 
 2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
