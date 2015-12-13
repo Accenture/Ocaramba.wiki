@@ -13,7 +13,7 @@ Test Framework was designed in Objectivity to propose common way how people shou
 *     Written entirely in C#
 *     Contains example projects how to use it
 *     Allows to use Chrome, Firefox or Internet Explorer
-*     Extends Webdriver by additional methods like JavaScriptClick, WaitForAjax, WaitUntilElementIsNoLongerFound, etc.
+*     Extends Webdriver by additional methods like JavaScriptClick, WaitForAjax, etc.
 *     Automatically waits when locating element for specified time and conditions
 *     Page Object Pattern
 *     More common locators, e.g: "//*[@title='{0}' and @ms.title='{1}']"
@@ -31,6 +31,7 @@ Projects examples of using Test Framework:
 *     Objectivity.Test.Automation.Tests.Features for Specflow
 *     Objectivity.Test.Automation.Tests.MsTests for MSTest
 *     Objectivity.Test.Automation.Tests.NUnit for NUnit
+*     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 
 #### Where to start?
 -------------
