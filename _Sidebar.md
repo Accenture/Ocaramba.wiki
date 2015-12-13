@@ -1,6 +1,6 @@
 * [Home](Home)
 * [[Getting started]]
-   *[Description of App.config file]
+   * [Description of App.config file]
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Interact with kendo controls](Interact with kendo controls)
