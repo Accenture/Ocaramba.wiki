@@ -62,7 +62,8 @@ PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 </configuration>
 ```
 
-3. If you want to use our framework with MsTest
+
+3.  If you want to use our framework with MsTest
 
   3.1. Create a new unit test project in Visual Studio
 
