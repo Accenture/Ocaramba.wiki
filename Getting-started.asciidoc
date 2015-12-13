@@ -1,0 +1,26 @@
+1. To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
+ * Objectivity.Test.Automation.Common.NUnit
+ * Objectivity.Test.Automation.Common.Features
+ * Objectivity.Test.Automation.Common.MsTest 
+
+2. If you want to use our framework with NUnit
+
+  * 2.1. Create a new class library project in Visual Studio
+
+  * 2.2. Install Objectivity.Test.Automation.Common.NUnit package. 
+You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
+```
+PM> Install-Package Objectivity.Test.Automation.Common.NUnit
+```
+  * 2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
+
+3. If you want to use our framework with MsTest
+
+  * 3.1. Create a new unit test project in Visual Studio
+
+  * 3.2. Install Objectivity.Test.Automation.Common.MSTest package. 
+You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
+```
+PM> Install-Package Objectivity.Test.Automation.Common.MSTest
+```
+   * 3.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
