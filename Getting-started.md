@@ -1,18 +1,20 @@
+1. To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
+ * Objectivity.Test.Automation.Common.NUnit
+ * Objectivity.Test.Automation.Common.Features
+ * Objectivity.Test.Automation.Common.MsTest 
 
-To get started using **Objectivity Test Framework** create new class library project in Visual Studio and install Objectivity.Test.Automation.Common as nuget package:
+2. If you want to use our framework with NUnit
 
-2.1  Create a new class library project in Visual Studio
+  2.1. Create a new class library project in Visual Studio
 
-2.2 Install all necessary libraries including unit tests, Objectivity.Test.Automation.Common and any **Selenium WebDriver**. 
-
-In this tutorial we will install [NUnit](https://www.nuget.org/packages/NUnit/2.6.4), [NUnitTestAdapter](https://www.nuget.org/packages/NUnitTestAdapter/) and [Objectivity.Test.Automation.Common](https://www.nuget.org/packages/Objectivity.Test.Automation.Common/).
+  2.2. Install Objectivity.Test.Automation.Common.NUnit package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
 
-2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
+   2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -59,3 +61,16 @@ PM> Install-Package Objectivity.Test.Automation.Common.NUnit
   </nlog>
 </configuration>
 ```
+
+3. If you want to use our framework with MsTest
+
+  3.1. Create a new unit test project in Visual Studio
+
+  3.2. Install Objectivity.Test.Automation.Common.MSTest package. 
+You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
+
+```
+PM> Install-Package Objectivity.Test.Automation.Common.MSTest
+```
+
+   3.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
