@@ -1,6 +1,8 @@
 * [Home](Home)
 * [[Getting started]]
    * [App.config file](Description of App.config file)
+   * [First test](First test)
+   * [Page Object class](Page Object class)
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Interact with kendo controls](Interact with kendo controls)
