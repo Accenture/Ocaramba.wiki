@@ -16,7 +16,9 @@ PM> Install-Package Objectivity.Test.Automation.Common.NUnit
  
   * 2.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
 
- * 2.5 Create your first test class inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase]
+ * 2.5 Create your https://github.com/ObjectivityBSS/Test.Automation/wiki/First%20test[first test class] inherits 
+https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase]
+
 3. If you want to use our framework with MsTest
 
   * 3.1. Create a new unit test project in Visual Studio
