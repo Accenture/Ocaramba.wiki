@@ -9,27 +9,34 @@
   </configSections>
   <appSettings>
     <!--mandatory keys-->
-    <add key="protocol" value="https" />
-    <add key="host" value="github.com" />
-    <add key="url" value="/ObjectivityBSS/Test.Automation" />
+    <add key="protocol" value="http" />
+    <add key="host" value="the-internet.herokuapp.com" />
+    <add key="url" value="" />
     <!--<add key="browser" value="Chrome" />-->
     <!--<add key="browser" value="InternetExplorer" />-->
+    <!--<add key="browser" value="Firefox" />-->
+    <!--<add key="browser" value="FirefoxPortable" />-->
     <add key="browser" value="Firefox" />
-	<!--Timeouts-->
+    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />   
+    <!--<add key="proxy" value="127.0.0.1:9999" />-->
+    <!--Timeouts-->
     <add key="longTimeout" value="30" />
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
-	<!--User credentials-->
-    <add key="username" value="null" />
-    <add key="password" value="null" />
-	 <!--Downloading files-->
-	<add key="UseCurrentDirectory" value="true"/>
-    <add key="DownloadFolder" value="Results"/>
-	<!--Screenshots and logging-->
+    <!--User credentials-->
+    <add key="username" value="admin" />
+    <add key="password" value="admin" />
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="true"/>
+    <add key="DownloadFolder" value="\TestOutput"/>
+    <add key="ScreenShotFolder" value="\TestOutput"/>
+    <add key="PageSourceFolder" value="\TestOutput"/>
+    <!--Screenshots and logging-->
     <add key="FullDesktopScreenShotEnabled" value="true"/>
     <add key="SeleniumScreenShotEnabled" value="true"/>
-    <add key="TestFolder" value="TestResults"/>
     <add key="GetPageSourceEnabled" value="true"/>
+    <!--DataDrivenFile-->
+    <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
   </appSettings>
   <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -38,8 +45,8 @@
       throwExceptions="false"
       internalLogLevel="Off" internalLogFile="c:\temp\nlog-internal.log" >
     <targets>
-      <target name="logfile" xsi:type="File" fileName="file.log" layout="${longdate}|${level}|${logger}|${message}" />
-      <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${logger}|${message}"/>
+      <target name="logfile" xsi:type="File" fileName="${basedir}\Test.log" layout="${longdate}|${level}|${callsite}|${message}" />
+      <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${callsite}|${message}"/>
     </targets>
     <rules>
       <logger name="*" minlevel="Trace" writeTo="logfile" />
