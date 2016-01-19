@@ -14,7 +14,7 @@ PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
   * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
  
-  * 2.4 Create your first Page Object Pattern class inherits ProjectPageBase 
+  * 2.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits ProjectPageBase 
 3. If you want to use our framework with MsTest
 
   * 3.1. Create a new unit test project in Visual Studio
