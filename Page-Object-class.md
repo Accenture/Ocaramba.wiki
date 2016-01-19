@@ -24,10 +24,18 @@
             return this;
         }
         
-        public DownloadPage GoToFileDownloader()
+        public InternetPage OpenHomePageWithUserCredentials()
         {
-            this.Driver.GetElement(this.linkLocator.Evaluate("download")).Click();
-            return new DownloadPage(this.DriverContext);
+            var url = this.GetUrlValueWithUserCredentials();
+            this.Driver.NavigateTo(new Uri(url));
+            Logger.Info(CultureInfo.CurrentCulture, "Opening page {0}", url);
+            return this;
+        }
+        
+        public BasicAuthPage GoToBasicAuthPage()
+        {
+            this.Driver.GetElement(this.linkLocator.Evaluate("basic_auth")).Click();
+            return new BasicAuthPage(this.DriverContext);
         }
    }
 
