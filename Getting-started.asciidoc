@@ -12,7 +12,7 @@ You can do this by selecting the packages via the _Tools>NuGet Package Manager>M
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
-  * 2.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
+  * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
 
 3. If you want to use our framework with MsTest
 
@@ -23,4 +23,4 @@ You can do this by selecting the packages via the _Tools>NuGet Package Manager>M
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.MSTest
 ```
-   * 3.3 Edit _App.config_ added from _Objectivity.Test.Automation.Common_ nuget package
+   * 3.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
