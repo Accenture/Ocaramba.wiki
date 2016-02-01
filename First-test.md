@@ -1,4 +1,18 @@
 ```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+{
+    using System.Collections.Generic;
+
+    using global::NUnit.Framework;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
+    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+
+    [TestFixture]
+    [Parallelizable(ParallelScope.Fixtures)]
+    public class HerokuappTestsNUnit : ProjectTestBase
+    {
     [TestFixture]
     public class HerokuappTestsNUnit : ProjectTestBase
     {
@@ -17,4 +31,5 @@
                     basicAuthPage.GetCongratulationsInfo));
         }
     }
+}
 ```
