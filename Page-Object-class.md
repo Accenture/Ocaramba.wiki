@@ -1,4 +1,15 @@
 ```csharp
+namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
+{
+    using System;
+    using System.Globalization;
+
+    using NLog;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Common.Extensions;
+    using Objectivity.Test.Automation.Common.Types;
+    using Objectivity.Test.Automation.Tests.PageObjects;
  public class InternetPage : ProjectPageBase
     {
         private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
@@ -38,5 +49,5 @@
             return new BasicAuthPage(this.DriverContext);
         }
    }
-
+}
 ```
