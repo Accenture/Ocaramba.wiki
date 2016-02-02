@@ -6,6 +6,8 @@ Framework to automate tests using **Selenium WebDriver**
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
+Project API documenation can be found here: http://objectivitybss.github.io/Test.Automation
+
 ### It provides following features:
 
 *     Possibility to Use MSTest or NUnit framework
