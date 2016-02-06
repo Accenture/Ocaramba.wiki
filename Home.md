@@ -1,10 +1,10 @@
-Framework to automate tests using **Selenium WebDriver**
+Objectivity.Test.Automation.Common framework to automate tests using **Selenium WebDriver**
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
 Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
 
-### Following nuget packages are available for installing
+### Following nuget packages are available for installing from nuget.org
 
 * **Objectivity.Test.Automation.Common.NUnit**
 * **Objectivity.Test.Automation.Common.Features**
@@ -13,7 +13,7 @@ Project API documentation can be found here: http://objectivitybss.github.io/Tes
 
 ### It provides following features:
 
-*     Possibility to Use MSTest or NUnit framework
+*     Possibility to use MSTest or NUnit framework
 *     Specflow ready
 *     Written entirely in C#
 *     Contains example projects how to use it
@@ -21,21 +21,24 @@ Project API documentation can be found here: http://objectivitybss.github.io/Tes
 *     Extends Webdriver by additional methods like JavaScriptClick, WaitForAjax, etc.
 *     Automatically waits when locating element for specified time and conditions
 *     Page Object Pattern
-*     More common locators, e.g: "//*[@title='{0}' and @ms.title='{1}']"
+*     More common locators, e.g: ```"//*[@title='{0}' and @ms.title='{1}']"```
 *     Several methods to interact with kendo controls
-*     Verify along with Assert
+*     Verify - asserts without stop tests
 *     Measures average and 90 Percentile action times
 *     DataDriven for NUnit and MSTest with examples
 *     Possibility to take full desktop screen shot
 *     Logging (including selenium events)
 *     Files downloading (Firefox, Chrome)
 *     Ready for parallel tests execution
+*     Possibility to send SQL or MDX queries
+*     Possibility of debugging framework installed from nuget package, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Debugging-Test.Automation-framework).
 
 Projects examples of using Test Framework:
 
 *     Objectivity.Test.Automation.Tests.Features for Specflow
 *     Objectivity.Test.Automation.Tests.MsTests for MSTest
 *     Objectivity.Test.Automation.Tests.NUnit for NUnit
+*     Objectivity.Test.Automation.Tests.xUNITfor xUNIT
 *     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 
 #### Where to start?
