@@ -1,32 +1,35 @@
-1. To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
+To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
+
  * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/[Objectivity.Test.Automation.Common.NUnit]
  * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/[Objectivity.Test.Automation.Common.MSTest]
  * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/[Objectivity.Test.Automation.Common.Features]
  * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUNIT/[Objectivity.Test.Automation.Common.xUNIT]
 
-2. If you want to use our framework with NUnit
+In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
-  * 2.1. Create a new class library project in Visual Studio
+1. If you want to use our framework with NUnit
 
-  * 2.2. Install Objectivity.Test.Automation.Common.NUnit package. 
+  * 1.1. Create a new class library project in Visual Studio
+
+  * 1.2. Install Objectivity.Test.Automation.Common.NUnit package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
-  * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
+  * 1.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
  
-  * 2.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
+  * 1.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
 
- * 2.5 Create your https://github.com/ObjectivityBSS/Test.Automation/wiki/First%20test[first test class] inherits 
-https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase]
+ * 1.5 Create your https://github.com/ObjectivityBSS/Test.Automation/wiki/First%20test[first test class] inherits 
+https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase].To run NUnit tests from Visual Studio remember to install NUnit TestAdapter.
 
-3. If you want to use our framework with MsTest
+2. If you want to use our framework with MsTest
 
-  * 3.1. Create a new unit test project in Visual Studio
+  * 2.1. Create a new unit test project in Visual Studio
 
-  * 3.2. Install Objectivity.Test.Automation.Common.MSTest package. 
+  * 2.2. Install Objectivity.Test.Automation.Common.MSTest package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.MSTest
 ```
-   * 3.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
+   * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
