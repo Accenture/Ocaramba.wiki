@@ -14,4 +14,4 @@
 * [Downloading files](Downloading files)
 * [Helpers](Helpers)
 * [Parallel tests execution](Parallel tests execution)
-* [Debugging-Test.Automation-framework](Debugging-Test.Automation-framework)
+* [Debugging Test.Automation framework](Debugging-Test.Automation-framework)
