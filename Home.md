@@ -38,7 +38,7 @@ Projects examples of using Test Framework:
 *     Objectivity.Test.Automation.Tests.Features for Specflow
 *     Objectivity.Test.Automation.Tests.MsTests for MSTest
 *     Objectivity.Test.Automation.Tests.NUnit for NUnit
-*     Objectivity.Test.Automation.Tests.xUNITfor xUNIT
+*     Objectivity.Test.Automation.Tests.xUNIT for xUNIT
 *     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 
 #### Where to start?
