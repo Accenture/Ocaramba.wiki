@@ -1,12 +1,15 @@
-* **Objectivity.Test.Automation.Common.NUnit**
-* **Objectivity.Test.Automation.Common.Features**
-* **Objectivity.Test.Automation.Common.MsTest**
-
 Framework to automate tests using **Selenium WebDriver**
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
 Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
+
+### Following nuget packages are available for installing
+
+* **Objectivity.Test.Automation.Common.NUnit**
+* **Objectivity.Test.Automation.Common.Features**
+* **Objectivity.Test.Automation.Common.MsTest**
+* **Objectivity.Test.Automation.Common.xUNIT**
 
 ### It provides following features:
 
