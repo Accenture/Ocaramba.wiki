@@ -21,10 +21,27 @@ Just add xml file with test data to your MSTest project e.g:
 ```
 and set tests to use that file e.g:
 ```csharp
- [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.xml"),
-           DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML",
-           "|DataDirectory|\\DDT.xml", "credential",
-           DataAccessMethod.Sequential), TestMethod]
+namespace Objectivity.Test.Automation.Tests.MsTest.Tests
+{
+    using System;
+    using System.Diagnostics.CodeAnalysis;
+
+    using Microsoft.VisualStudio.TestTools.UnitTesting;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Common.Extensions;
+    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+
+    /// <summary>
+    /// Tests to verify checkboxes tick and Untick.
+    /// </summary>
+    [TestClass]
+    public class HerokuappTestsMsTest : ProjectTestBase
+    {
+        [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.xml"),
+        DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML",
+        "|DataDirectory|\\DDT.xml", "credential",
+         DataAccessMethod.Sequential), TestMethod]
         public void FormAuthenticationPageTest()
         {
             new InternetPage(this.DriverContext).OpenHomePage().GoToFormAuthenticationPage();
@@ -37,5 +54,6 @@ and set tests to use that file e.g:
                 this.DriverContext,
                 () => Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage));
         }
-
+  }
+}
 ```
