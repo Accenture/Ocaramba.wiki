@@ -1,9 +1,84 @@
 ### 2. NUnit unit test framework
 Data driven tests from Xml files are not supported with NUnit by default, 
-but you can use [DataDrivenHelper](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)class methods from our Test.Automation framework to read
+but you can use [DataDrivenHelper](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
+Just add xml file with test data to your NUnit project e.g:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<tests>
+  <credential user="tomsmith" password="SuperSecretPassword!" message="You logged into a secure area!"/>
+  <credential user="wronguser" password="wrongpassword" message="Your username is invalid!"/>
+  <links number="3"/>
+</tests>
+```
+Create a class for relation between data driven tests and xml file with test data e.g:
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+{
+    using System.Collections;
 
+    /// <summary>
+    /// DataDriven methods for NUnit test framework
+    /// </summary>
+    public static class TestData 
+    {
 
+        public static IEnumerable Credentials
+        {
+            get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "credential", new[] { "user", "password" }, "credential"); }
+        }
+
+        public static IEnumerable Links
+        {
+            get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links", new[] { "number" }, "Count_links"); }
+        }
+    }
+}
+```
+and set tests to use test data from xml file e.g:
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+{
+    using System.Collections.Generic;
+
+    using global::NUnit.Framework;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
+    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+
+    [TestFixture]
+    [Parallelizable(ParallelScope.Fixtures)]
+    public class HerokuappTestsNUnit : ProjectTestBase
+    {
+        [Test]
+        [TestCaseSource(typeof(TestData), "Credentials")]
+        public void FormAuthenticationPageTest(IDictionary<string, string> parameters)
+        {
+            new InternetPage(this.DriverContext).OpenHomePage().GoToFormAuthenticationPage();
+
+            var formFormAuthentication = new FormAuthenticationPage(this.DriverContext);
+            formFormAuthentication.EnterUserName(parameters["user"]);
+            formFormAuthentication.EnterPassword(parameters["password"]);
+            formFormAuthentication.LogOn();
+            Verify.That(
+                this.DriverContext,
+                () => Assert.AreEqual(parameters["message"], formFormAuthentication.GetMessage));
+
+        }
+
+        [Test]
+        [TestCaseSource(typeof(TestData), "Links")]
+        public void CountLinksAtShiftingContentTest(IDictionary<string, string> parameters)
+        {
+            new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
+
+            var links = new ShiftingContentPage(this.DriverContext);
+            Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
+        }
+    }
+}
+```
 
 ### 2. MSTest unit test framework
 Data driven tests from Xml files are supported with MSTest by default.
