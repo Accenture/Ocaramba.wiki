@@ -1,4 +1,4 @@
-### 2. NUnit unit test framework
+### 2. NUnit test framework
 Data driven tests from Xml files are not supported with NUnit by default, 
 but you can use [DataDrivenHelper](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
@@ -80,7 +80,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-### 2. MSTest unit test framework
+### 2. MSTest test framework
 Data driven tests from Xml files are supported with MSTest by default.
 Just add xml file with test data to your MSTest project e.g:
 ```xml
