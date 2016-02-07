@@ -84,6 +84,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 ```
 
 Names of test can be set dynamically by the values of test data read from xml file e.g:
+[[images/NUnitDataDrivenTestNames.png]]
 
 ### 2. MSTest test framework
 Data driven tests from Xml files are supported with MSTest by default.
