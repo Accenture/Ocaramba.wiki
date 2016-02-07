@@ -52,6 +52,6 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
             formFormAuthentication.LogOn();
             Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage);
         }
-  }
+    }
 }
 ```
