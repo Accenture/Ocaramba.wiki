@@ -38,7 +38,7 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
     [TestClass]
     public class HerokuappTestsMsTest : ProjectTestBase
     {
-        [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.xml"),
+       [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.xml"),
         DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML",
         "|DataDirectory|\\DDT.xml", "credential",
          DataAccessMethod.Sequential), TestMethod]
@@ -50,9 +50,7 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
             formFormAuthentication.EnterUserName((string)this.TestContext.DataRow["user"]);
             formFormAuthentication.EnterPassword((string)this.TestContext.DataRow["password"]);
             formFormAuthentication.LogOn();
-            Verify.That(
-                this.DriverContext,
-                () => Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage));
+            Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage);
         }
   }
 }
