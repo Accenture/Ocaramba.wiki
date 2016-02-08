@@ -30,7 +30,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
             get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "credential", new[] { "user", "password" }, "credential"); }
         }
 
-        public static IEnumerable Links
+        public static IEnumerable LinksSetTestName
         {
             get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links", new[] { "number" }, "Count_links"); }
         }
@@ -86,7 +86,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
         }
 
         [Test]
-        [TestCaseSource(typeof(TestData), "Links")]
+        [TestCaseSource(typeof(TestData), "LinksSetTestName")]
         public void CountLinksAtShiftingContentTest(IDictionary<string, string> parameters)
         {
             new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
@@ -109,6 +109,29 @@ Where
 Names of test are set dynamically by the values of test data read from xml file e.g:
 
 [[images/NUnitDataDrivenTestNames.png]]
+
+2.4 If you don't need to set test case name use overridden method
+```csharp
+ public static IEnumerable Links
+        {
+            get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links"); }
+        }
+```
+and set test
+```csharp
+        [Test]
+        [TestCaseSource(typeof(TestData), "Links")]
+        public void CountLinksAtShiftingContentTest(IDictionary<string, string> parameters)
+        {
+            new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
+
+            var links = new ShiftingContentPage(this.DriverContext);
+            Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
+        }
+```
+Names of test remain unchanged e.g:
+[[images/NUnitDataDrivenDoNotSetTestName.png]]
+ 
 
 ### 2. MSTest test framework
 Data driven tests from Xml files are supported with MSTest by default.
