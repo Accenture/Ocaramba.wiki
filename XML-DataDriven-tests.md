@@ -45,7 +45,7 @@ from its definitions:
 ```csharp
 DataDrivenHelper.ReadDataDriveFile(string folder, string testData, string[] diffParam, [Optional] string testName);
 ```
-*folder* - Full path to folder with DataDriveFile
+*folder* - Full path to XML DataDriveFile file
 
 *testData* - Name of the child element in xml file
 
