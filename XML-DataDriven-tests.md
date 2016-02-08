@@ -43,7 +43,7 @@ DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "lin
 ```
 from its definitions:
 ```csharp
-DataDrivenHelper.ReadDataDriveFile(string folder, string testData, string[] diffParam, [Optional] string testName);
+public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(string folder, string testData, string[] diffParam, [Optional] string testName);
 ```
 *folder* - Full path to XML DataDriveFile file
 
@@ -120,7 +120,7 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 from its definitions:
 ```csharp
-DataDrivenHelper.ReadDataDriveFile(string folder, string testData);
+public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(string folder, string testData);
 ```
 *folder* - Full path to XML DataDriveFile file
 
