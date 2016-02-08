@@ -98,7 +98,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-Names of test can be set dynamically by the values of test data read from xml file e.g:
+Names of test are set dynamically by the values of test data read from xml file e.g:
 
 [[images/NUnitDataDrivenTestNames.png]]
 
