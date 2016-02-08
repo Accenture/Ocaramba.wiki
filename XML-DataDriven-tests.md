@@ -117,7 +117,16 @@ Names of test are set dynamically by the values of test data read from xml file 
             get { return DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links"); }
         }
 ```
-and set test
+
+from its definitions:
+```csharp
+DataDrivenHelper.ReadDataDriveFile(string folder, string testData);
+```
+*folder* - Full path to XML DataDriveFile file
+
+*testData* - Name of the child element in xml file
+
+and set test use that method *"Links"*
 ```csharp
         [Test]
         [TestCaseSource(typeof(TestData), "Links")]
