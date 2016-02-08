@@ -3,7 +3,7 @@ Data driven tests from Xml files are not supported with NUnit by default,
 but you can use [DataDrivenHelper](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
 
-Just add xml file with test data to your NUnit project e.g:
+2.1 Just add xml file with test data to your NUnit project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <tests>
@@ -13,7 +13,7 @@ Just add xml file with test data to your NUnit project e.g:
 </tests>
 ```
 
-Create a class for relation between data driven tests and xml file with test data e.g:
+2.2 Create a class for relation between data driven tests and xml file with test data e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 {
@@ -37,8 +37,23 @@ namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
     }
 }
 ```
+Where calling the method ReadDataDriveFile()
+```csharp
+DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links", new[] { "number" }, "Count_links");
+```
+from its definitions:
+```csharp
+DataDrivenHelper.ReadDataDriveFile(string folder, string testData, string[] diffParam, [Optional] string testName);
+```
+*folder* - Full path to folder with DataDriveFile
 
-and set tests to use test data from xml file e.g:
+*testData* - Name of the child element in xml file
+
+*diffParam* - Values of listed parameters will be used in test case name
+
+*testName* - Name of the test, use as prefix for test case name
+
+2.3 Set tests to use test data from xml file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -90,7 +105,7 @@ Names of test can be set dynamically by the values of test data read from xml fi
 ### 2. MSTest test framework
 Data driven tests from Xml files are supported with MSTest by default.
 
-Just add xml file with test data to your MSTest project e.g:
+2.1 Just add xml file with test data to your MSTest project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Rows>
@@ -110,7 +125,7 @@ Just add xml file with test data to your MSTest project e.g:
 </Rows>
 ```
 
-and set tests to use that file e.g:
+2.2 Set tests to use that file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.MsTest.Tests
 {
