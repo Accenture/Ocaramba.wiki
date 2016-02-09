@@ -8,7 +8,7 @@
 * [Interact with kendo controls](Interact with kendo controls)
 * [Verify along with Assert](Verify along with Assert)
 * [Performance measures](Performance measures)
-* [XML DataDriven tests](XML DataDriven tests)
+* [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
 * [Screen shots: full desktop, selenium](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium)
 * [Logging (including selenium events)](Logging (including selenium events))
 * [Downloading files](Downloading files)
