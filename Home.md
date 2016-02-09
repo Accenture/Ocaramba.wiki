@@ -25,7 +25,7 @@ Project API documentation can be found here: http://objectivitybss.github.io/Tes
 * Several methods to interact with kendo controls
 * Verify - asserts without stop tests
 * Measures average and 90 Percentile action times
-* DataDriven from Xml files for NUnit and MSTest with examples, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/XML-DataDriven-tests)
+* DataDriven from Xml files for NUnit and MSTest with examples, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/DataDriven-tests-from-Xml-files
 * Possibility to take full desktop or browser screen shot
 * Logging with NLog
 * Files downloading (Firefox, Chrome)
