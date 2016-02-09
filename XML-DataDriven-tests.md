@@ -110,7 +110,15 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 [[images/NUnitDataDrivenTestNames.png]]
 
-2.4 If you don't need to set test case name use overridden method
+2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
+as many time as you need corresponding child element in xml file 
+
+```xml
+<credential user="tomsmith" password="SuperSecretPassword!" message="You logged into a secure area!"/>
+<credential user="wronguser" password="wrongpassword" message="Your username is invalid!"/>
+```
+
+2.5 If you don't need to set test case name use overridden method
 ```csharp
  public static IEnumerable Links
         {
@@ -128,15 +136,15 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 and set test use that method *"Links"*
 ```csharp
-        [Test]
-        [TestCaseSource(typeof(TestData), "Links")]
-        public void CountLinksAtShiftingContentTest(IDictionary<string, string> parameters)
-        {
-            new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
+[Test]
+[TestCaseSource(typeof(TestData), "Links")]
+public void CountLinksAtShiftingContentTest(IDictionary<string, string> parameters)
+ {
+      new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
 
-            var links = new ShiftingContentPage(this.DriverContext);
-            Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
-        }
+      var links = new ShiftingContentPage(this.DriverContext);
+      Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
+ }
 ```
 Names of test remain unchanged e.g:
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
