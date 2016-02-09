@@ -13,25 +13,25 @@ Project API documentation can be found here: http://objectivitybss.github.io/Tes
 
 ### It provides following features:
 
-*     Possibility to use MSTest or NUnit framework
-*     Specflow ready
-*     Written entirely in C#
-*     Contains example projects how to use it
-*     Allows to use Chrome, Firefox or Internet Explorer
-*     Extends Webdriver by additional methods like JavaScriptClick, WaitForAjax, etc.
-*     Automatically waits when locating element for specified time and conditions
-*     Page Object Pattern
-*     More common locators, e.g: ```"//*[@title='{0}' and @ms.title='{1}']"```
-*     Several methods to interact with kendo controls
-*     Verify - asserts without stop tests
-*     Measures average and 90 Percentile action times
-*     DataDriven for NUnit and MSTest with examples
-*     Possibility to take full desktop screen shot
-*     Logging (including selenium events)
-*     Files downloading (Firefox, Chrome)
-*     Ready for parallel tests execution
-*     Possibility to send SQL or MDX queries
-*     Possibility of debugging framework installed from nuget package, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Debugging-Test.Automation-framework).
+* Possibility to use MSTest, NUnit or xUNIT framework
+* Specflow ready
+* Written entirely in C#
+* Contains example projects how to use it
+* Allows to use Chrome, Firefox or Internet Explorer
+* Extends Webdriver by additional methods like JavaScriptClick, WaitForAjax, WaitForAngular, etc.
+* Automatically waits when locating element for specified time and conditions
+* Page Object Pattern
+* More common locators, e.g: ```"//*[@title='{0}' and @ms.title='{1}']"```
+* Several methods to interact with kendo controls
+* Verify - asserts without stop tests
+* Measures average and 90 Percentile action times
+* DataDriven for NUnit and MSTest with examples, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/XML-DataDriven-tests)
+* Possibility to take full desktop or browser screen shot
+* Logging with NLog
+* Files downloading (Firefox, Chrome)
+* Ready for parallel tests execution
+* Possibility to send SQL or MDX queries
+* Possibility of debugging framework installed from nuget package, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Debugging-Test.Automation-framework).
 
 Projects examples of using Test Framework:
 
