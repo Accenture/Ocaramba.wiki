@@ -6,7 +6,7 @@
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Interact with kendo controls](Interact with kendo controls)
-* [Verify along with Assert](Verify along with Assert)
+* [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Performance measures](Performance measures)
 * [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
 * [Screen shots: full desktop, selenium](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium)
