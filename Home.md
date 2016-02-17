@@ -44,5 +44,3 @@ Projects examples of using Test Framework:
 #### Where to start?
 -------------
 - See [Getting started](https://github.com/ObjectivityBSS/Test.Automation/wiki/Getting%20started).
-
-[![Analytics](https://ga-beacon.appspot.com/UA-73904023-1/wiki/Home)](https://github.com/ObjectivityBSS/Test.Automation)
