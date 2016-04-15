@@ -5,7 +5,7 @@ Test Framework was designed in Objectivity to propose common way how people shou
 Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
 
 Download source code to see the implementation of framework and examples how to use it.
-If you have problem with opening any of sub projects in Visual studio:
+If you have problem with opening any of sub projects in Microsoft Visual Studio:
 *    -run "_.nuget\NuGet.exe restore_" command in command line in folder with solution file TestFramework.sln
 
 *    Install Sandcastle Help File Builder from [link](https://github.com/EWSoftware/SHFB/releases)
@@ -19,7 +19,7 @@ Projects examples of using Test Framework:
 *     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 *     Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
 
-### Install one of available nuget packages from nuget.org to use framework in your test automation project:
+### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 
 * **Objectivity.Test.Automation.Common.NUnit [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/)**
 * **Objectivity.Test.Automation.Common.Features [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/)**
