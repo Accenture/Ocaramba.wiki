@@ -19,7 +19,7 @@ Projects examples of using Test Framework:
 *     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 *     Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
 
-### Following nuget packages are available for installing from nuget.org
+### Install one of available nuget packages from nuget.org to use framework in your test automation project:
 
 * **Objectivity.Test.Automation.Common.NUnit**
 * **Objectivity.Test.Automation.Common.Features**
