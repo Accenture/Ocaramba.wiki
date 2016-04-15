@@ -33,3 +33,8 @@ You can do this by selecting the packages via the _Tools>NuGet Package Manager>M
 PM> Install-Package Objectivity.Test.Automation.Common.MSTest
 ```
    * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
+
+  * 2.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
+
+ * 2.5 Create your https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
+https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase].
