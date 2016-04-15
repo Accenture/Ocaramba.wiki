@@ -8,7 +8,7 @@ Download source code to see the implementation of framework and examples how to 
 If you have problem with opening any of sub projects in Visual studio:
 *    -run "_.nuget\NuGet.exe restore_" command in command line in folder with solution file TestFramework.sln
 
-*    Install Sandcastle Help File Builder from [link](https://github.com/EWSoftware/SHFB/releases) for Objectivity.Test.Automation.Common.Documentation.shfbproj 
+*    Install Sandcastle Help File Builder from [link](https://github.com/EWSoftware/SHFB/releases)
 
 Projects examples of using Test Framework:
 
