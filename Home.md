@@ -4,7 +4,7 @@ Test Framework was designed in Objectivity to propose common way how people shou
 
 Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
 
-Download source code to see the implementation of framework and examples how to use it.
+Checkout the code to see the implementation of framework and examples how to use it.
 If you have problem with opening any of sub projects in Microsoft Visual Studio:
 *    -run "_.nuget\NuGet.exe restore_" command in command line in folder with solution file TestFramework.sln
 
