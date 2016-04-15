@@ -4,6 +4,21 @@ Test Framework was designed in Objectivity to propose common way how people shou
 
 Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
 
+Download source code to see the implementation of framework and examples how to use it.
+If you have problem with opening any of sub projects in Visual studio:
+*    -run "_.nuget\NuGet.exe restore_" command in command line in folder with solution file TestFramework.sln
+
+*    Install Sandcastle Help File Builder from [link](https://github.com/EWSoftware/SHFB/releases) for Objectivity.Test.Automation.Common.Documentation.shfbproj 
+
+Projects examples of using Test Framework:
+
+*     Objectivity.Test.Automation.Tests.Features for Specflow
+*     Objectivity.Test.Automation.Tests.MsTests for MSTest
+*     Objectivity.Test.Automation.Tests.NUnit for NUnit
+*     Objectivity.Test.Automation.Tests.xUNIT for xUNIT
+*     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
+*     Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
+
 ### Following nuget packages are available for installing from nuget.org
 
 * **Objectivity.Test.Automation.Common.NUnit**
@@ -32,14 +47,6 @@ Project API documentation can be found here: http://objectivitybss.github.io/Tes
 * Ready for parallel tests execution
 * Possibility to send SQL or MDX queries
 * Possibility of debugging framework installed from nuget package, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Debugging-Test.Automation-framework).
-
-Projects examples of using Test Framework:
-
-*     Objectivity.Test.Automation.Tests.Features for Specflow
-*     Objectivity.Test.Automation.Tests.MsTests for MSTest
-*     Objectivity.Test.Automation.Tests.NUnit for NUnit
-*     Objectivity.Test.Automation.Tests.xUNIT for xUNIT
-*     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 
 #### Where to start?
 -------------
