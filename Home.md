@@ -21,10 +21,10 @@ Projects examples of using Test Framework:
 
 ### Install one of available nuget packages from nuget.org to use framework in your test automation project:
 
-* **Objectivity.Test.Automation.Common.NUnit**
-* **Objectivity.Test.Automation.Common.Features**
-* **Objectivity.Test.Automation.Common.MsTest**
-* **Objectivity.Test.Automation.Common.xUNIT**
+* **Objectivity.Test.Automation.Common.NUnit [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/)**
+* **Objectivity.Test.Automation.Common.Features [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/)**
+* **Objectivity.Test.Automation.Common.MsTest [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/)**
+* **Objectivity.Test.Automation.Common.xUnit [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUnit/)**
 
 ### It provides following features:
 
