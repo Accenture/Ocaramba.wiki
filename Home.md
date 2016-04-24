@@ -1,4 +1,4 @@
-**Objectivity.Test.Automation.Common** framework to automate tests using **Selenium WebDriver**
+**Objectivity.Test.Automation.Common** framework to automate tests using **Selenium WebDriver** in C#
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
