@@ -1,6 +1,6 @@
 Our test framework supports interact with kendo controls.
 
-[Kendo](http://objectivitybss.github.io/Test.Automation/html/721580f1-2d8e-1261-4a8c-90ff8200c424.htm)
+[Kendo API](http://objectivitybss.github.io/Test.Automation/html/721580f1-2d8e-1261-4a8c-90ff8200c424.htm)
 
 Here you can find examples of the tests:
 * [KendoComboBox](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/KendoTests/KendoComboBoxTests.cs)
