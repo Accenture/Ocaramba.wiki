@@ -28,7 +28,7 @@ You can also set the folder where the screenshot or page source will be save:
 ...
 </configuration>
 ```
-* you can set flag UseCurrentDirectory to false and set ScreenShotFolder folder to absolute path
+* you can set flag UseCurrentDirectory to false and set ScreenShotFolder and PageSourceFolder folder to absolute path
 ```xml
 ...
     <add key="ScreenShotFolder" value="c:\Tests\TestOutput"/>
