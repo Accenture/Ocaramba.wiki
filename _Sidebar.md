@@ -9,7 +9,7 @@
 * [Interact with kendo controls](Interact with kendo controls)
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Performance measures](Performance measures)
-* [Screen shots: full desktop, selenium](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium)
+* [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
 * [Logging (including selenium events)](Logging (including selenium events))
 * [Downloading files](Downloading files)
 * [Helpers](Helpers)
