@@ -1,8 +1,9 @@
 In case of test failure our framework supports taking the screenshots:
 * browser screen shots
 * full desktop screen shots
+* and saving page source
 
-both screen shots can be enabled in app.config file by setting FullDesktopScreenShotEnabled and SeleniumScreenShotEnabled flags to true.
+both screen shots and page source saving can be enabled in app.config file by setting FullDesktopScreenShotEnabled and SeleniumScreenShotEnabled or GetPageSourceEnabled flags to true.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -14,7 +15,7 @@ both screen shots can be enabled in app.config file by setting FullDesktopScreen
 ...
 </configuration>
 ```
-You can also set the folder where the screenshot will be save:
+You can also set the folder where the screenshot or page source will be save:
 * by setting flag UseCurrentDirectory to true, the folder will be the subfolder of the folder with you test project library (relative path).
 
 ```xml
@@ -31,4 +32,5 @@ You can also set the folder where the screenshot will be save:
 ```xml
 ...
     <add key="ScreenShotFolder" value="c:\Tests\TestOutput"/>
+    <add key="PageSourceFolder" value="c:\Tests\TestOutput"/>
 ```
