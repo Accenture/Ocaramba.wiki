@@ -59,3 +59,5 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 ```
 
 More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution)
+
+Please notice that Selenium IEDriver doesn't support test execution in parallel.
