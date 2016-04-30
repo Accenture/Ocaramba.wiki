@@ -41,7 +41,7 @@ FilesHelper.WaitForFileOfGivenType(FileType.Txt, filesNumber, this.DriverContext
 FileInfo file = FilesHelper.GetLastFile(this.DriverContext.DownloadFolder, FileType.Txt);
 ```
 
-* when you don.t know the name and type of downloaded file (extension), use:
+* when you don't know the name and type of downloaded file (extension), use:
 ```csharp
 var filesNumber = FilesHelper.CountFiles(this.DriverContext.DownloadFolder);
 this.Driver.GetElement(this.fileLink.Format("some-file.txt")).Click();
