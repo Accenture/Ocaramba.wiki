@@ -1,6 +1,7 @@
-Our framework supports parallel test execution, how to enable it in your test project depends on selected Unit framework:
+Our framework supports **parallel test execution**, how to enable it in your test project depends on selected **Unit **framework:
 
-1. With Objectivity.Test.Automation.Tests.**NUnit** you have to add the attribute to the test classes _ParallelScope.Fixtures_ indicates that fixtures may be run in parallel with one another.
+### With Objectivity.Test.Automation.Tests.**NUnit** 
+you have to add the attribute to the test classes _ParallelScope.Fixtures_ indicates that fixtures may be run in parallel with one another.
 
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
@@ -60,8 +61,9 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 
 More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution)
 
-
-   2. With Objectivity.Test.Automation.Tests.**MsTest** how set parallel test execution depends on Visual Studio version you using or test runner. One of solution is to use _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings
+### With Objectivity.Test.Automation.Tests.**MsTest** 
+how set parallel test execution depends on Visual Studio version you using or test runner. 
+One of solution is to use _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings
 )_ file.
 
 ```xml
