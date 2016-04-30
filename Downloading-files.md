@@ -2,7 +2,26 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
 
 We implemented several methods in class [FileHelper](http://objectivitybss.github.io/Test.Automation/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
 
-You can wait for file on three ways:
+The location for downloading files can be set in _app.config_ file, by setting flag UseCurrentDirectory to true, the folder will be the subfolder of the folder with you test project library (relative path).
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+...
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="true"/>
+    <add key="DownloadFolder" value="\TestOutput"/>
+...
+</configuration>
+```
+
+You can set flag UseCurrentDirectory to false and set DownloadFolder folder to absolute path
+```xml
+...
+    <add key="DownloadFolder" value="c:\Tests\TestOutput"/>
+...
+```
+
+### You can wait for file on three ways:
 * when you know the name of downloaded file, use:
 ```csharp
 this.Driver.GetElement(this.fileLink.Format(fileName), "Click on file").Click();
