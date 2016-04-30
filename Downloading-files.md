@@ -2,7 +2,7 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
 
 We implemented several methods in class [FileHelper](http://objectivitybss.github.io/Test.Automation/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
 
-The location for downloading files can be set in _app.config_ file:
+### The location for downloading files can be set in _app.config_ file:
 
 * by setting flag UseCurrentDirectory to true, the location will be the subfolder of the folder with you test project library (relative path).
 
