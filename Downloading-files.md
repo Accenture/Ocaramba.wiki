@@ -16,7 +16,10 @@ The location for downloading files can be set in _app.config_ file, by setting f
 
 You can set flag UseCurrentDirectory to false and set DownloadFolder folder to absolute path
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 ...
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="true"/>
     <add key="DownloadFolder" value="c:\Tests\TestOutput"/>
 ...
 ```
