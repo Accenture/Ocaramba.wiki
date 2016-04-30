@@ -1,4 +1,4 @@
-Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.c](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) file:
+Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) file:
 
 * Firefox
 ```csharp
