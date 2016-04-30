@@ -27,9 +27,9 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
         /// <summary>
         /// Methods for this HomePage
         /// </summary>
-        public InternetPage OpenHomePage()
+ public InternetPage OpenHomePage()
         {
-            var url = this.GetUrlValue();
+            var url = BaseConfiguration.GetUrlValue;
             this.Driver.NavigateTo(new Uri(url));
             Logger.Info(CultureInfo.CurrentCulture, "Opening page {0}", url);
             return this;
@@ -37,7 +37,7 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
         
         public InternetPage OpenHomePageWithUserCredentials()
         {
-            var url = this.GetUrlValueWithUserCredentials();
+            var url = BaseConfiguration.GetUrlValueWithUserCredentials;
             this.Driver.NavigateTo(new Uri(url));
             Logger.Info(CultureInfo.CurrentCulture, "Opening page {0}", url);
             return this;
@@ -45,7 +45,7 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
         
         public BasicAuthPage GoToBasicAuthPage()
         {
-            this.Driver.GetElement(this.linkLocator.Evaluate("basic_auth")).Click();
+            this.Driver.GetElement(this.linkLocator.Format("basic_auth")).Click();
             return new BasicAuthPage(this.DriverContext);
         }
    }
