@@ -1,4 +1,53 @@
-Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. 
+Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.c](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) file:
+
+* Firefox
+```csharp
+        private FirefoxProfile FirefoxProfile
+        {
+            get
+            {
+                var profile = new FirefoxProfile();
+                ...
+
+                // preference for downloading files
+                profile.SetPreference("browser.download.dir", this.DownloadFolder);
+                profile.SetPreference("browser.download.folderList", 2);
+                profile.SetPreference("browser.download.managershowWhenStarting", false);
+                profile.SetPreference("browser.helperApps.neverAsk.saveToDisk", "application/vnd.ms-excel, application/x-msexcel, application/pdf, text/csv, text/html, application/octet-stream");
+                
+                // disable Firefox's built-in PDF viewer
+                profile.SetPreference("pdfjs.disabled", true);
+
+                // disable Adobe Acrobat PDF preview plugin
+                profile.SetPreference("plugin.scan.Acrobat", "99.0");
+                profile.SetPreference("plugin.scan.plid.all", false);
+                ...
+                return profile;
+                    }
+                }
+```
+
+* Chrome
+```csharp
+ private ChromeOptions ChromeProfile
+        {
+            get
+            {
+                ChromeOptions options = new ChromeOptions();
+                options.AddUserProfilePreference("profile.default_content_settings.popups", 0);
+                options.AddUserProfilePreference("download.default_directory", this.DownloadFolder);
+                options.AddUserProfilePreference("download.prompt_for_download", false);
+
+                // set browser proxy for chrome
+                if (!string.IsNullOrEmpty(BaseConfiguration.Proxy))
+                {
+                    options.Proxy = this.CurrentProxy();
+                }
+                
+                return options;
+            }
+        }
+```
 
 We implemented several methods in class [FileHelper](http://objectivitybss.github.io/Test.Automation/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
 
