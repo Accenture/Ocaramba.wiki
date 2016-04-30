@@ -16,7 +16,7 @@ both screen shots and page source saving can be enabled in app.config file by se
 </configuration>
 ```
 You can also set the folder where the screenshot or page source will be save:
-* by setting flag UseCurrentDirectory to true, the folder will be the subfolder of the folder with you test project library (relative path).
+* by setting flag UseCurrentDirectory to true, the location will be the subfolder of the folder with you test project library (relative path).
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
