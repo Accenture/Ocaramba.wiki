@@ -1,4 +1,4 @@
-Our framework supports **parallel test execution**, how to enable it in your test project depends on selected **Unit **framework:
+Our framework supports **parallel test execution**, how to enable it in your test project depends on selected **Unit** framework:
 
 ### With Objectivity.Test.Automation.Tests.**NUnit** 
 you have to add the attribute to the test classes _ParallelScope.Fixtures_ indicates that fixtures may be run in parallel with one another.
