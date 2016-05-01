@@ -82,15 +82,15 @@ this.Driver.GetElement(this.fileLink.Format(fileName), "Click on file").Click();
 FilesHelper.WaitForFileOfGivenName(fileName, this.DriverContext.DownloadFolder);
 ```
 
-* when you know the type of downloaded file (extension), use:
-```csharp
+* when you know the type of downloaded file (extension), count all files of that type in download location, download your file and wait till number of files in that type will increase by one, use:
+```csharpin 
 var filesNumber = FilesHelper.CountFiles(this.DriverContext.DownloadFolder, FileType.Txt);
 this.Driver.GetElement(this.fileLink.Format("some-file.txt")).Click();
 FilesHelper.WaitForFileOfGivenType(FileType.Txt, filesNumber, this.DriverContext.DownloadFolder);
 FileInfo file = FilesHelper.GetLastFile(this.DriverContext.DownloadFolder, FileType.Txt);
 ```
 
-* when you don't know the name and type of downloaded file (extension), use:
+* when you don't know the name and type of downloaded file (extension), count all files in download location, download your file and wait till number of files will increase by one, use:
 ```csharp
 var filesNumber = FilesHelper.CountFiles(this.DriverContext.DownloadFolder);
 this.Driver.GetElement(this.fileLink.Format("some-file.txt")).Click();
