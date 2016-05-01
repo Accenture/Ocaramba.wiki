@@ -10,6 +10,7 @@
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Downloading files](Downloading files)
 * [Helpers](Helpers)
+* [Override browser profile preferences, install browser extensions](Override browser profile preferences, install browser extensions)
 * [Debugging Test.Automation framework](Debugging-Test.Automation-framework)
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
