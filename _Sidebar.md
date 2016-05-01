@@ -15,4 +15,4 @@
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Performance measures](Performance measures)
-* [Logging (including selenium events)](Logging (including selenium events))
+* [Logging](Logging)
