@@ -98,6 +98,8 @@ FilesHelper.WaitForFile(filesNumber, this.DriverContext.DownloadFolder);
 FileInfo file = FilesHelper.GetLastFile(this.DriverContext.DownloadFolder)
 ```
 
-Here you can find examples of downloading files from [http://the-internet.herokuapp.com/download](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs)
+Please notice that all _FilesHelper.**WaitForFile...**_  methods verify also if size of downloaded file is bigger than **0 bytes**.
+
+More examples of downloading files can be find here [DownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs)
 
 
