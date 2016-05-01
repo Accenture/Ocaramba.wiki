@@ -30,7 +30,11 @@ You can also set the folder where the screenshot or page source will be save:
 ```
 * you can set flag UseCurrentDirectory to false and set ScreenShotFolder and PageSourceFolder folder to absolute path
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 ...
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="false"/>
     <add key="ScreenShotFolder" value="c:\Tests\TestOutput"/>
     <add key="PageSourceFolder" value="c:\Tests\TestOutput"/>
+...
 ```
