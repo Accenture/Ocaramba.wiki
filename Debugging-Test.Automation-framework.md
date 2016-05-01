@@ -1,4 +1,4 @@
 There is possibility to debug our Test.Automation framework installed as nuget package.
-Symbols were publish on [www.symbolsource.org](https://www.symbolsource.org/).
+Symbols are published on [www.symbolsource.org](https://www.symbolsource.org/).
 
-More details for configuring Visual Studio can be find [here](https://www.symbolsource.org/Public/Wiki/Using).
+More details for configuring Visual Studio for debugging can be find [here](https://www.symbolsource.org/Public/Wiki/Using).
