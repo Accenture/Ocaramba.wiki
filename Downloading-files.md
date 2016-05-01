@@ -26,6 +26,7 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
                     }
                 }
 ```
+Please notice that you can **override **browser profile preferences or add additional, more info [here.](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions)
 
 * Chrome
 ```csharp
