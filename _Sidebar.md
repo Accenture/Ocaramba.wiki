@@ -12,7 +12,7 @@
 * [Helpers](Helpers)
 * [Override browser profile preferences, install browser extensions](Override browser profile preferences, install browser extensions)
 * [Debugging Test.Automation framework](Debugging-Test.Automation-framework)
+* [Logging](Logging)
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
 * [Performance measures](Performance measures)
-* [Logging](Logging)
