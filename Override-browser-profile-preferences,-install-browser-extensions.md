@@ -4,10 +4,16 @@ Our framework supports overriding browser profile preferences set in [DriverCont
 <?xml version="1.0" encoding="utf-8"?>
 ...
   <FirefoxPreferences>
-    <!--add key="PreferenceToBeOverride" value="NewValue" /-->
+    <add key="PreferenceToBeOverride" value="NewValue" />
   </FirefoxPreferences>
   <FirefoxExtensions>
-    <!-->add key="FirefoxPluginName.xpi" value=""/-->
+    <add key="FirefoxPluginName.xpi" value=""/>
   </FirefoxExtensions>
+  <ChromePreferences>
+    <add key="PreferenceToBeOverride" value="NewValue" />
+  </ChromePreferences>
+  <ChromeExtensions>
+    <>add key="ChromePluginName.crx" value=""/>
+  </ChromeExtensions>
 </configuration>
 ```
