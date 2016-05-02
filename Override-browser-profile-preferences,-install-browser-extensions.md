@@ -1,4 +1,4 @@
-Our framework supports overriding browser profile preferences set in [DriverContext class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) or adding additional not included in our code and installing browser extensions. It can be done by adding settings in FirefoxPreferences and FirefoxExtensions sections of [App.config](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config) file. 
+Our framework supports overriding browser profile preferences set in [DriverContext class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) or adding additional not included in our code and installing browser extensions. It can be done by adding settings in FirefoxPreferences and FirefoxExtensions or ChromePreferences and ChromeExtensions sections of [App.config](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config) file. 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
