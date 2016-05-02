@@ -13,7 +13,7 @@ Our framework supports overriding browser profile preferences set in [DriverCont
     <add key="PreferenceToBeOverride" value="NewValue" />
   </ChromePreferences>
   <ChromeExtensions>
-    <>add key="ChromePluginName.crx" value=""/>
+    <add key="ChromePluginName.crx" value=""/>
   </ChromeExtensions>
 </configuration>
 ```
