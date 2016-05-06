@@ -1,3 +1,10 @@
+Each of the Page Object Pattern classes should inherits class ProjectPageBase ``` public class InternetPage : ProjectPageBase``` and proper constructor: 
+```csharp
+public InternetPage(DriverContext driverContext) : base(driverContext)
+{
+}
+```
+
 ```csharp
 namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
 {
