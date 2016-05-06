@@ -18,17 +18,17 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     {
 
         [Test]
-        public void BasicAuthTest()
+        public void FormAuthenticationPageTest()
         {
-            var basicAuthPage =
-                new InternetPage(this.DriverContext).OpenHomePageWithUserCredentials().GoToBasicAuthPage();
+            new InternetPage(this.DriverContext).OpenHomePage().GoToFormAuthenticationPage();
 
+            var formFormAuthentication = new FormAuthenticationPage(this.DriverContext);
+            formFormAuthentication.EnterUserName("tomsmith");
+            formFormAuthentication.EnterPassword("SuperSecretPassword!");
+            formFormAuthentication.LogOn();
             Verify.That(
                 this.DriverContext,
-                () =>
-                Assert.AreEqual(
-                    "Congratulations! You must have the proper credentials.",
-                    basicAuthPage.GetCongratulationsInfo));
+                () => Assert.AreEqual("You logged into a secure area!", formFormAuthentication.GetMessage));
         }
     }
 }
