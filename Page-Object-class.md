@@ -5,6 +5,7 @@ public YourPageClass(DriverContext driverContext) : base(driverContext)
 }
 ```
 
+Examples of Page object clases:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
 {
