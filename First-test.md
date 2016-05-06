@@ -26,9 +26,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
             formFormAuthentication.EnterUserName("tomsmith");
             formFormAuthentication.EnterPassword("SuperSecretPassword!");
             formFormAuthentication.LogOn();
-            Verify.That(
-                this.DriverContext,
-                () => Assert.AreEqual("You logged into a secure area!", formFormAuthentication.GetMessage));
+            Assert.AreEqual("You logged into a secure area!", formFormAuthentication.GetMessage);
         }
     }
 }
