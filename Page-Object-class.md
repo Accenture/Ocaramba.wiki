@@ -1,6 +1,6 @@
 Each of the Page Object Pattern classes should inherits class ProjectPageBase ``` public class InternetPage : ProjectPageBase``` and proper constructor: 
 ```csharp
-public InternetPage(DriverContext driverContext) : base(driverContext)
+public YourPageClass(DriverContext driverContext) : base(driverContext)
 {
 }
 ```
