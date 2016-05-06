@@ -1,3 +1,17 @@
+App.config file should be added as a content to you project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Change settings stored in App.config to target your application under tests.
+
+Set proper _protocol_ of page are going to test _http_ or _https_, and _host_.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+...
+    <add key="protocol" value="http" />
+    <add key="host" value="the-internet.herokuapp.com" />
+    <add key="url" value="" />
+    <add key="browser" value="Firefox" />
+</configuration>
+```
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
