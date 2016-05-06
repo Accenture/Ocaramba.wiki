@@ -1,3 +1,5 @@
+Each of test class should inherits ProjectTestBase ```public class HerokuappTestsNUnit : ProjectTestBase```
+
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
