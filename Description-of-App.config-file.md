@@ -10,6 +10,7 @@ Set proper _protocol_ of page are going to test _http_ or _https_, and _host_.
     <add key="host" value="the-internet.herokuapp.com" />
     <add key="url" value="" />
     <add key="browser" value="Firefox" />
+...
 </configuration>
 ```
 
