@@ -15,9 +15,6 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     [Parallelizable(ParallelScope.Fixtures)]
     public class HerokuappTestsNUnit : ProjectTestBase
     {
-    [TestFixture]
-    public class HerokuappTestsNUnit : ProjectTestBase
-    {
 
         [Test]
         public void FormAuthenticationPageTest()
