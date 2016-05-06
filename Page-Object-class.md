@@ -27,7 +27,7 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
         /// <summary>
         /// Methods for this HomePage
         /// </summary>
- public InternetPage OpenHomePage()
+        public InternetPage OpenHomePage()
         {
             var url = BaseConfiguration.GetUrlValue;
             this.Driver.NavigateTo(new Uri(url));
@@ -35,18 +35,10 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
             return this;
         }
         
-        public InternetPage OpenHomePageWithUserCredentials()
+        public FormAuthenticationPage GoToFormAuthenticationPage()
         {
-            var url = BaseConfiguration.GetUrlValueWithUserCredentials;
-            this.Driver.NavigateTo(new Uri(url));
-            Logger.Info(CultureInfo.CurrentCulture, "Opening page {0}", url);
-            return this;
-        }
-        
-        public BasicAuthPage GoToBasicAuthPage()
-        {
-            this.Driver.GetElement(this.linkLocator.Format("basic_auth")).Click();
-            return new BasicAuthPage(this.DriverContext);
+            this.Driver.GetElement(this.linkLocator.Format("login")).Click();
+            return new FormAuthenticationPage(this.DriverContext);
         }
    }
 }
