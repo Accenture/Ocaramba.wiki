@@ -1,11 +1,32 @@
-Each of the Page Object Pattern classes should inherits class ProjectPageBase ``` public class InternetPage : ProjectPageBase``` and proper constructor: 
+Each of the Page Object Pattern classes should:
+* inherit class ProjectPageBase ``` public class InternetPage : ProjectPageBase```,
+
+* contain proper constructor 
 ```csharp
 public YourPageClass(DriverContext driverContext) : base(driverContext)
 {
 }
 ```
 
-Examples of Page object clases:
+* contain all necessary element locators which you need to implement and use in your tests.
+```csharp
+        private readonly ElementLocator pageHeader = new ElementLocator(Locator.XPath, "//h3[.='Login Page']"),
+                                        userNameForm = new ElementLocator(Locator.CssSelector, "Input[id=username]"),
+                                        passwordForm = new ElementLocator(Locator.CssSelector, "Input[id=password]"),
+                                        loginButton = new ElementLocator(Locator.XPath, "//form[@id='login'/button"),
+                                        message = new ElementLocator(Locator.XPath, "//a[@class='close']/..");
+```
+
+* contain all methods which allow you to use implemented locators in tests
+```csharp
+        public void EnterUserName(string userName)
+        {
+            Logger.Info(CultureInfo.CurrentCulture, "User name '{0}'", userName);
+            this.Driver.GetElement(this.userNameForm).SendKeys(userName);
+        }
+``` 
+
+### Examples of Page object clases:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
 {
