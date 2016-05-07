@@ -21,7 +21,7 @@ this.SaveTestDetailsIfTestFailed(this.driverContext);
 this.DriverContext.Stop();
 this.LogTest.LogTestEnding(this.driverContext);
 if (this.IsVerifyFailedAndClearMessages(this.driverContext) && TestContext.CurrentContext.Result.Outcome.Status != TestStatus.Failed)
-            {
-                Assert.Fail();
-            }
+   {
+       Assert.Fail();
+   }
 ```
