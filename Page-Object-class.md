@@ -10,11 +10,11 @@ public YourPageClass(DriverContext driverContext) : base(driverContext)
 
 * contain all necessary element locators which you need to implement and use in your tests.
 ```csharp
-        private readonly ElementLocator pageHeader = new ElementLocator(Locator.XPath, "//h3[.='Login Page']"),
-                                        userNameForm = new ElementLocator(Locator.CssSelector, "Input[id=username]"),
-                                        passwordForm = new ElementLocator(Locator.CssSelector, "Input[id=password]"),
-                                        loginButton = new ElementLocator(Locator.XPath, "//form[@id='login'/button"),
-                                        message = new ElementLocator(Locator.XPath, "//a[@class='close']/..");
+private readonly ElementLocator pageHeader = new ElementLocator(Locator.XPath, "//h3[.='Login Page']"),
+                                userNameForm = new ElementLocator(Locator.CssSelector, "Input[id=username]"),
+                                passwordForm = new ElementLocator(Locator.CssSelector, "Input[id=password]"),
+                                loginButton = new ElementLocator(Locator.XPath, "//form[@id='login'/button"),
+                                message = new ElementLocator(Locator.XPath, "//a[@class='close']/..");
 ```
 
 * contain all methods which allow you to use implemented locators in tests
