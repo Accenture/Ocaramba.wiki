@@ -3,6 +3,7 @@
    * [App.config file](Description of App.config file)
    * [First test](First test)
    * [Page Object class](Page Object class)
+   * [ProjectTestBase class](ProjectTestBase-class)
 * [Parallel tests execution](Selenium Parallel tests execution)
 * [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
 * [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
