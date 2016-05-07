@@ -25,3 +25,96 @@ if (this.IsVerifyFailedAndClearMessages(this.driverContext) && TestContext.Curre
        Assert.Fail();
    }
 ```
+
+You can modify  ProjectTestBase class to fit your needs, e.g. to start the browser once before all tests from your test class instead of starting it before each of tests methods from that test class.
+
+Implementation for NUnit:
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit
+{
+    using global::NUnit.Framework;
+    using global::NUnit.Framework.Interfaces;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Common.Logger;
+
+    /// <summary>
+    /// The base class for all tests
+    /// </summary>
+    public class ProjectTestBase : TestBase
+    {
+        private readonly DriverContext driverContext = new DriverContext();
+
+        /// <summary>
+        /// The browser manager
+        /// </summary>
+        protected DriverContext DriverContext
+        {
+            get
+            {
+                return this.driverContext;
+            }
+        }
+
+        /// <summary>
+        /// Logger instance for driver
+        /// </summary>
+        public TestLogger LogTest
+        {
+            get
+            {
+                return this.DriverContext.LogTest;
+            }
+
+            set
+            {
+                this.DriverContext.LogTest = value;
+            }
+        }
+
+        /// <summary>
+        /// Before the class.
+        /// </summary>
+        [OneTimeSetUp]
+        public void BeforeClass()
+        {
+            this.DriverContext.CurrentDirectory = TestContext.CurrentContext.TestDirectory;
+            this.DriverContext.Start();
+        }
+
+        /// <summary>
+        /// After the class.
+        /// </summary>
+        [OneTimeTearDown]
+        public void AfterClass()
+        {
+             this.DriverContext.Stop();
+        }
+
+        /// <summary>
+        /// Before the test.
+        /// </summary>
+        [SetUp]
+        public void BeforeTest()
+        {
+            this.DriverContext.TestTitle = TestContext.CurrentContext.Test.Name;
+            this.LogTest.LogTestStarting(this.driverContext);
+        }
+
+        /// <summary>
+        /// After the test.
+        /// </summary>
+        [TearDown]
+        public void AfterTest()
+        {
+            this.DriverContext.IsTestFailed = TestContext.CurrentContext.Result.Outcome.Status == TestStatus.Failed || !this.driverContext.VerifyMessages.Count.Equals(0);
+            this.SaveTestDetailsIfTestFailed(this.driverContext);
+            this.LogTest.LogTestEnding(this.driverContext);
+            if (this.IsVerifyFailedAndClearMessages(this.driverContext) && TestContext.CurrentContext.Result.Outcome.Status != TestStatus.Failed)
+            {
+                Assert.Fail();
+            }
+        }
+    }
+}
+```
