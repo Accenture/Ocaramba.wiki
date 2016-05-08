@@ -1,4 +1,8 @@
-App.config file should be added as a content to you project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Change settings stored in App.config to target your application under tests.
+App.config file should be added as a content to you project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting is also available in your test project by using properties from [**BaseConfiguration**](http://objectivitybss.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
+```csharp
+ this.Driver.IsElementPresent(this.downloadPageHeader, BaseConfiguration.ShortTimeout);
+```
+Change settings stored in App.config to target your application under tests.
 
 Set proper ```<add key="protocol" value="http" />``` or ```<add key="protocol" value="https" />```, and name of server```<add key="host" value="the-internet.herokuapp.com" />```, optionally ```<add key="url" value="/home" />```. Choose the browser for test execution ```<add key="browser" value="Firefox" />```.
 
@@ -45,7 +49,6 @@ Click on links to find more details about settings for [taking screen shots: ful
 ```
 
 Description about nlog section can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
-
 
 Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
 
