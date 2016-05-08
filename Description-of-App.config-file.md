@@ -14,6 +14,41 @@ Set proper ```<add key="protocol" value="http" />``` or ```<add key="protocol" v
 </configuration>
 ```
 
+If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_.
+```xml
+    <add key="browser" value="FirefoxPortable" />
+    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" /> 
+```
+Uncomment proxy setting if you are going to use your tests with other tools like e.g. [ZAP](https://www.owasp.org/index.php/ZAP)
+```xml
+    <add key="proxy" value="127.0.0.1:9999" />
+```
+
+Set timeouts to better fit performance of your web application under tests.
+```xml
+    <!--Timeouts-->
+    <add key="longTimeout" value="30" />
+    <add key="mediumTimeout" value="10" />
+    <add key="shortTimeout" value="3" />
+```
+Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
+```xml
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="true"/>
+    <add key="DownloadFolder" value="\TestOutput"/>
+    <add key="ScreenShotFolder" value="\TestOutput"/>
+    <add key="PageSourceFolder" value="\TestOutput"/>
+    <!--Screenshots and logging-->
+    <add key="FullDesktopScreenShotEnabled" value="true"/>
+    <add key="SeleniumScreenShotEnabled" value="true"/>
+    <add key="GetPageSourceEnabled" value="true"/>
+```
+
+Description about nlog section can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
+
+
+Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
+
 Full content of _App.config_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -75,5 +110,11 @@ Full content of _App.config_ file.
   <FirefoxExtensions>
     <!-->add key="FirefoxPluginName.xpi" value=""/-->
   </FirefoxExtensions>
+  <ChromePreferences>
+    <!--add key="PreferenceToBeOverride" value="NewValue" /-->
+  </ChromePreferences>
+  <ChromeExtensions>
+    <!-->add key="ChromePluginName.crx" value=""/-->
+  </ChromeExtensions>
 </configuration>
 ```
