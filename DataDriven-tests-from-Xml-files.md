@@ -18,7 +18,9 @@ and set proper path (relative) to that file in _[App.config](https://github.com/
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
  <appSettings>
+...
  <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
+...
  </appSettings>
 </configuration>
 ```
