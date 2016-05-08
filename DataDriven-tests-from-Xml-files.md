@@ -13,6 +13,16 @@ xml files and pass test data to your tests.
 </tests>
 ```
 
+and set proper path (relative) to that file in _[App.config](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+ <appSettings>
+ <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
+ </appSettings>
+</configuration>
+```
+
 2.2 Create a class for relation between data driven tests and xml file with test data e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
