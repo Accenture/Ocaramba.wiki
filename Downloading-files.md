@@ -85,7 +85,7 @@ FilesHelper.WaitForFileOfGivenName(fileName, this.DriverContext.DownloadFolder);
 ```
 
 * when you know the type of downloaded file (extension), count all files of that type in download location, download your file and wait till number of files of that type will increase by one, use:
-```csharpin 
+```csharp
 var filesNumber = FilesHelper.CountFiles(this.DriverContext.DownloadFolder, FileType.Txt);
 this.Driver.GetElement(this.fileLink.Format("some-file.txt")).Click();
 FilesHelper.WaitForFileOfGivenType(FileType.Txt, filesNumber, this.DriverContext.DownloadFolder);
