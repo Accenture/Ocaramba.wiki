@@ -78,10 +78,17 @@ We implemented several methods in class [FileHelper](http://objectivitybss.githu
 ```
 
 ### You can wait for file on three ways:
-* when you know the name of downloaded file, use:
+Frameworks waits for file with default timeout [LongTimeout](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file) or you can set your own timeout in seconds. If file is not downloaded in given time the exception is thrown.
+
+* when you know the name of downloaded file, wait for file with default [LongTimeout](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file):
 ```csharp
 this.Driver.GetElement(this.fileLink.Format(fileName), "Click on file").Click();
 FilesHelper.WaitForFileOfGivenName(fileName, this.DriverContext.DownloadFolder);
+```
+or set your own timeout, e.g. 5 seconds
+```csharp
+this.Driver.GetElement(this.fileLink.Format(fileName), "Click on file").Click();
+FilesHelper.WaitForFileOfGivenName(5, fileName, this.DriverContext.DownloadFolder);
 ```
 
 * when you know the type of downloaded file (extension), count all files of that type in download location, download your file and wait till number of files of that type will increase by one, use:
