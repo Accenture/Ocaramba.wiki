@@ -71,7 +71,7 @@ We implemented several methods in class [FileHelper](http://objectivitybss.githu
 ```
 
 ### You can wait for file on three ways:
-Frameworks waits for file with default timeout [LongTimeout](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file) or you can set your own timeout in seconds. If file is not downloaded in given time the exception is thrown.
+Framework waits for file with default timeout [LongTimeout](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file) or you can set your own timeout in seconds. If file is not downloaded in given time the exception is thrown.
 
 * when you know the name of downloaded file, wait for file with default [LongTimeout](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file):
 ```csharp
