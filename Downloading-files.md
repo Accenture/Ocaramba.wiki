@@ -54,7 +54,7 @@ We implemented several methods in class [FileHelper](http://objectivitybss.githu
 <?xml version="1.0" encoding="utf-8"?>
 ...
     <!--Downloaded files, screenshots and page source location-->
-    <add key="UseCurrentDirectory" value="false"/>
+    <add key="UseCurrentDirectory" value="true"/>
     <add key="DownloadFolder" value="\TestOutput"/>
 ...
 </configuration>
@@ -65,7 +65,7 @@ We implemented several methods in class [FileHelper](http://objectivitybss.githu
 <?xml version="1.0" encoding="utf-8"?>
 ...
     <!--Downloaded files, screenshots and page source location-->
-    <add key="UseCurrentDirectory" value="true"/>
+    <add key="UseCurrentDirectory" value="false"/>
     <add key="DownloadFolder" value="c:\Tests\TestOutput"/>
 ...
 ```
