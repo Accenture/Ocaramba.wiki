@@ -8,7 +8,6 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
             {
                 var profile = new FirefoxProfile();
                 ...
-
                 // preference for downloading files
                 profile.SetPreference("browser.download.dir", this.DownloadFolder);
                 profile.SetPreference("browser.download.folderList", 2);
@@ -37,13 +36,7 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
                 options.AddUserProfilePreference("profile.default_content_settings.popups", 0);
                 options.AddUserProfilePreference("download.default_directory", this.DownloadFolder);
                 options.AddUserProfilePreference("download.prompt_for_download", false);
-
-                // set browser proxy for chrome
-                if (!string.IsNullOrEmpty(BaseConfiguration.Proxy))
-                {
-                    options.Proxy = this.CurrentProxy();
-                }
-                
+                ...
                 return options;
             }
         }
