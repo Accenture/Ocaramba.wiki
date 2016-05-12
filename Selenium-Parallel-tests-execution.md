@@ -62,7 +62,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution)
 
 ### With Objectivity.Test.Automation.Tests.**MsTest** 
-how set parallel test execution depends on Visual Studio version you using or test runner. 
+how set parallel test execution depends on Visual Studio version you using or test runner version. 
 One of solution is to use _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings
 )_ file.
 
@@ -79,6 +79,6 @@ One of solution is to use _[Testsettings.testsettings](https://github.com/Object
 </TestSettings>
 ```
 
-More details can find here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel)
+More details can be find here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel)
 
 Please notice that Selenium **IEDriver** doesn't support test execution in parallel.
