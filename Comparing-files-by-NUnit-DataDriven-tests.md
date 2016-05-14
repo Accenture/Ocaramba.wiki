@@ -5,7 +5,7 @@ All files in given folder will be find and paired. Files from each pair will be 
 
 You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of downloaded files.
 
-As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software). 
+As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operation, so can be ease use in C# code, or you can impelement your own class for comparing files
 
 In Objectivity.Test.Automation.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
 
