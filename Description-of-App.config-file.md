@@ -1,4 +1,4 @@
-App.config file should be added as a content to you project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting is also available in your test project by using properties from [**BaseConfiguration**](http://objectivitybss.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
+App.config file should be added as a content to your project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://objectivitybss.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
 ```csharp
  this.Driver.IsElementPresent(this.downloadPageHeader, BaseConfiguration.ShortTimeout);
 ```
@@ -51,6 +51,45 @@ Click on links to find more details about settings for [taking screen shots: ful
 Description about nlog section can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
 
 Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
+
+The _DataDrivenFile_ setting in needed only in Objectivity.Test.Automation.Common.NUnit, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/DataDriven-tests-from-Xml-files).
+
+You can add new settings to App.config file and make them available in your test project by implementing similar methods in e.g. ProjectBaseConfiguration class.
+```csharp
+    using System;
+    using System.Configuration;
+    using System.Globalization;
+
+    public static class ProjectBaseConfiguration
+    {
+        public static bool MyNewBoolSetting
+        {
+            get
+            {
+                if (string.IsNullOrEmpty(ConfigurationManager.AppSettings["MyNewBoolSetting"]))
+                {
+                    return false;
+                }
+
+                if (ConfigurationManager.AppSettings["MyNewBoolSetting"].ToLower(CultureInfo.CurrentCulture).Equals("true"))
+                {
+                    return true;
+                }
+
+                return false;
+            }
+        }
+
+        public static string MyNewStringSetting
+        {
+            get { return ConfigurationManager.AppSettings["MyNewStringSetting"]; }
+        }
+
+        public static double MyNewDoubleSetting
+        {
+            get { return Convert.ToDouble(ConfigurationManager.AppSettings["MyNewDoubleSetting"], CultureInfo.CurrentCulture); }
+        }
+```
 
 Full content of _App.config_ file.
 ```xml
