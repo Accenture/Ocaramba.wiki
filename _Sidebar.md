@@ -6,6 +6,7 @@
    * [ProjectTestBase class](ProjectTestBase-class)
 * [Parallel tests execution](Selenium Parallel tests execution)
 * [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
+* [Comparing files by NUnit DataDriven tests](Comparingfiles-by-NUnit-DataDriven-tests)
 * [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
 * [Interact with kendo controls](Interact with kendo controls)
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
