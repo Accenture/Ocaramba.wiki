@@ -1,7 +1,7 @@
 If you need to **compare files** generated during test execution of your application under test you can use for that **DataDriven mechanism** from **NUnit** framework.
 Let say that we are generating a set of files during test execution on **Live** environment and same set of files on **branch** (under development) environment. We can compare those files **in one test method**. 
 
-All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. _test_weekly_report_**live**.csv_ - _test_weekly_report_**branch**.csv_. 
+All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. "test_weekly_report_**live**.csv" - "test_weekly_report_**branch**.csv". 
 
 You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of downloaded files.
 
