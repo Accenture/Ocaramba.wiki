@@ -1,0 +1,114 @@
+In Objectivity.Test.Automation.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
+
+Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+{
+    using System.IO;
+    using NLog;
+    using global::NUnit.Framework;
+
+    using Objectivity.Test.Automation.Tests.NUnit;
+    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
+
+    [TestFixture]
+    public class CompareDataDrivenTests
+    {
+        private readonly Logger logger = LogManager.GetCurrentClassLogger();
+
+        private readonly char separator = Path.DirectorySeparatorChar;
+
+        /// <summary>
+        /// Compares the CSV files, find files to compare by DataDriven methods from NUnit.
+        /// Execute that tests after DownloadFilesTestsNUnit TestFeature
+        /// </summary>
+        /// <param name="liveFiles">The live files.</param>
+        /// <param name="testFiles">The test files.</param>
+        [Test, Category("CompareFiles")]
+        [TestCaseSource(typeof(CompareFiles), "GetCsvFileToCompare")]
+        public void CompareCsvFiles(string liveFiles, string testFiles)
+        {
+            var folder = ProjectBaseConfiguration.DownloadFolderPath;
+            if (!File.Exists(folder + this.separator + testFiles))
+            {
+                this.logger.Info(ProjectBaseConfiguration.DownloadFolderPath + liveFiles);
+                this.logger.Error("Missing file:\n{0}{1}", folder, testFiles);
+                Assert.True(false, "File does not exist");
+            }
+
+            ////Implement here methods for comparing files
+            ////if (Compare.Files(ProjectBaseConfiguration.DownloadFolderPath + this.separator, testFiles, liveFiles))
+            ////{
+            ////    Assert.True(false, "Files are different");
+            ////}
+
+            this.logger.Info("Files are identical");
+        }
+    }
+}
+```
+
+NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/CompareFiles.cs)
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+{
+    using System.Collections;
+    using System.Collections.Generic;
+    using System.IO;
+    using System.Text.RegularExpressions;
+
+    using NLog;
+    using global::NUnit.Framework;
+
+    using Objectivity.Test.Automation.Common.Helpers;
+    using Objectivity.Test.Automation.Tests.NUnit;
+
+    public static class CompareFiles
+    {
+        private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
+
+        /// <summary>
+        /// Gets the comma-separated values file to compare.
+        /// </summary>
+        public static IEnumerable GetCsvFileToCompare
+        {
+            get
+            {
+                return FindFiles(FileType.Csv);
+            }
+        }
+
+        /// <summary>
+        /// Get files to compare.
+        /// </summary>
+        /// <returns>
+        /// Pairs of files to compare <see cref="IEnumerable"/>.
+        /// </returns>
+        private static IEnumerable<TestCaseData> FindFiles(FileType type)
+        {
+            Logger.Info("Get Files {0}:", type);
+            var liveFiles = FilesHelper.GetFilesOfGivenType(ProjectBaseConfiguration.DownloadFolderPath, type, "live");
+
+            if (liveFiles != null)
+            {
+                foreach (FileInfo liveFile in liveFiles)
+                {
+                    Logger.Trace("liveFile: {0}", liveFile);
+
+                    var fileNameBranch = liveFile.Name.Replace("live", "branch");
+                    var testCaseName = liveFile.Name.Replace("_" + "live", string.Empty);
+
+                    TestCaseData data = new TestCaseData(liveFile.Name, fileNameBranch);
+                    data.SetName(Regex.Replace(testCaseName, @"[.]+|\s+", "_"));
+ 
+                    Logger.Trace("file Name Short: {0}", testCaseName);
+
+                    yield return data;
+                }
+            }
+        }
+    }
+}
+```
+
+[ProjectBaseConfiguration](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectBaseConfiguration.cs) class 
