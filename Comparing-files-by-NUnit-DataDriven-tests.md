@@ -5,6 +5,7 @@ All files in given folder will be find and paired. Files from each pair will be 
 [[images/ComparingFiles.png]]
 
 All pairs of files will be listed in results as separated tests, with test names the same as files names (without prefixes).
+
 [[images/ComparingFilesResults.png]]
 
 You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
