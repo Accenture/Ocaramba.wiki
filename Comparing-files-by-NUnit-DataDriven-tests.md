@@ -2,6 +2,10 @@ If you need to **compare files** generated during test execution of your applica
 Let say that we are generating a set of files during test execution on **Live** environment and same set of files on **branch** (under development) environment. We can compare those files **in one test method**. 
 
 All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. "test_weekly_report_**live**.csv" - "test_weekly_report_**branch**.csv". 
+[[images/ComparingFiles.png]]
+
+All pairs of files will be listed in results as separated tests, with test names the same as files names (without prefixes).
+[[images/ComparingFilesResults.png]]
 
 You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
 
