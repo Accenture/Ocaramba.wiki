@@ -4,7 +4,7 @@ Let say that we are generating a set of files during test execution on **Live** 
 All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. "test_weekly_report_**live**.csv" - "test_weekly_report_**branch**.csv". 
 [[images/ComparingFiles.png]]
 
-All pairs of files will be listed in results as separated tests, with test names the same as files names (without prefixes).
+All pairs of files will be listed in results as separated tests, with test names the same as files names (without postfixes).
 
 [[images/ComparingFilesResults.png]]
 
