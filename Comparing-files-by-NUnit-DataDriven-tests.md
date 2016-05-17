@@ -10,7 +10,7 @@ All pairs of files will be listed in results as separated tests, with test names
 
 You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
 
-As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be ease use in C# code, or you can implement your own class for comparing files.
+As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be easily use in C# code, or you can implement your own class for comparing files.
 
 In Objectivity.Test.Automation.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
 
