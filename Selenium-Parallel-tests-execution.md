@@ -77,6 +77,8 @@ One of solution is to use _[RunSettings.runsettings](https://github.com/Objectiv
     <CaptureTraceOutput>false</CaptureTraceOutput>
     <DeleteDeploymentDirectoryAfterTestRunIsComplete>False</DeleteDeploymentDirectoryAfterTestRunIsComplete>
     <DeploymentEnabled>False</DeploymentEnabled>
+<!--<SettingsFile>.\Testsettings.testsettings</SettingsFile>
+    <ForcedLegacyMode>true</ForcedLegacyMode>-->
   </MSTest>
 </RunSettings>
 ```
