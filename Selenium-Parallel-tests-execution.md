@@ -59,26 +59,26 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution)
+More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution). Please notice that currently only Fixtures may be run in parallel with NUnit 3.
 
 ### With Objectivity.Test.Automation.Tests.**MsTest** 
 how set parallel test execution depends on Visual Studio version you using or test runner version. 
-One of solution is to use _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings
-)_ file.
+One of solution is to use _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be find [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<TestSettings name="Local" id="164f37f6-b408-4a43-9caa-97fe6ccd4dc4" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
-  <Description>These are default test settings for a local test run.</Description>
-  <Deployment enabled="false"/>
-  <Execution parallelTestCount = "2">
-	<TestTypeSpecific />
-    <AgentRule name="Execution Agents">
-    </AgentRule>
-  </Execution>
-</TestSettings>
+<RunSettings>
+	<RunConfiguration>
+    <MaxCpuCount>4</MaxCpuCount>
+		<ResultsDirectory>.\</ResultsDirectory>
+	 </RunConfiguration>
+<!-- MSTest adapter -->
+  <MSTest>
+    <CaptureTraceOutput>false</CaptureTraceOutput>
+    <DeleteDeploymentDirectoryAfterTestRunIsComplete>False</DeleteDeploymentDirectoryAfterTestRunIsComplete>
+    <DeploymentEnabled>False</DeploymentEnabled>
+  </MSTest>
+</RunSettings>
 ```
-
-More details can be find here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel)
 
 Please notice that Selenium **IEDriver** doesn't support test execution in parallel.
