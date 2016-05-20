@@ -25,7 +25,7 @@ https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.A
 
 * 1.6 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://visualstudiogallery.msdn.microsoft.com/0da0f6bd-9bb6-4ae3-87a8-537788622f2d[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
 ```
-.\..\..\..\packages\NUnit.ConsoleRunner.3.2.0\tools\nunit3-console.exe YourTestProject.dll
+.\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
 
 2. If you want to use our framework with MsTest
