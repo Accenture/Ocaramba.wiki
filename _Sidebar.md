@@ -4,6 +4,7 @@
    * [First test](First test)
    * [Page Object class](Page Object class)
    * [ProjectTestBase class](ProjectTestBase-class)
+   * [MsTest .runsettings .testsettings](MsTest-.runsettings-.testsettings)
 * [Parallel tests execution](Selenium Parallel tests execution)
 * [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
 * [Comparing files by NUnit DataDriven tests](Comparing-files-by-NUnit-DataDriven-tests)
