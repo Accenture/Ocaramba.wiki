@@ -38,3 +38,5 @@ You can also set the folder where the screenshot or page source will be save:
     <add key="PageSourceFolder" value="c:\Tests\TestOutput"/>
 ...
 ```
+
+With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityBSS/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
