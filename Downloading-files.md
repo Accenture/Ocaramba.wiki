@@ -102,6 +102,8 @@ FileInfo file = FilesHelper.GetLastFile(this.DriverContext.DownloadFolder)
 
 Please notice that all _FilesHelper.**WaitForFile...**_  methods verify also if size of downloaded file is bigger than **0 bytes**.
 
-More examples of downloading files can be find here [DownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs)
+More examples of downloading files can be find here [DownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs).
+
+With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/MsTest-.runsettings-.testsettings).
 
 
