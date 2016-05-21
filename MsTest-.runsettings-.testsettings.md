@@ -1,4 +1,7 @@
 MsTest unit tests in Visual Studio can be configured by using a *.runsettings file or *.testsettings. It depends on Visual Studio version you using or test runner version. 
+
+Both files should be added as a content to your project during installation of each Objectivity.Test.Automation.Common.MsTest nuget package.
+
 One of solution is to use:
 
 * _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be find [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
