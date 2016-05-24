@@ -18,10 +18,16 @@ Set proper ```<add key="protocol" value="http" />``` or ```<add key="protocol" v
 </configuration>
 ```
 
-If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_.
+If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_ (relative).
 ```xml
     <add key="browser" value="FirefoxPortable" />
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" /> 
+```
+
+If you selected _[PhantomJs]http://phantomjs.org/)_ as a browser set proper _PhantomJsPath_ (relative).
+```xml
+    <add key="browser" value="PhantomJs" />
+    <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" /> 
 ```
 Uncomment proxy setting if you are going to use your tests with other tools like e.g. [ZAP](https://www.owasp.org/index.php/ZAP)
 ```xml
