@@ -105,6 +105,8 @@ Full content of _App.config_ file.
     <section name="nlog" type="NLog.Config.ConfigSectionHandler, NLog"/>
     <section name="FirefoxPreferences" type="System.Configuration.NameValueSectionHandler"/>
     <section name="FirefoxExtensions" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="ChromePreferences" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="ChromeExtensions" type="System.Configuration.NameValueSectionHandler"/>
   </configSections>
   <appSettings>
     <!--mandatory keys-->
@@ -115,13 +117,16 @@ Full content of _App.config_ file.
     <!--<add key="browser" value="InternetExplorer" />-->
     <!--<add key="browser" value="Firefox" />-->
     <!--<add key="browser" value="FirefoxPortable" />-->
+    <!--<add key="browser" value="PhantomJs" />-->
     <add key="browser" value="Firefox" />
-    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />   
+    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />
+    <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" />
     <!--<add key="proxy" value="127.0.0.1:9999" />-->
     <!--Timeouts-->
     <add key="longTimeout" value="30" />
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
+    <add key="ImplicitlyWaitMilliseconds" value="200" />
     <!--User credentials-->
     <add key="username" value="admin" />
     <add key="password" value="admin" />
