@@ -24,7 +24,7 @@ If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" /> 
 ```
 
-If you selected _[PhantomJs]http://phantomjs.org/)_ as a browser set proper _PhantomJsPath_ (relative).
+If you selected _[PhantomJs](http://phantomjs.org/)_ as a browser set proper _PhantomJsPath_ (relative).
 ```xml
     <add key="browser" value="PhantomJs" />
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" /> 
