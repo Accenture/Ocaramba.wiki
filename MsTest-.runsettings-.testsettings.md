@@ -25,7 +25,7 @@ One of solution is to use:
 ```
 * Or to use combination of _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file and _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
 
-
+RunSettings.runsettings
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <RunSettings>
@@ -44,6 +44,7 @@ One of solution is to use:
 </RunSettings>
 ```
 
+Testsettings.testsettings
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <TestSettings name="Local" id="164f37f6-b408-4a43-9caa-97fe6ccd4dc4" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
@@ -56,3 +57,5 @@ One of solution is to use:
   </Execution>
 </TestSettings>
 ```
+
+* Or use only _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
