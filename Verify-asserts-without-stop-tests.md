@@ -10,6 +10,12 @@ You can set if screenshot will be taken or page source will be saved in case of 
 
 ```csharp
 Verify.That(this.DriverContext, () => Assert.IsFalse(flag), true, true);
+Verify.That(
+    this.DriverContext,
+    true,
+    false,
+    () => Assert.AreEqual(5 + 7 + 2, forgotPassword.EnterEmail(5, 7, 2)),
+    () => Assert.AreEqual("Your e-mail's been sent!", forgotPassword.ClickRetrievePassword));
 ```
 
 [Verify API](http://objectivitybss.github.io/Test.Automation/html/047d2eaa-104e-3811-42cc-db44ae801c4b.htm)
