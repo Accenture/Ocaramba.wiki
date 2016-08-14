@@ -54,9 +54,9 @@ Click on links to find more details about settings for [taking screen shots: ful
     <add key="GetPageSourceEnabled" value="true"/>
 ```
 
-Description about nlog section can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
+Description about nlog section can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
 
-Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be find [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
+Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
 
 The _DataDrivenFile_ setting in needed only in Objectivity.Test.Automation.Common.NUnit, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/DataDriven-tests-from-Xml-files).
 
