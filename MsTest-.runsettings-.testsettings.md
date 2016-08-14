@@ -4,7 +4,7 @@ Both files should be added as a content to your project during installation of e
 
 One of solution is to use:
 
-* _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be find [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
+* _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be found [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
