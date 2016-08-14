@@ -1,4 +1,4 @@
-That functionality together with JMeter and Teamcity can be used for measuring performance of a web application on the client and server side. More details can be found [here](http://blog.objectivity.co.uk/measuring-performance-of-a-web-application-on-the-client-and-server-side/).
+Our framework allows you to measure average and 90 Percentile action time. That functionality together with JMeter and Teamcity can be used for measuring performance of a web application on the client and server side. More details can be found [here](http://blog.objectivity.co.uk/measuring-performance-of-a-web-application-on-the-client-and-server-side/).
 
 Example of performance test:
 ```csharp
