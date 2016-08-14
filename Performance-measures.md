@@ -22,7 +22,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     }
 }
 ```
-Example of Page Object to use Performance measure functionality from our framework from [here](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/InternetPage.cs):
+Example of Page Object to use Performance measure functionality from our framework, more details [here](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/InternetPage.cs):
 ```csharp
         /// <summary>
         /// Methods for this HomePage
