@@ -1,1 +1,8 @@
-to do
+Web elements locators can be parameterized `"//*[@title='{0}' and @ms.title='{1}']"` by Format method.
+
+Example how to use it:
+```csharp
+private readonly ElementLocator fileLink = new ElementLocator(Locator.CssSelector, "a[href='download/{0}']");
+...
+this.Driver.GetElement(this.fileLink.Format("some-file.txt")).Click();
+```
