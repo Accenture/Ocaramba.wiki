@@ -65,7 +65,7 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 *testName* - Name of the test, use as prefix for test case name
 
-Definition of class DataDrivenHelper can be find [here](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
 2.3 Set tests to use test data from xml file e.g:
 ```csharp
@@ -164,7 +164,7 @@ Names of test remain unchanged e.g:
 
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
  
-2.6 Examples of implementation can be find here: 
+2.6 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
 - [TestData class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
