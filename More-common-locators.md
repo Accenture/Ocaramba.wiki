@@ -1,4 +1,4 @@
-Web element locators in our framework can be parameterized `"//*[@title='{0}' and @ms.title='{1}']"` by using Format method.
+Web element locators in our framework can be parameterized `"//*[@title='{0}' and @ms.title='{1}']"`  by using Format method.
 
 Example how to use it:
 ```csharp
