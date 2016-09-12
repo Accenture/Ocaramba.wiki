@@ -59,7 +59,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/dev/wiki/Framework-Parallel-Test-Execution). Please notice that currently only Fixtures may be run in parallel with NUnit 3.
+More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/docs/wiki/Parallel-Test-Execution). Please notice that currently only Fixtures may be run in parallel with NUnit 3, more details [here](https://github.com/nunit/docs/wiki/Parallelizable-Attribute).
 
 ### With Objectivity.Test.Automation.Tests.**MsTest** 
 how set parallel test execution depends on Visual Studio version you using or test runner version. 
