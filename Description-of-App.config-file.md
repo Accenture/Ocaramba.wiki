@@ -53,7 +53,11 @@ Click on links to find more details about settings for [taking screen shots: ful
     <add key="SeleniumScreenShotEnabled" value="true"/>
     <add key="GetPageSourceEnabled" value="true"/>
 ```
-
+Set UseDefaultFirefoxProfile to true if you want to use default FireFox profile instead of creating new one.
+```xml
+    <!--Use default firefox profile?-->
+    <add key="UseDefaultFirefoxProfile" value="true"/>
+```
 Description about nlog section can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
 
 Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
