@@ -57,6 +57,7 @@ Set UseDefaultFirefoxProfile to true if you want to use default FireFox profile 
 ```xml
     <!--Use default firefox profile?-->
     <add key="UseDefaultFirefoxProfile" value="true"/>
+    <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
 ```
 Description about nlog section can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
 
