@@ -146,6 +146,9 @@ Full content of _App.config_ file.
     <add key="GetPageSourceEnabled" value="true"/>
     <!--DataDrivenFile-->
     <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
+    <!--Use default firefox profile?-->
+    <add key="UseDefaultFirefoxProfile" value="true"/>
+    <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
   </appSettings>
   <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
