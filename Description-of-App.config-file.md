@@ -18,6 +18,11 @@ Set proper ```<add key="protocol" value="http" />``` or ```<add key="protocol" v
 </configuration>
 ```
 
+Option FirefoxUseLegacyImplementation set as true in all App.config files, for Firefox 48 and higher set it to false, more details [here](http://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
+```xml
+<add key="FirefoxUseLegacyImplementation" value="true" />
+```
+
 If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_ (relative).
 ```xml
     <add key="browser" value="FirefoxPortable" />
@@ -124,6 +129,7 @@ Full content of _App.config_ file.
     <!--<add key="browser" value="FirefoxPortable" />-->
     <!--<add key="browser" value="PhantomJs" />-->
     <add key="browser" value="Firefox" />
+    <add key="FirefoxUseLegacyImplementation" value="true" />
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" />
     <!--<add key="proxy" value="127.0.0.1:9999" />-->
