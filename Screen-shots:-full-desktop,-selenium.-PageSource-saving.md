@@ -39,4 +39,4 @@ You can also set the folder where the screenshot or page source will be save:
 ...
 ```
 
-With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/MsTest-.runsettings-.testsettings).
+With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivitLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings).
