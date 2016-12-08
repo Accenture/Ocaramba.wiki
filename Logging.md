@@ -1,6 +1,6 @@
 We are using [NLog](https://github.com/NLog/NLog) in our test framework for logging messages during test execution.
 
-NLog is set in nlog section of [App.config](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config).
+NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config).
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

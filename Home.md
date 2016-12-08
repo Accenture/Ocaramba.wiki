@@ -2,7 +2,7 @@
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
-Project API documentation can be found here: http://objectivitybss.github.io/Test.Automation
+Project API documentation can be found here: http://ObjectivityLtd.github.io/Test.Automation
 
 ### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 
@@ -26,8 +26,8 @@ Projects examples of using Test Framework:
 *     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 *     Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
 
-### Provided features are listed in [README file.](https://github.com/ObjectivityBSS/Test.Automation/blob/master/README.md)
+### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Test.Automation/blob/master/README.md)
 
 #### Where to start?
 -------------
-- See [Getting started](https://github.com/ObjectivityBSS/Test.Automation/wiki/Getting%20started).
+- See [Getting started](https://github.com/ObjectivityLtd/Test.Automation/wiki/Getting%20started).

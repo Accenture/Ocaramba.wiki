@@ -1,4 +1,4 @@
-App.config file should be added as a content to your project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://objectivitybss.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
+App.config file should be added as a content to your project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://ObjectivityLtd.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
 ```csharp
  this.Driver.IsElementPresent(this.downloadPageHeader, BaseConfiguration.ShortTimeout);
 ```
@@ -46,7 +46,7 @@ Set timeouts to better fit performance of your web application under tests.
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
 ```
-Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
+Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityLtd/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityLtd/Test.Automation/wiki/Downloading%20files).
 ```xml
     <!--Downloaded files, screenshots and page source location-->
     <add key="UseCurrentDirectory" value="true"/>
@@ -64,11 +64,11 @@ Set UseDefaultFirefoxProfile to true if you want to use default FireFox profile 
     <add key="UseDefaultFirefoxProfile" value="true"/>
     <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
 ```
-Description about nlog section can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Logging).
+Description about nlog section can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Logging).
 
-Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
+Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
 
-The _DataDrivenFile_ setting in needed only in Objectivity.Test.Automation.Common.NUnit, more details [here](https://github.com/ObjectivityBSS/Test.Automation/wiki/DataDriven-tests-from-Xml-files).
+The _DataDrivenFile_ setting in needed only in Objectivity.Test.Automation.Common.NUnit, more details [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/DataDriven-tests-from-Xml-files).
 
 You can add new settings to App.config file and make them available in your test project by implementing similar methods in e.g. ProjectBaseConfiguration class.
 ```csharp

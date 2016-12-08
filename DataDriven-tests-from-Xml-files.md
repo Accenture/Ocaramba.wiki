@@ -1,6 +1,6 @@
 ### 2. NUnit test framework
 Data driven tests from Xml files are not supported with NUnit by default, 
-but you can use [DataDrivenHelper](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
 
 2.1 Just add xml file with test data to your NUnit project e.g:
@@ -13,7 +13,7 @@ xml files and pass test data to your tests.
 </tests>
 ```
 
-and set proper path (relative) to that file in _[App.config](https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+and set proper path (relative) to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -65,7 +65,7 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 *testName* - Name of the test, use as prefix for test case name
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
 2.3 Set tests to use test data from xml file e.g:
 ```csharp
@@ -165,10 +165,10 @@ Names of test remain unchanged e.g:
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
  
 2.6 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
-- [TestData class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
-- [DataDrivenHelper class](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
-- [XML file with test data](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
+- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
 
 ### 2. MSTest test framework
 Data driven tests from Xml files are supported with MSTest by default.

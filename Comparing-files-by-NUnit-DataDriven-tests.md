@@ -8,13 +8,13 @@ All pairs of files will be listed in results as separated tests, with test names
 
 [[images/ComparingFilesResults.png]]
 
-You can use [FilesHelper.RenameFile](http://objectivitybss.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityBSS/Test.Automation/wiki/Downloading%20files).
+You can use [FilesHelper.RenameFile](http://ObjectivityLtd.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityLtd/Test.Automation/wiki/Downloading%20files).
 
 As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be easily use in C# code, or you can implement your own class for comparing files.
 
 In Objectivity.Test.Automation.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
 
-Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
+Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -62,7 +62,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/CompareFiles.cs)
+NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/CompareFiles.cs)
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 {
@@ -125,4 +125,4 @@ namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 }
 ```
 
-[ProjectBaseConfiguration](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectBaseConfiguration.cs) class 
+[ProjectBaseConfiguration](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectBaseConfiguration.cs) class 

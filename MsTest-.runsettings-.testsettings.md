@@ -4,7 +4,7 @@ Both files should be added as a content to your project during installation of e
 
 One of solution is to use:
 
-* _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be found [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
+* _[RunSettings.runsettings](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file. More details can be found [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -23,7 +23,7 @@ One of solution is to use:
   </MSTest>
 </RunSettings>
 ```
-* Or to use combination of _[RunSettings.runsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file and _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
+* Or to use combination of _[RunSettings.runsettings](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Runsettings.runsettings)_ file and _[Testsettings.testsettings](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
 
 RunSettings.runsettings
 ```xml
@@ -58,4 +58,4 @@ Testsettings.testsettings
 </TestSettings>
 ```
 
-* Or use only _[Testsettings.testsettings](https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
+* Or use only _[Testsettings.testsettings](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.

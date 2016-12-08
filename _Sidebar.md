@@ -8,7 +8,7 @@
 * [Parallel tests execution](Selenium Parallel tests execution)
 * [DataDriven tests from Xml files](DataDriven-tests-from-Xml-files)
 * [Comparing files by NUnit DataDriven tests](Comparing-files-by-NUnit-DataDriven-tests)
-* [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityBSS/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
+* [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityLtd/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
 * [Interact with kendo controls](Interact with kendo controls)
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Downloading files](Downloading files)

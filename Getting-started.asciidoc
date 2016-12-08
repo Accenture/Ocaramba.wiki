@@ -16,12 +16,12 @@ You can do this by selecting the packages via the _Tools>NuGet Package Manager>M
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.NUnit
 ```
-  * 1.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added as a content to you project during installation of _Objectivity.Test.Automation.Common.NUnit_ nuget package. Change settings stored in _App.config_ to target your application under tests.
+  * 1.3 Edit https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added as a content to you project during installation of _Objectivity.Test.Automation.Common.NUnit_ nuget package. Change settings stored in _App.config_ to target your application under tests.
  
-  * 1.4 Create  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during installation of nuget package.
+  * 1.4 Create  https://github.com/ObjectivityLtd/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during installation of nuget package.
 
- * 1.5 Create your https://github.com/ObjectivityBSS/Test.Automation/wiki/First%20test[first test class] inherits 
-https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during installation of nuget package. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityBSS/Test.Automation/wiki/ProjectTestBase-class[here].
+ * 1.5 Create your https://github.com/ObjectivityLtd/Test.Automation/wiki/First%20test[first test class] inherits 
+https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during installation of nuget package. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class[here].
 
 * 1.6 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://visualstudiogallery.msdn.microsoft.com/0da0f6bd-9bb6-4ae3-87a8-537788622f2d[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
 ```
@@ -37,11 +37,11 @@ You can do this by selecting the packages via the _Tools>NuGet Package Manager>M
 ```
 PM> Install-Package Objectivity.Test.Automation.Common.MSTest
 ```
-   * 2.3 Edit https://github.com/ObjectivityBSS/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
+   * 2.3 Edit https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
 
-  * 2.4 Create your first  https://github.com/ObjectivityBSS/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
+  * 2.4 Create your first  https://github.com/ObjectivityLtd/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
 
- * 2.5 Create your https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
-https://github.com/ObjectivityBSS/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityBSS/Test.Automation/wiki/ProjectTestBase-class[here].
+ * 2.5 Create your https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
+https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class[here].
 
-* 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityBSS/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
+* 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
