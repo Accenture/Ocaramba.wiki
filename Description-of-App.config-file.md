@@ -35,10 +35,11 @@ If you selected _[PhantomJs](http://phantomjs.org/)_ as a browser set proper _Ph
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" /> 
 ```
 
-If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set also _DriverCapabilities_.
+If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set also _DriverCapabilities_ and _RemoteWebDriverHub_.
 ```xml
     <add key="browser" value="RemoteWebDriver" />
     <add key="DriverCapabilities" value="Firefox" />
+    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
 ```
 more details [here](Selenium-Grid-support)
 
