@@ -1,4 +1,4 @@
-For Selenium Grid support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_.
+For Selenium Grid support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_ in App.config file.
 
 ```xml
     <add key="browser" value="RemoteWebDriver" />
