@@ -34,6 +34,14 @@ If you selected _[PhantomJs](http://phantomjs.org/)_ as a browser set proper _Ph
     <add key="browser" value="PhantomJs" />
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" /> 
 ```
+
+If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set also _DriverCapabilities_.
+```xml
+    <add key="browser" value="RemoteWebDriver" />
+    <add key="DriverCapabilities" value="Firefox" />
+```
+
+
 Uncomment proxy setting if you are going to use your tests with other tools like e.g. [ZAP](https://www.owasp.org/index.php/ZAP)
 ```xml
     <add key="proxy" value="127.0.0.1:9999" />
