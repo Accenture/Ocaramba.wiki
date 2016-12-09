@@ -1,1 +1,7 @@
-to do
+For Selenium Grid support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_.
+
+```xml
+    <add key="browser" value="RemoteWebDriver" />
+    <add key="DriverCapabilities" value="Firefox" />
+    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
+```
