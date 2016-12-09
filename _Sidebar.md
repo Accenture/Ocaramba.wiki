@@ -19,3 +19,4 @@
 * [Performance measures](Performance measures)
 * [Webdriver Extends](Webdriver Extends)
 * [More common locators](More common locators)
+* [Selenium-Grid-support](Selenium-Grid-support)
