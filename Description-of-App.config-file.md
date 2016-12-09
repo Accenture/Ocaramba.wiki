@@ -137,7 +137,10 @@ Full content of _App.config_ file.
     <!--<add key="browser" value="Firefox" />-->
     <!--<add key="browser" value="FirefoxPortable" />-->
     <!--<add key="browser" value="PhantomJs" />-->
+    <!--<add key="browser" value="RemoteWebDriver" />-->
     <add key="browser" value="Firefox" />
+    <add key="DriverCapabilities" value="Firefox" />
+    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
     <add key="FirefoxUseLegacyImplementation" value="true" />
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" />
