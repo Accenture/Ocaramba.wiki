@@ -40,7 +40,7 @@ If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set als
     <add key="browser" value="RemoteWebDriver" />
     <add key="DriverCapabilities" value="Firefox" />
 ```
-more details [here](elenium-Grid-support)
+more details [here](Selenium-Grid-support)
 
 Uncomment proxy setting if you are going to use your tests with other tools like e.g. [ZAP](https://www.owasp.org/index.php/ZAP)
 ```xml
