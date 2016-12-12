@@ -142,7 +142,6 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <add key="FirefoxUseLegacyImplementation" value="false" />
     <add key="DriverCapabilities" value="Firefox" />
     <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
-    <add key="FirefoxUseLegacyImplementation" value="true" />
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />
     <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" />
     <!--<add key="proxy" value="127.0.0.1:9999" />-->
