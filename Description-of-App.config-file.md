@@ -116,7 +116,7 @@ You can add new settings to App.config file and make them available in your test
         }
 ```
 
-Full content of _App.config_ file.
+Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -139,6 +139,7 @@ Full content of _App.config_ file.
     <!--<add key="browser" value="PhantomJs" />-->
     <!--<add key="browser" value="RemoteWebDriver" />-->
     <add key="browser" value="Firefox" />
+    <add key="FirefoxUseLegacyImplementation" value="false" />
     <add key="DriverCapabilities" value="Firefox" />
     <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
     <add key="FirefoxUseLegacyImplementation" value="true" />
