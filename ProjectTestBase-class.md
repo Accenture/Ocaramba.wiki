@@ -1,4 +1,4 @@
-ProjectTestBase class should be added as a content to you project during installation of nuget package. Implementation of ProjectTestBase classes defers depending on unit test framework you selected to use with our test framework
+ProjectTestBase class should be added as a content to you project during installation of nuget package. Implementation of ProjectTestBase classes differs depending on unit test framework you selected to use with our test framework
 
 * [Objectivity.Test.Automation.Common.NUnit](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs)
 * [Objectivity.Test.Automation.Common.Features](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.Features/ProjectTestBase.cs)
