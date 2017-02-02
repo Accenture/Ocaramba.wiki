@@ -27,7 +27,7 @@ https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.A
 ```
 .\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
-
+* 1.7 You can also clone project example of using our framework Objectivity.Test.Automation.Common with NUnit from [here](https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit)
 2. If you want to use our framework with MsTest
 
   * 2.1. Create a new unit test project in Visual Studio
