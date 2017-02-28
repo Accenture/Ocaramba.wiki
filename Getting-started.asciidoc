@@ -28,7 +28,7 @@ https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.A
 .\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
 
-You can also clone project example of using our framework Objectivity.Test.Automation.Common with NUnit from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit[here]
+You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with NUnit from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit[here] and edit it to target your needs
 
 2. If you want to use our framework with MsTest
 
@@ -47,3 +47,5 @@ PM> Install-Package Objectivity.Test.Automation.Common.MSTest
 https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class[here].
 
 * 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
+
+You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with MsTest from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.MSTest[here] and edit it to target your needs.
