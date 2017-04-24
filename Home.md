@@ -1,5 +1,5 @@
 <img align="left" src="https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common.Documentation/icons/Objectivity_logo_avatar.png">
-### **Test.Automation.Common** framework to automate tests using **Selenium WebDriver** in C#
+Test.Automation.Common framework to automate tests using Selenium WebDriver in C#
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
