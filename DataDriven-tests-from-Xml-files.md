@@ -1,9 +1,9 @@
-### 2. NUnit test framework
+### 1. NUnit test framework
 Data driven tests from Xml files are not supported with NUnit by default, 
 but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
 
-2.1 Just add xml file with test data to your NUnit project e.g:
+1.1 Just add xml file with test data to your NUnit project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <tests>
@@ -25,7 +25,7 @@ and set proper path (relative) to that file in _[App.config](https://github.com/
 </configuration>
 ```
 
-2.2 Create a class for relation between data driven tests and xml file with test data e.g:
+1.2 Create a class for relation between data driven tests and xml file with test data e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 {
@@ -67,7 +67,7 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
-2.3 Set tests to use test data from xml file e.g:
+1.3 Set tests to use test data from xml file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -124,7 +124,7 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 [[images/NUnitDataDrivenTestNames.png]]
 
-2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
+1.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding child element in xml file 
 
 ```xml
@@ -132,7 +132,7 @@ as many time as you need corresponding child element in xml file
 <credential user="wronguser" password="wrongpassword" message="Your username is invalid!"/>
 ```
 
-2.5 If you don't need to set test case name use overridden method
+1.5 If you don't need to set test case name use overridden method
 ```csharp
  public static IEnumerable Links
         {
@@ -164,7 +164,7 @@ Names of test remain unchanged e.g:
 
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
  
-2.6 Examples of implementation can be found here: 
+1.6 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
