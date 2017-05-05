@@ -7,7 +7,8 @@ To get started using **Objectivity Test Framework** create new project in Visual
 
 In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
-1. If you want to use our framework with NUnit
+[start=1]
+ . If you want to use our framework with NUnit
 
   * 1.1. Create a new class library project in Visual Studio
 
@@ -30,7 +31,8 @@ https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.A
 
 You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with NUnit from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit[here] and edit it to target your needs
 
-2. If you want to use our framework with MsTest
+[start=2]
+ . If you want to use our framework with MsTest
 
   * 2.1. Create a new unit test project in Visual Studio
 
@@ -50,6 +52,7 @@ https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.A
 
 You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with MsTest from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.MSTest[here] and edit it to target your needs.
 
-3. If you want to use our framework with SpecFlow
+[start=3]
+ . If you want to use our framework with SpecFlow
 
 You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with SpecFlow from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.Features[here] and edit it to target your needs.
