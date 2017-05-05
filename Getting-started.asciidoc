@@ -49,3 +49,7 @@ https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.A
 * 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
 
 You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with MsTest from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.MSTest[here] and edit it to target your needs.
+
+3. If you want to use our framework with SpecFlow
+
+You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with SpecFlow from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.Features[here] and edit it to target your needs.
