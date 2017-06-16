@@ -23,7 +23,7 @@ Option FirefoxUseLegacyImplementation set as true in all App.config files, for F
 <add key="FirefoxUseLegacyImplementation" value="true" />
 ```
 
-If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_ (relative).
+If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_ (relative) or full path e.g. _D:\FirefoxPortable\FirefoxPortable.exe_.
 ```xml
     <add key="browser" value="FirefoxPortable" />
     <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" /> 
