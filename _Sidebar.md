@@ -20,4 +20,4 @@
 * [Webdriver Extends](Webdriver-Extends)
 * [More common locators](More-common-locators)
 * [Selenium-Grid-support](Selenium-Grid-support)
-* [Advanced Driver Capabilities](Advanced-Driver-Capabilities)
+* [Advanced Browser Capabilities](Advanced-Browser-Capabilities)
