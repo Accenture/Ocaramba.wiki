@@ -6,7 +6,7 @@ This event fires after all the capabilities have bee read from the configuration
 
 ```csharp
 
-// SpecFlow exmaple
+// SpecFlow example
 
 [Binding]
 public class ProjectTestBase : TestBase
