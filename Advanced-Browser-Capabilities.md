@@ -33,7 +33,7 @@ public class ProjectTestBase : TestBase
         }
 
         // Check for an existing capability
-        if(args.Capabilities.GetCapability("testcapability") != null)
+        if (args.Capabilities.GetCapability("testcapability") != null)
         {
             // Capability Exists
             .... Do something ....
