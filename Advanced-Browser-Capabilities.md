@@ -4,7 +4,7 @@ In some scenarios, you may require more control over the browser capabilities yo
 
 This event fires after all the capabilities have bee read from the configuration file, but before the driver is created.  It can be useful for creating runtime dependent capabilities.
 
-`
+```
     [Binding]
     public class ProjectTestBase : TestBase
     {
@@ -46,4 +46,4 @@ This event fires after all the capabilities have bee read from the configuration
             }
         }
     }
-`
+```
