@@ -20,12 +20,12 @@ If you have problem with opening any of sub projects in Microsoft Visual Studio:
 
 Projects examples of using Test Framework:
 
-*     Objectivity.Test.Automation.Tests.Features for Specflow
-*     Objectivity.Test.Automation.Tests.MsTests for MSTest
-*     Objectivity.Test.Automation.Tests.NUnit for NUnit
-*     Objectivity.Test.Automation.Tests.xUNIT for xUNIT
-*     Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
-*     Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
+* Objectivity.Test.Automation.Tests.Features for Specflow
+* Objectivity.Test.Automation.Tests.MsTests for MSTest
+* Objectivity.Test.Automation.Tests.NUnit for NUnit
+* Objectivity.Test.Automation.Tests.xUNIT for xUNIT
+* Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
+* Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
 
 ### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Test.Automation/blob/master/README.md)
 
