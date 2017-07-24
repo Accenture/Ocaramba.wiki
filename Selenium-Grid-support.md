@@ -1,4 +1,4 @@
-For Selenium Grid support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_ in App.config file.
+For [SeleniumGrid](https://github.com/SeleniumHQ/selenium/wiki/Grid2), [SauceLab](https://saucelabs.com/) and [Browserstack](https://www.browserstack.com/) support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_ in App.config file.
 
 ```xml
     <add key="browser" value="RemoteWebDriver" />
@@ -7,3 +7,8 @@ For Selenium Grid support  set _RemoteWebDriver_ as a browser, _DriverCapabiliti
 ```
 
 to start Selenium Grid hub and nodes follow the [instructions](https://github.com/SeleniumHQ/selenium/wiki/Grid2) 
+
+You can set any additional DriverCapabilities in app.config, section _DriverCapabilities_. There you can define what kind capabilties you want to add. Example:
+
+<add key="browserstack.user" value="USERNAME"/>
+ <add key="browserstack.key" value="ACCESS_KEY"/>
