@@ -10,5 +10,9 @@ to start Selenium Grid hub and nodes follow the [instructions](https://github.co
 
 You can set any additional DriverCapabilities in app.config, section _DriverCapabilities_. There you can define what kind capabilties you want to add. Example:
 
-<add key="browserstack.user" value="USERNAME"/>
- <add key="browserstack.key" value="ACCESS_KEY"/>
+```xml
+<DriverCapabilities>
+  <add key="browserstack.user" value="USERNAME"/>
+  <add key="browserstack.key" value="ACCESS_KEY"/>
+ </DriverCapabilities>
+```
