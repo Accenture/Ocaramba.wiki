@@ -54,5 +54,6 @@ You can also *clone* project example of using our framework Objectivity.Test.Aut
 
 [start=3]
  . If you want to use our framework with SpecFlow
+First install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. more details here http://specflow.org/getting-started/
 
 You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with SpecFlow from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.Features[here] and edit it to target your needs.
