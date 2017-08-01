@@ -22,6 +22,7 @@ If you have problem with opening any of sub projects in Microsoft Visual Studio:
 
 Projects examples of using Test Framework:
 
+* Objectivity.Test.Automation.Tests.Angular for AngularJS
 * Objectivity.Test.Automation.Tests.Features for Specflow
 * Objectivity.Test.Automation.Tests.MsTests for MSTest
 * Objectivity.Test.Automation.Tests.NUnit for NUnit
