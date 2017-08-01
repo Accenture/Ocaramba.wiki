@@ -73,6 +73,10 @@ Set UseDefaultFirefoxProfile to true if you want to use default FireFox profile 
     <add key="UseDefaultFirefoxProfile" value="true"/>
     <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
 ```
+Set SynchronizationWithAngularEnabled to true if you want to enable synchronization with AngularJS.
+```xml
+<add key="SynchronizationWithAngularEnabled" value="true"/>
+```
 Description about nlog section can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Logging).
 
 Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
@@ -164,6 +168,8 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <add key="GetPageSourceEnabled" value="true"/>
     <!--DataDrivenFile-->
     <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
+    <!--Enable or disable synchronization with AngularJS-->    
+    <add key="SynchronizationWithAngularEnabled" value="false"/>
     <!--Use default firefox profile?-->
     <add key="UseDefaultFirefoxProfile" value="true"/>
     <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
