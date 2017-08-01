@@ -47,3 +47,4 @@ Synchronization is added in GetElement function. If feature is enabled framework
         }
 ```
 ### Enabling AngularJS synchronization from App.config
+To enable feature line `<add key="SynchronizationWithAngularEnabled" value="true"/>` need to be added to App.config.
