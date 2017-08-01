@@ -1,4 +1,5 @@
-# Wait for angular function
+Following functionalities were implemented for AngularJS support.
+### Wait for Angular method.
 ```csharp        
 public static void WaitForAngular(this IWebDriver webDriver, double timeout)
         {
@@ -20,5 +21,29 @@ public static void WaitForAngular(this IWebDriver webDriver, double timeout)
             }
         }
 ```
-# Synchronize with angular
-# Enabling angular synchronization from App.config
+### Synchronize with Angular.
+Synchronization is added in GetElement function. If feature is enabled framework will wait for Angular process to be finished. 
+```csharp
+ public static IWebElement GetElement(this ISearchContext element, ElementLocator locator, double timeout, Func<IWebElement, bool> condition, [Optional] string customMessage)
+        {
+            if (BaseConfiguration.SynchronizationWithAngularEnabled)
+            {
+                element.ToDriver().WaitForAngular();
+            }
+
+            var by = locator.ToBy();
+
+            var wait = new WebDriverWait(element.ToDriver(), TimeSpan.FromSeconds(timeout)) { Message = customMessage };
+            wait.IgnoreExceptionTypes(typeof(StaleElementReferenceException));
+
+            wait.Until(
+                    drv =>
+                    {
+                        var ele = element.FindElement(@by);
+                        return condition(ele);
+                    });
+
+            return element.FindElement(@by);
+        }
+```
+### Enabling AngularJS synchronization from App.config
