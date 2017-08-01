@@ -1,6 +1,6 @@
 # Wait for angular function
-csharp
-```        public static void WaitForAngular(this IWebDriver webDriver, double timeout)
+```csharp        
+public static void WaitForAngular(this IWebDriver webDriver, double timeout)
         {
             try
             {
@@ -18,6 +18,7 @@ csharp
             {
                 Logger.Info("Wait for angular invalid operation exception.");
             }
-        }```
+        }
+```
 # Synchronize with angular
 # Enabling angular synchronization from App.config
