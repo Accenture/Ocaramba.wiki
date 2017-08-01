@@ -21,4 +21,4 @@
 * [More common locators](More-common-locators)
 * [Selenium-Grid-support](Selenium-Grid-support)
 * [Advanced Browser Capabilities](Advanced-Browser-Capabilities)
-* [AngularJS synchronization](Advanced-Browser-Capabilities)
+* [AngularJS synchronization](Angular-support)
