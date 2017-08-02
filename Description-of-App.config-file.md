@@ -155,6 +155,7 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <add key="mediumTimeout" value="10"/>
     <add key="shortTimeout" value="3"/>
     <add key="ImplicitlyWaitMilliseconds" value="200"/>
+    <!--Enable or disable synchronization with AngularJS-->
     <add key="SynchronizationWithAngularEnabled" value="true"/>
     <!--nlog trace level must be set to "trace" for at least one logger to see EventFiringWebDriver logs-->
     <add key="EnableEventFiringWebDriver" value="false"/>
@@ -202,5 +203,4 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <!-->add key="CapabilityName" value=""/-->
   </DriverCapabilities>
 <startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
-
 ```
