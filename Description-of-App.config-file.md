@@ -130,33 +130,37 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <section name="FirefoxExtensions" type="System.Configuration.NameValueSectionHandler"/>
     <section name="ChromePreferences" type="System.Configuration.NameValueSectionHandler"/>
     <section name="ChromeExtensions" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="DriverCapabilities" type="System.Configuration.NameValueSectionHandler"/>
   </configSections>
   <appSettings>
     <!--mandatory keys-->
-    <add key="protocol" value="http" />
-    <add key="host" value="the-internet.herokuapp.com" />
-    <add key="url" value="" />
+    <add key="protocol" value="http"/>
+    <add key="host" value="www.protractortest.org"/>
+    <add key="url" value=""/>
+    <!--<add key="browser" value="Safari" />-->
     <!--<add key="browser" value="Chrome" />-->
     <!--<add key="browser" value="InternetExplorer" />-->
-    <!--<add key="browser" value="Firefox" />-->
     <!--<add key="browser" value="FirefoxPortable" />-->
     <!--<add key="browser" value="PhantomJs" />-->
+    <add key="browser" value="Firefox"/>
     <!--<add key="browser" value="RemoteWebDriver" />-->
-    <add key="browser" value="Firefox" />
-    <add key="FirefoxUseLegacyImplementation" value="false" />
-    <add key="DriverCapabilities" value="Firefox" />
-    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
-    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" />
-    <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" />
+    <add key="FirefoxUseLegacyImplementation" value="true"/>
+    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe"/>
+    <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\"/>
+    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub"/>
+    <add key="DriverCapabilities" value="Chrome"/>
     <!--<add key="proxy" value="127.0.0.1:9999" />-->
     <!--Timeouts-->
-    <add key="longTimeout" value="30" />
-    <add key="mediumTimeout" value="10" />
-    <add key="shortTimeout" value="3" />
-    <add key="ImplicitlyWaitMilliseconds" value="200" />
+    <add key="longTimeout" value="30"/>
+    <add key="mediumTimeout" value="10"/>
+    <add key="shortTimeout" value="3"/>
+    <add key="ImplicitlyWaitMilliseconds" value="200"/>
+    <add key="SynchronizationWithAngularEnabled" value="true"/>
+    <!--nlog trace level must be set to "trace" for at least one logger to see EventFiringWebDriver logs-->
+    <add key="EnableEventFiringWebDriver" value="false"/>
     <!--User credentials-->
-    <add key="username" value="admin" />
-    <add key="password" value="admin" />
+    <add key="username" value="admin"/>
+    <add key="password" value="admin"/>
     <!--Downloaded files, screenshots and page source location-->
     <add key="UseCurrentDirectory" value="true"/>
     <add key="DownloadFolder" value="\TestOutput"/>
@@ -166,27 +170,20 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
     <add key="FullDesktopScreenShotEnabled" value="true"/>
     <add key="SeleniumScreenShotEnabled" value="true"/>
     <add key="GetPageSourceEnabled" value="true"/>
-    <!--DataDrivenFile-->
-    <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
-    <!--Enable or disable synchronization with AngularJS-->    
-    <add key="SynchronizationWithAngularEnabled" value="false"/>
     <!--Use default firefox profile?-->
-    <add key="UseDefaultFirefoxProfile" value="true"/>
-    <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
+    <add key="UseDefaultFirefoxProfile" value="false"/>
+    <add key="PathToFirefoxProfile" value="C:\Users\ci_objectivity\AppData\Roaming\Mozilla\Firefox\Profiles"/>
+    <!--DataDrivenFile-->
+    <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml"/>
   </appSettings>
-  <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.nlog-project.org/schemas/NLog.xsd NLog.xsd"
-      autoReload="true"
-      throwExceptions="false"
-      internalLogLevel="Off" internalLogFile="c:\temp\nlog-internal.log" >
+  <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.nlog-project.org/schemas/NLog.xsd NLog.xsd" autoReload="true" throwExceptions="false" internalLogLevel="Off" internalLogFile="c:\temp\nlog-internal.log">
     <targets>
-      <target name="logfile" xsi:type="File" fileName="${basedir}\Test.log" layout="${longdate}|${level}|${callsite}|${message}" />
+      <target name="logfile" xsi:type="File" fileName="${basedir}\Test.log" layout="${longdate}|${level}|${callsite}|${message}"/>
       <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${callsite}|${message}"/>
     </targets>
     <rules>
-      <logger name="*" minlevel="Trace" writeTo="logfile" />
-      <logger name="*" minlevel="Debug" writeTo="console" />
+      <logger name="*" minlevel="Trace" writeTo="logfile"/>
+      <logger name="*" minlevel="Debug" writeTo="console"/>
     </rules>
   </nlog>
   <FirefoxPreferences>
@@ -201,5 +198,9 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/
   <ChromeExtensions>
     <!-->add key="ChromePluginName.crx" value=""/-->
   </ChromeExtensions>
-</configuration>
+  <DriverCapabilities>
+    <!-->add key="CapabilityName" value=""/-->
+  </DriverCapabilities>
+<startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
+
 ```
