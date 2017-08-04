@@ -13,6 +13,14 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Tes
 * **Objectivity.Test.Automation.Common.xUnit [nuget](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUnit/)**
 
 Checkout the code to see the implementation of framework and examples how to use it.
+
+*    Firefox Driver
+
+Option FirefoxUseLegacyImplementation is set as true in all App.config files, for Firefox 48 and higher set it to false, more details [here](https://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
+```
+<add key="FirefoxUseLegacyImplementation" value="true" />
+```
+
 If you have problem with opening any of sub projects in Microsoft Visual Studio:
 *    -run "_.nuget\NuGet.exe restore_" command in command line in folder with solution file TestFramework.sln
 
