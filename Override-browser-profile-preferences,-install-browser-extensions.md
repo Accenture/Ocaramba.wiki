@@ -17,3 +17,11 @@ Our framework supports overriding browser profile preferences set in [DriverCont
   </ChromeExtensions>
 </configuration>
 ```
+
+
+To start e.g. FireFox with FireBug extension copy firebug-x.x.x-fx.xpi file to _bin_ folder of your project and add this section to your _App.config_ file
+```xml
+  <FirefoxExtensions>
+    <add key="firebug-2.0.19-fx.xpi" value=""/>
+  </FirefoxExtensions>
+```
