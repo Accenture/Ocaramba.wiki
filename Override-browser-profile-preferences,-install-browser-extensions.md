@@ -25,3 +25,10 @@ To start e.g. FireFox with FireBug extension copy firebug-x.x.x-fx.xpi file to _
     <add key="firebug-2.0.19-fx.xpi" value=""/>
   </FirefoxExtensions>
 ```
+
+In order to start FireFox with default firefox profile edit following section in  your _App.config_ file, set proper path to FireFox default profile.
+
+```xml
+<!--Use default firefox profile?-->
+<add key="UseDefaultFirefoxProfile" value="true"/>
+<add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles"/>
