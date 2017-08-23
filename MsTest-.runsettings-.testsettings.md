@@ -59,3 +59,6 @@ Testsettings.testsettings
 ```
 
 * Or use only _[Testsettings.testsettings](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Testsettings.testsettings)_ file.
+
+* In Visual Studio remember to set proper configuration file in _Test_ menu
+[[images/testsettings.png]]
