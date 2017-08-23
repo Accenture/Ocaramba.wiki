@@ -25,6 +25,12 @@ To start e.g. FireFox with FireBug extension copy firebug-x.x.x-fx.xpi file to _
     <add key="firebug-2.0.19-fx.xpi" value=""/>
   </FirefoxExtensions>
 ```
+To overwrite any Firefox preferences or add new one add this section to your _App.config_ file
+```xml
+ <FirefoxPreferences>
+    <add key="network.automatic-ntlm-auth.trusted-uris" value="servername1,servername2" />
+  </FirefoxPreferences>
+```
 
 In order to start FireFox with default firefox profile edit following section in  your _App.config_ file, set proper path to FireFox default profile.
 
