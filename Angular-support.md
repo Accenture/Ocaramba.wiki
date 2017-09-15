@@ -24,16 +24,17 @@ public static void WaitForAngular(this IWebDriver webDriver, double timeout)
 ### Synchronize with Angular.
 Synchronization is added in GetElement function. If feature is enabled framework will wait for Angular process to be finished. 
 ```csharp
- public static IWebElement GetElement(this ISearchContext element, ElementLocator locator, double timeout, Func<IWebElement, bool> condition, [Optional] string customMessage)
+         public static IWebElement GetElement(this ISearchContext element, ElementLocator locator, double timeout, Func<IWebElement, bool> condition, [Optional] string customMessage)
         {
-            if (BaseConfiguration.SynchronizationWithAngularEnabled)
+            var driver = element.ToDriver();
+            if (DriversCustomSettings.IsDriverSynchronizationWithAngular(driver))
             {
-                element.ToDriver().WaitForAngular();
+                driver.WaitForAngular();
             }
 
             var by = locator.ToBy();
 
-            var wait = new WebDriverWait(element.ToDriver(), TimeSpan.FromSeconds(timeout)) { Message = customMessage };
+            var wait = new WebDriverWait(driver, TimeSpan.FromSeconds(timeout)) { Message = customMessage };
             wait.IgnoreExceptionTypes(typeof(StaleElementReferenceException));
 
             wait.Until(
@@ -46,7 +47,8 @@ Synchronization is added in GetElement function. If feature is enabled framework
             return element.FindElement(@by);
         }
 ```
-### Enabling AngularJS synchronization from App.config
-To enable feature line `<add key="SynchronizationWithAngularEnabled" value="true"/>` need to be added to App.config.
+### Enabling AngularJS synchronization from the code
+To enable feature line this.Driver.SynchronizeWithAngular(true); need to be added.
+To disable this.Driver.SynchronizeWithAngular(false);
 ### Remarks
 Please notice that sychronization will not work when default FindElement is using instead of GetElement from the framework.
