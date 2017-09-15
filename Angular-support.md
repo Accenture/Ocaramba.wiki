@@ -48,7 +48,7 @@ public static IWebElement GetElement(this ISearchContext element, ElementLocator
         }
 ```
 ### Enabling AngularJS synchronization from the code
-To enable feature line this.Driver.SynchronizeWithAngular(true); need to be added.
+To enable feature this.Driver.SynchronizeWithAngular(true); need to be added.
 To disable this.Driver.SynchronizeWithAngular(false);
 ### Remarks
 Please notice that sychronization will not work when default FindElement is using instead of GetElement from the framework.
