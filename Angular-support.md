@@ -24,7 +24,7 @@ public static void WaitForAngular(this IWebDriver webDriver, double timeout)
 ### Synchronize with Angular.
 Synchronization is added in GetElement function. If feature is enabled framework will wait for Angular process to be finished. 
 ```csharp
-         public static IWebElement GetElement(this ISearchContext element, ElementLocator locator, double timeout, Func<IWebElement, bool> condition, [Optional] string customMessage)
+public static IWebElement GetElement(this ISearchContext element, ElementLocator locator, double timeout, Func<IWebElement, bool> condition, [Optional] string customMessage)
         {
             var driver = element.ToDriver();
             if (DriversCustomSettings.IsDriverSynchronizationWithAngular(driver))
