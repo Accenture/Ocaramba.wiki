@@ -12,8 +12,7 @@ xml files and pass test data to your tests.
   <links number="3"/>
 </tests>
 ```
-
-and set proper path (relative) to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
