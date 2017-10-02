@@ -1,6 +1,9 @@
 <img align="left" src="https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common.Documentation/icons/Objectivity_logo_avatar.png">
 Test.Automation.Common framework to automate tests using Selenium WebDriver in C#
 
+[![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk/branch/master?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation/branch/master)
+[![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation)
+
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
 Project API documentation can be found here: http://ObjectivityLtd.github.io/Test.Automation
