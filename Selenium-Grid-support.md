@@ -16,3 +16,14 @@ You can set any additional DriverCapabilities in app.config, section _DriverCapa
   <add key="browserstack.key" value="ACCESS_KEY"/>
  </DriverCapabilities>
 ```
+
+You can run tests on [BrowserStack](https://www.browserstack.com) by setting e.g.
+```xml
+    <add key="browser" value="RemoteWebDriver" />
+    <add key="DriverCapabilities" value="Firefox" />
+    <add key="RemoteWebDriverHub" value="http://hub-cloud.browserstack.com/wd/hub" />
+<DriverCapabilities>
+  <add key="browserstack.user" value="USERNAME"/>
+  <add key="browserstack.key" value="ACCESS_KEY"/>
+ </DriverCapabilities>
+```
