@@ -10,10 +10,10 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Tes
 
 ### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 
-* **Objectivity.Test.Automation.Common.NUnit [![NuGet Package](https://img.shields.io/nuget/v/Objectivity.Test.Automation.Common.NUnit.svg)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/)**
-* **Objectivity.Test.Automation.Common.Features [![NuGet Package](https://img.shields.io/nuget/v/Objectivity.Test.Automation.Common.Features.svg)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/)**
-* **Objectivity.Test.Automation.Common.MsTest [![NuGet Package](https://img.shields.io/nuget/v/Objectivity.Test.Automation.Common.MsTest.svg)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/)**
-* **Objectivity.Test.Automation.Common.xUnit [![NuGet Package](https://img.shields.io/nuget/v/Objectivity.Test.Automation.Common.xUnit.svg)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUnit/)**
+* **Objectivity.Test.Automation.Common.NUnit [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.NUnit)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/)**
+* **Objectivity.Test.Automation.Common.Features [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.Features)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/)**
+* **Objectivity.Test.Automation.Common.MsTest [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.MsTest)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/)**
+* **Objectivity.Test.Automation.Common.xUnit [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.xUnit)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUnit/)**
 
 Checkout the code to see the implementation of framework and examples how to use it.
 
