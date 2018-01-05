@@ -107,7 +107,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit
 }
 
 ```
-Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/BrowserStackParallelCrossBrowser/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "BrowserStack":
+Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/BrowserStackParallelCrossBrowser/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "BrowserStack". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -124,6 +124,7 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
  <appSettings>
 ...
     <add key="browser" value="RemoteWebDriver"/>
+    <add key="RemoteWebDriverHub" value="http://hub-cloud.browserstack.com/wd/hub"/>
     <add key="DriverCapabilities" value="BrowserStack"/>
   </appSettings>
 ...
