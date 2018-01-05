@@ -119,6 +119,7 @@ You can add new settings to App.config file and make them available in your test
             get { return Convert.ToDouble(ConfigurationManager.AppSettings["MyNewDoubleSetting"], CultureInfo.CurrentCulture); }
         }
 ```
+You can update App.config file by powershell script before test execution, more details [here](/Update-App.config-file-before-test-execution)
 
 Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config)_ file.
 ```xml
