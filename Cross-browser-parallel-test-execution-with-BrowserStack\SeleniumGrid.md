@@ -23,7 +23,6 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
         }
 
         [Test]
-        [Category("PhantomJs")]
         public void ContextMenuTest()
         {
             const string H3Value = "Context Menu";
