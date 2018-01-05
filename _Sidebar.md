@@ -22,3 +22,4 @@
 * [Selenium-Grid-support](Selenium-Grid-support)
 * [Advanced Browser Capabilities](Advanced-Browser-Capabilities)
 * [AngularJS synchronization](Angular-support)
+* [Update App.config](Update-App.config-file-before-test-execution)
