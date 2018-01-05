@@ -169,4 +169,4 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
 <startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
 ```
 
-You can also execute tests in parallel on one browser and repeat it for different browsers. Here [Update App.config](Update-App.config-file-before-test-execution) instruction how App.config file can be modified by powershell script.
+You can also execute tests in parallel on one browser and repeat it for different browsers. Here you can found [Update App.config](Update-App.config-file-before-test-execution) instruction how App.config file can be modified by powershell script.
