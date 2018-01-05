@@ -58,7 +58,6 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     }
 }
 ```
-
 More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/docs/wiki/Parallel-Test-Execution). Please notice that currently only Fixtures may be run in parallel with NUnit 3, more details [here](https://github.com/nunit/docs/wiki/Parallelizable-Attribute).
 
 ### With Objectivity.Test.Automation.Tests.**MsTest** 
@@ -67,4 +66,4 @@ More details can be found here [MsTest .runsettings .testsettings](https://githu
 
 Please notice that Selenium **IEDriver** doesn't support test execution in parallel.
 
-Running test in parallel on different browsers at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support). More details [here](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid/)
+Running tests in parallel on different browsers at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support). More details [here](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid/)
