@@ -1,4 +1,4 @@
-Our framework supports **parallel test execution**, how to enable it in your test project depends on selected **Unit** framework:
+Our framework supports **parallel test execution** in one browser at the same time, how to enable it in your test project depends on selected **Unit** framework:
 
 ### With Objectivity.Test.Automation.Tests.**NUnit** 
 you have to add the attribute to the test classes _ParallelScope.Fixtures_ indicates that fixtures may be run in parallel with one another.
@@ -66,3 +66,5 @@ how set parallel test execution depends on Visual Studio version you using or te
 More details can be found here [MsTest .runsettings .testsettings](https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings).
 
 Please notice that Selenium **IEDriver** doesn't support test execution in parallel.
+
+Running test in parallel on different browsers at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support). More details [here](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid/)
