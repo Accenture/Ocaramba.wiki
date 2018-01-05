@@ -121,6 +121,7 @@ You can add new settings to App.config file and make them available in your test
 ```
 You can update App.config file by powershell script before test execution, more details [here](
 https://github.com/ObjectivityLtd/Test.Automation/wiki/Update-App.config-file-before-test-execution)
+
 Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
