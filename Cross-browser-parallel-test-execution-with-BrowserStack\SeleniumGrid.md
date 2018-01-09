@@ -1,6 +1,6 @@
 Running test in parallel on different browsers at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support)
 
-Sample test case: 
+Sample [test case](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -52,7 +52,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-Modify [ProjectTestBase class](https://github.com/ObjectivityLtd/Test.Automation/blob/BrowserStackParallelCrossBrowser/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/ProjectTestBase.cs) to read browsers parameters from App.config section group "environments" for parallel tests:
+Modify [ProjectTestBase class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/ProjectTestBase.cs) to read browsers parameters from App.config section group "environments" for parallel tests:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit
 {
@@ -106,7 +106,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit
 }
 
 ```
-Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/BrowserStackParallelCrossBrowser/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "BrowserStack". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
+Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "BrowserStack". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
