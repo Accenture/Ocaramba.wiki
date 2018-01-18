@@ -233,7 +233,7 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
 
 2.2 DataDrive from Csv file
 
-2.2.1 Just add csv file e.g. DDT.csv with test data to your MSTest project e.g:
+2.2.1 Just add csv file (ANSI coding) e.g. DDT.csv with test data to your MSTest project e.g:
 ```
 user, password, message
 tomsmith,SuperSecretPassword!,You logged into a secure area!
