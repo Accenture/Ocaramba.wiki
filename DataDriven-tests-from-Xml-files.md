@@ -170,9 +170,11 @@ Names of test remain unchanged e.g:
 - [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
 
 ### 2. MSTest test framework
-Data driven tests from Xml files are supported with MSTest by default.
+Data driven tests from Xml or Csv files are supported with MSTest by default.
 
-2.1 Just add xml file with test data to your MSTest project e.g:
+2.1 DataDrive from XML file
+
+2.1.1 Just add xml file with test data to your MSTest project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Rows>
@@ -192,7 +194,7 @@ Data driven tests from Xml files are supported with MSTest by default.
 </Rows>
 ```
 
-2.2 Set tests to use that file e.g:
+2.1.2 Set tests to use that file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.MsTest.Tests
 {
@@ -227,4 +229,33 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
         }
     }
 }
+```
+
+2.2 DataDrive from Csv file
+
+2.2.1 Just add csv file e.g. DDT.csv with test data to your MSTest project e.g:
+```
+user, password, message
+tomsmith,SuperSecretPassword!,You logged into a secure area!
+wronguser,wrongpassword,Your username is invalid!
+```
+
+2.2.2 Set tests to use that file e.g:
+```csharp
+        [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.csv")]
+        [DataSource("Microsoft.VisualStudio.TestTools.DataSource.CSV", "|DataDirectory|\\DDT.csv", "DDT#csv", DataAccessMethod.Sequential)]
+        [TestMethod]
+        public void FormAuthenticationPageCsvDataDrivenTest()
+        {
+            var formFormAuthentication = new InternetPage(this.DriverContext)
+                .OpenHomePage()
+                .GoToFormAuthenticationPage();
+
+            formFormAuthentication.EnterUserName((string)this.TestContext.DataRow["user"]);
+            formFormAuthentication.EnterPassword((string)this.TestContext.DataRow["password"]);
+            formFormAuthentication.LogOn();
+            Verify.That(
+                this.DriverContext,
+                () => Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage));
+        }
 ```
