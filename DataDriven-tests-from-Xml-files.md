@@ -207,9 +207,6 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
     using Objectivity.Test.Automation.Common.Extensions;
     using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
 
-    /// <summary>
-    /// Tests to verify checkboxes tick and Untick.
-    /// </summary>
     [TestClass]
     public class HerokuappTestsMsTest : ProjectTestBase
     {
