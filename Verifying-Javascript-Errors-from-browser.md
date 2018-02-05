@@ -1,12 +1,14 @@
 Our test framework supports Javascript error logging from a browser. In case of any defined Javascript error, the test will fail and log details. 
 To enable Javascript error logging you have to set below flag to trues (default) in App.config file:
+
 `    <add key="JavaScriptErrorLogging" value="true"/>
 `
 
-You can also define which Javascript errors will fail the test. Those ones are defined by default:
+You can also define which Javascript errors will fail the test (also configurable from App.config file). Those ones are defined by default:
 
 `    <add key="JavaScriptErrorTypes" value="SyntaxError,EvalError,ReferenceError,RangeError,TypeError,URIError,Refused to display,Internal Server Error,Cannot read property" />
 `
+
 In case of fail you will see below message:
 > Message: JavaScript errors were not found.>
  
