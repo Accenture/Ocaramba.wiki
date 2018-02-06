@@ -12,9 +12,30 @@ You can also define which Javascript errors will fail the test (also configurabl
 ```
 
 In case of fail you will see below message:
-> Message: JavaScript errors were not found.>
+> Message: JavaScript errors found. See the logs for details.>
  
 And details in a log file:
 
 > 2018-02-05 10:02:34.3895|Error|Objectivity.Test.Automation.Common.DriverContext.LogJavaScriptErrors|JavaScript error(s): 
 http://the-internet.herokuapp.com/javascript_error 6:51 Uncaught TypeError: Cannot read property 'xyz' of undefined> 
+
+Javascript errors are check in ProjectTestBase class in AfterTest() method.
+```csharp
+        public void AfterTest()
+        {
+            this.DriverContext.IsTestFailed = TestContext.CurrentContext.Result.Outcome.Status == TestStatus.Failed || !this.driverContext.VerifyMessages.Count.Equals(0);
+            var filePaths = this.SaveTestDetailsIfTestFailed(this.driverContext);
+            this.SaveAttachmentsToTestContext(filePaths);
+            this.LogTest.LogTestEnding(this.driverContext);
+            var javaScriptErrors = this.DriverContext.LogJavaScriptErrors();
+            if (this.IsVerifyFailedAndClearMessages(this.driverContext) && TestContext.CurrentContext.Result.Outcome.Status != TestStatus.Failed)
+            {
+                Assert.Fail();
+            }
+
+            if (javaScriptErrors)
+            {
+                Assert.Fail("JavaScript errors found. See the logs for details");
+            }
+        }
+```
