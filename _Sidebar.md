@@ -24,4 +24,4 @@
 * [AngularJS synchronization](Angular-support)
 * [Update App.config](Update-App.config-file-before-test-execution)
 * [Cross browser parallel test execution with BrowserStack\SeleniumGrid](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid)
-* [Verifying-Javascript-Errors-from-browser](Verifying-Javascript-Errors-from-browser)
+* [Verifying Javascript Errors from browser](Verifying-Javascript-Errors-from-browser)
