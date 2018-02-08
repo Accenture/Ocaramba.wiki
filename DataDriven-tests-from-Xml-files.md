@@ -256,3 +256,8 @@ wronguser,wrongpassword,Your username is invalid!
                 () => Assert.AreEqual((string)this.TestContext.DataRow["message"], formFormAuthentication.GetMessage));
         }
 ```
+
+2.3 Examples of implementation can be found here: 
+- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
+- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.xml)
+- [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.csv)
