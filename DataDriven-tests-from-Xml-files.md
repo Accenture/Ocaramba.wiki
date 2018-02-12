@@ -1,9 +1,9 @@
-### 1. NUnit test framework
-Data driven tests from Xml files are not supported with NUnit by default, 
-but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+# 1. NUnit test framework
+## 1.1 Data driven tests from Xml files
+Data driven tests from Xml files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
 
-1.1 Just add xml file with test data to your NUnit project e.g:
+### 1.1.1 Just add xml file with test data to your NUnit project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <tests>
@@ -24,7 +24,7 @@ Make sure that file properties "Copy to Output Directory" is set to "Copy always
 </configuration>
 ```
 
-1.2 Create a class for relation between data driven tests and xml file with test data e.g:
+### 1.1.2 Create a class for relation between data driven tests and xml file with test data e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 {
@@ -66,7 +66,7 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
-1.3 Set tests to use test data from xml file e.g:
+### 1.1.3 Set tests to use test data from xml file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -115,7 +115,7 @@ Where
 ```csharp
 [TestCaseSource(typeof(TestData), "Credentials")]
 ```
-*TestData* is a a class for relation between data driven tests and xml file from 2.2
+*TestData* is a a class for relation between data driven tests and xml file from 1.1.2
 
 *"Credentials"* is a method from *TestData* class.
 
@@ -123,7 +123,7 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 [[images/NUnitDataDrivenTestNames.png]]
 
-1.4 If you want to execute any of your test repeatedly with different test data, just repeat 
+### 1.1.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding child element in xml file 
 
 ```xml
@@ -131,7 +131,7 @@ as many time as you need corresponding child element in xml file
 <credential user="wronguser" password="wrongpassword" message="Your username is invalid!"/>
 ```
 
-1.5 If you don't need to set test case name use overridden method
+### 1.1.5 If you don't need to set test case name use overridden method
 ```csharp
  public static IEnumerable Links
         {
@@ -163,18 +163,168 @@ Names of test remain unchanged e.g:
 
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
  
-1.6 Examples of implementation can be found here: 
+### 1.1.6 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 - [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
 
-### 2. MSTest test framework
+## 1.2 Data driven tests from Excel files 
+Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+Excel xlsx files and pass test data to your tests.
+
+### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g:
+
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+ <appSettings>
+...
+   <add key="DataDrivenFileXlsx" value="\DataDriven\DataDriven.xlsx"/>
+...
+ </appSettings>
+</configuration>
+```
+
+### 1.2.2 Create a class for relation between data driven tests and xlsx file with test data e.g:
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+{
+    using System.Collections;
+
+    /// <summary>
+    /// DataDriven methods for NUnit test framework
+    /// </summary>
+    public static class TestData 
+    {
+
+        public static IEnumerable CredentialsExcel
+        {
+            get { return DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "credential", new[] { "user", "password" }, "credentialExcel"); }
+        }
+
+        public static IEnumerable LinksExcel
+        {
+            get { return DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "links"); }
+        }
+    }
+}
+```
+Where calling the method ReadXlsxDataDriveFile()
+```csharp
+DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "credential", new[] { "user", "password" }, "credentialExcel");
+```
+from its definitions:
+```csharp
+ public static IEnumerable<TestCaseData> ReadXlsxDataDriveFile(string path, string sheetName, [Optional] string[] diffParam, [Optional] string testName)
+```
+*path* - Full path to Excel DataDriveFile file
+
+*sheetName* - Name of the sheet at xlsx file.
+
+*diffParam* - Optional values of listed parameters will be used in test case name.
+
+*testName* - Optional name of the test, use as prefix for test case name.
+
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+
+### 1.2.3 Set tests to use test data from xlsx file e.g:
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+{
+    using System.Collections.Generic;
+
+    using global::NUnit.Framework;
+
+    using Objectivity.Test.Automation.Common;
+    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
+    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+
+    [TestFixture]
+    [Parallelizable(ParallelScope.Fixtures)]
+    public class HerokuappTestsNUnit : ProjectTestBase
+    {
+        [Test]
+        [TestCaseSource(typeof(TestData), "CredentialsExcel")]
+        public void FormAuthenticationPageExcelTest(IDictionary<string, string> parameters)
+        {
+            new InternetPage(this.DriverContext).OpenHomePage().GoToFormAuthenticationPage();
+
+            var formFormAuthentication = new FormAuthenticationPage(this.DriverContext);
+            formFormAuthentication.EnterUserName(parameters["user"]);
+            formFormAuthentication.EnterPassword(parameters["password"]);
+            formFormAuthentication.LogOn();
+            Verify.That(
+                this.DriverContext,
+                () => Assert.AreEqual(parameters["message"], formFormAuthentication.GetMessage));
+        }
+        
+        [Test]
+        [TestCaseSource(typeof(TestData), "LinksExcel")]
+        public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<string, string> parameters)
+        {
+            new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
+
+            var links = new ShiftingContentPage(this.DriverContext);
+            Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
+        }
+
+    }
+}
+```
+
+Where 
+```csharp
+[TestCaseSource(typeof(TestData), "CredentialsExcel")]
+```
+*TestData* is a a class for relation between data driven tests and xlsx file from 1.2.2
+
+*"CredentialsExcel"* is a method from *TestData* class.
+
+Names of test are set dynamically by the values of test data read from xlsx file e.g:
+
+[[images/NUnitDataDrivenTestNames.png]]
+
+### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
+as many time as you need corresponding row in xlsx file 
+
+
+### 1.2.5 If you don't need to set test case name use overridden method
+```csharp
+        public static IEnumerable LinksExcel
+        {
+            get { return DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "links"); }
+        }
+```
+
+and set test use that method *"Links"*
+```csharp
+[Test]
+[TestCaseSource(typeof(TestData), "LinksExcel")]
+public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<string, string> parameters)
+{
+ new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
+
+ var links = new ShiftingContentPage(this.DriverContext);
+  Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
+}
+```
+
+ 
+### 1.2.6 Examples of implementation can be found here: 
+- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx)
+
+
+# 2. MSTest test framework
 Data driven tests from Xml or Csv files are supported with MSTest by default.
 
-2.1 DataDrive from XML file
+## 2.1 DataDrive from XML file
 
-2.1.1 Just add xml file with test data to your MSTest project e.g:
+### 2.1.1 Just add xml file with test data to your MSTest project e.g:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Rows>
@@ -194,7 +344,7 @@ Data driven tests from Xml or Csv files are supported with MSTest by default.
 </Rows>
 ```
 
-2.1.2 Set tests to use that file e.g:
+### 2.1.2 Set tests to use that file e.g:
 ```csharp
 namespace Objectivity.Test.Automation.Tests.MsTest.Tests
 {
@@ -228,16 +378,16 @@ namespace Objectivity.Test.Automation.Tests.MsTest.Tests
 }
 ```
 
-2.2 DataDrive from Csv file
+## 2.2 DataDrive from Csv file
 
-2.2.1 Just add csv file (ANSI coding) e.g. DDT.csv with test data to your MSTest project e.g:
+### 2.2.1 Just add csv file (ANSI coding) e.g. DDT.csv with test data to your MSTest project e.g:
 ```
 user, password, message
 tomsmith,SuperSecretPassword!,You logged into a secure area!
 wronguser,wrongpassword,Your username is invalid!
 ```
 
-2.2.2 Set tests to use that file e.g:
+### 2.2.2 Set tests to use that file e.g:
 ```csharp
         [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.csv")]
         [DataSource("Microsoft.VisualStudio.TestTools.DataSource.CSV", "|DataDirectory|\\DDT.csv", "DDT#csv", DataAccessMethod.Sequential)]
@@ -257,7 +407,7 @@ wronguser,wrongpassword,Your username is invalid!
         }
 ```
 
-2.3 Examples of implementation can be found here: 
+## 2.3 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
 - [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.xml)
 - [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.csv)
