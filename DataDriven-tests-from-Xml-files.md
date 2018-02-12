@@ -300,7 +300,7 @@ as many time as you need corresponding row in xlsx file
         }
 ```
 
-and set test use that method *"Links"*
+and set test use that method *"LinksExcel"*
 ```csharp
 [Test]
 [TestCaseSource(typeof(TestData), "LinksExcel")]
