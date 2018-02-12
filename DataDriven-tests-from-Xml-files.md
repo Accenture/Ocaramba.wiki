@@ -171,7 +171,7 @@ Names of test remain unchanged e.g:
 
 ## 1.2 Data driven tests from Excel files 
 Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
-Excel xlsx files and pass test data to your tests.
+Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/).
 
 ### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
 
