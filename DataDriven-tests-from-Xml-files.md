@@ -313,6 +313,7 @@ public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<strin
 }
 ```
 
+Name of test will be set from name of Excel sheet plus row number.
  
 ### 1.2.6 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
