@@ -173,7 +173,9 @@ Names of test remain unchanged e.g:
 Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 Excel xlsx files and pass test data to your tests.
 
-### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g:
+### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
+
+[[images/DataDrivenExcelFile.png]]
 
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
 ```xml
@@ -284,7 +286,7 @@ Where
 
 Names of test are set dynamically by the values of test data read from xlsx file e.g:
 
-[[images/NUnitDataDrivenTestNames.png]]
+[[images/DataDrivenExcelFileTestNames.png]]
 
 ### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding row in xlsx file 
