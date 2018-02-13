@@ -229,7 +229,7 @@ from its definitions:
 
 *testName* - Optional name of the test, use as prefix for test case name.
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L124)
 
 ### 1.2.3 Set tests to use test data from xlsx file e.g:
 ```csharp
