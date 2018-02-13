@@ -171,7 +171,7 @@ Names of test remain unchanged e.g:
 
 ## 1.2 Data driven tests from Excel files 
 Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
-Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/).
+Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/). Test data is passed to the test as parameters (key - name of parameter and key value). You can store test data for several tests at separate Excel sheets. Data in first row at each sheet is used for name of parameters - keys.
 
 ### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
 
@@ -287,6 +287,8 @@ Where
 Names of test are set dynamically by the values of test data read from xlsx file e.g:
 
 [[images/DataDrivenExcelFileTestNames.png]]
+
+Only parameters set in _diffParam_ will be used in test case name.
 
 ### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding row in xlsx file 
