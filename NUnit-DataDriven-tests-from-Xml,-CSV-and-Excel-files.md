@@ -170,10 +170,10 @@ Names of test remain unchanged e.g:
 - [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
 
 ## 1.2 Data driven tests from Excel files 
-Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/). Test data is passed to the test as parameters (key - name of parameter and key value). You can store test data for several tests at separate Excel sheets. Data in first row at each sheet is used for name of parameters - keys.
 
-### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
+### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
 
 [[images/DataDrivenExcelFile.png]]
 
@@ -229,7 +229,7 @@ from its definitions:
 
 *testName* - Optional name of the test, use as prefix for test case name.
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L124)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L207)
 
 ### 1.2.3 Set tests to use test data from xlsx file e.g:
 ```csharp
@@ -318,7 +318,7 @@ public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<strin
 Name of test will be set from name of Excel sheet plus row number.
  
 ### 1.2.6 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
-- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
-- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
-- [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx)
+- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx)
