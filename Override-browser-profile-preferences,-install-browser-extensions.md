@@ -2,6 +2,15 @@ Our framework supports overriding browser profile preferences set in [DriverCont
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
+  <configSections>
+    <section name="FirefoxPreferences" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="FirefoxExtensions" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="ChromePreferences" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="ChromeExtensions" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="DriverCapabilities" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="ChromeArguments" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="InternetExplorerPreferences" type="System.Configuration.NameValueSectionHandler"/>
+</configSections>
 ...
   <FirefoxPreferences>
     <add key="PreferenceToBeOverride" value="NewValue" />
@@ -15,6 +24,9 @@ Our framework supports overriding browser profile preferences set in [DriverCont
   <ChromeExtensions>
     <add key="ChromePluginName.crx" value=""/>
   </ChromeExtensions>
+ <InternetExplorerPreferences>
++    <add key="EnsureCleanSession" value="false"/>
++  </InternetExplorerPreferences>
 </configuration>
 ```
 
@@ -25,12 +37,13 @@ To start e.g. FireFox with FireBug extension copy firebug-x.x.x-fx.xpi file to _
     <add key="firebug-2.0.19-fx.xpi" value=""/>
   </FirefoxExtensions>
 ```
-To overwrite any Firefox preferences or add new one add this section to your _App.config_ file
+To overwrite any e.g. Firefox preferences or add new one add this section to your _App.config_ file
 ```xml
  <FirefoxPreferences>
     <add key="network.automatic-ntlm-auth.trusted-uris" value="servername1,servername2" />
   </FirefoxPreferences>
 ```
+With the InternetExplorer you can only override EnsureCleanSession and IgnoreZoomLevel preferences, by default both are set to true in DriverContext class.
 
 In order to start FireFox with default firefox profile edit following section in  your _App.config_ file, set proper path to FireFox default profile.
 
