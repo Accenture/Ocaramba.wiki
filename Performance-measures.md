@@ -1,4 +1,4 @@
-Our framework allows you to measure average and 90 Percentile action time. That functionality together with JMeter and Teamcity can be used for measuring performance of a web application on the client and server side. More details can be found [here](http://blog.objectivity.co.uk/measuring-performance-of-a-web-application-on-the-client-and-server-side/).
+Our framework allows you to measure time any of test step and displays average and 90 Percentile action time. These action time can be displayed as additional tests.  That functionality together with JMeter and Teamcity can be used for measuring performance of a web application on the client and server side. More details can be found [here](http://blog.objectivity.co.uk/measuring-performance-of-a-web-application-on-the-client-and-server-side/).
 
 Example of performance test:
 ```csharp
@@ -11,30 +11,39 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     /// Tests to test framework
     /// </summary>
     [TestFixture]
+    [Parallelizable(ParallelScope.Fixtures)]
     public class PerformanceTestsNUnit : ProjectTestBase
     {
         [Test]
         [Repeat(3)]
-        public void HerokuappTests()
+        public void HerokuappPerfTests()
         {
-            new InternetPage(this.DriverContext).OpenHomePageAndMeasureTime();
+            this.DriverContext.PerformanceMeasures.StartMeasure();
+            InternetPage internet = new InternetPage(this.DriverContext);
+            internet.OpenHomePage();
+            this.DriverContext.PerformanceMeasures.StopMeasure(TestContext.CurrentContext.Test.Name + "LoadingMainPage");
+            this.DriverContext.PerformanceMeasures.StartMeasure();
+            internet.GoToCheckboxesPage();
+            this.DriverContext.PerformanceMeasures.StopMeasure(TestContext.CurrentContext.Test.Name + "LoadingCheckboxesPage");
         }
     }
 }
 ```
-Example of Page Object to use Performance measure functionality from our framework, more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/InternetPage.cs):
+Results of performance measures must be printed in [ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs) clss, more details [here](API). Our framework supports only displaying performance results in TeamCity and AppVeyor.
+Below example of how use it for NUnit. 
 ```csharp
         /// <summary>
-        /// Methods for this HomePage
+        /// After the class.
         /// </summary>
-        /// <returns>Returns Homepage</returns>
-        public InternetPage OpenHomePageAndMeasureTime()
+        [OneTimeTearDown]
+        public void AfterClass()
         {
-            var url = BaseConfiguration.GetUrlValue;
-            this.Driver.NavigateToAndMeasureTime(new Uri(url), waitForAjax: true);
-            Logger.Info(CultureInfo.CurrentCulture, "Opening page {0}", url);
-            return this;
-}
+            PrintPerformanceResultsHelper.PrintAverageDurationMillisecondsInAppVeyor(this.DriverContext.PerformanceMeasures);
+            PrintPerformanceResultsHelper.PrintPercentiles90DurationMillisecondsInAppVeyor(this.DriverContext.PerformanceMeasures);
+            PrintPerformanceResultsHelper.PrintAverageDurationMillisecondsInTeamcity(this.DriverContext.PerformanceMeasures);
+            PrintPerformanceResultsHelper.PrintPercentiles90DurationMillisecondsinTeamcity(this.DriverContext.PerformanceMeasures);
+            this.DriverContext.Stop();
+        }
 ```
 
 Performance class API can be found [here](http://ObjectivityLtd.github.io/Test.Automation/html/611a4090-f274-1c21-b671-93b6053744c6.htm).
