@@ -331,8 +331,7 @@ CSV files and pass test data to your tests. Test data is passed to the test as p
 
 [[images/CsvFile.png]]
 
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[TestData.cs] ->
- CredentialsCSV (https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)_ file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[TestData.cs] -> CredentialsCSV (https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)_ file.
 
 ```     public static IEnumerable CredentialsCSV()
         {
