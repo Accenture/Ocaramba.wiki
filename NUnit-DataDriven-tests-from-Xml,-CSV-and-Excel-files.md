@@ -420,39 +420,16 @@ Where
 
 *"CredentialsCSV"* is a method from *TestData* class.
 
-Names of test are set dynamically by the values of test data read from CSV file e.g:
+Names of test are set dynamically by the values of test data read from CSV file and testName property (testName + diffParam) e.g: creadentialCsv_test111_test222
 
 [[images/DataDrivenExcelFileTestNames.png]]
 
 Only parameters set in _diffParam_ will be used in test case name.
 
-### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
+### 1.3.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding row in CSV file 
 
-### 1.2.5 If you don't need to set test case name use overridden method
-```csharp
-        public static IEnumerable LinksExcel
-        {
-            get { return DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "links"); }
-        }
-```
-
-and set test use that method *"LinksExcel"*
-```csharp
-[Test]
-[TestCaseSource(typeof(TestData), "LinksExcel")]
-public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<string, string> parameters)
-{
- new InternetPage(this.DriverContext).OpenHomePage().GoToShiftingContentPage();
-
- var links = new ShiftingContentPage(this.DriverContext);
-  Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
-}
-```
-
-Name of test will be set from name of Excel sheet plus row number.
- 
-### 1.2.6 Examples of implementation can be found here: 
+### 1.3.5 Examples of implementation can be found here: 
 - [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
