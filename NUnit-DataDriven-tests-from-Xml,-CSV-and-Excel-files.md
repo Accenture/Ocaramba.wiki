@@ -329,7 +329,7 @@ CSV files and pass test data to your tests. Test data is passed to the test as p
 
 ### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
 
-[IMAGELINK]
+[[images/CsvFile.png]]
 
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[TestData.cs] ->
  CredentialsCSV (https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)_ file.
@@ -422,9 +422,7 @@ Where
 
 Names of test are set dynamically by the values of test data read from CSV file and testName property (testName + diffParam) e.g: creadentialCsv_test111_test222
 
-[[images/DataDrivenExcelFileTestNames.png]]
-
-Only parameters set in _diffParam_ will be used in test case name.
+[[images/CsvTestNames.png]]
 
 ### 1.3.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding row in CSV file 
