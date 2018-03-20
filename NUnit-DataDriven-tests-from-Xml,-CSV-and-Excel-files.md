@@ -325,20 +325,22 @@ Name of test will be set from name of Excel sheet plus row number.
 
 ## 1.3 Data driven tests from CSV files 
 Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
-CSV files and pass test data to your tests. Test data is passed to the test as parameters (key - name of parameter and key value). Data in first row at each sheet is used for name of parameters - keys.
+CSV files and pass test data to your tests. Test data is passed to the test as parameters (key - name of parameter and key value). Data in first row is used for name of parameters - keys.
 
-### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
+### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestDataCsv.csv) file with test data to your NUnit project e.g
 
-[[images/CsvFile.png]]
+[[images/CsvFile.PNG]]
 
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[TestData.cs] -> CredentialsCSV (https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)_ file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in [TestData.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs) file.
 
-```     public static IEnumerable CredentialsCSV()
+```csharp
+     public static IEnumerable CredentialsCSV()
         {
             var path = TestContext.CurrentContext.TestDirectory;
             path = string.Format(CultureInfo.CurrentCulture, "{0}{1}", path, @"\DataDriven\TestDataCsv.csv");
             return DataDrivenHelper.ReadDataDriveFileCsv(path, new[] { "user", "password" }, "credentialCsv");
-        }```
+        }
+```
 
 ### 1.3.2 Create a class for relation between data driven tests and CSV file with test data e.g:
 ```csharp
@@ -375,7 +377,7 @@ from its definitions:
 
 *testName* - Name of the test, use as prefix for test case name.
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L207)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118)
 
 ### 1.3.3 Set tests to use test data from CSV file e.g:
 ```csharp
@@ -421,7 +423,7 @@ Where
 
 Names of test are set dynamically by the values of test data read from CSV file and testName property (testName + diffParam) e.g: creadentialCsv_test111_test222
 
-[[images/CsvTestNames.png]]
+[[images/CsvTestNames.PNG]]
 
 ### 1.3.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding row in CSV file 
