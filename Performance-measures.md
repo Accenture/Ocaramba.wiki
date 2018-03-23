@@ -29,7 +29,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     }
 }
 ```
-Results of performance measures must be printed in [ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs) clss, more details [here](http://objectivityltd.github.io/Test.Automation/html/611a4090-f274-1c21-b671-93b6053744c6.htm). Our framework supports only displaying performance results in TeamCity and AppVeyor.
+Results of performance measures must be printed in [ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs) class, more details [here](http://objectivityltd.github.io/Test.Automation/html/611a4090-f274-1c21-b671-93b6053744c6.htm). Our framework supports only displaying performance results in TeamCity and AppVeyor.
 Below example of how use it for NUnit. 
 ```csharp
         /// <summary>
