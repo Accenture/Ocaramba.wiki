@@ -87,6 +87,6 @@ wronguser,wrongpassword,Your username is invalid!
 ```
 
 ## 1.3 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
-- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.xml)
-- [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/3.1.1/Objectivity.Test.Automation.Tests.MsTest/DDT.csv)
+- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
+- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/DDT.xml)
+- [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/DDT.csv)
