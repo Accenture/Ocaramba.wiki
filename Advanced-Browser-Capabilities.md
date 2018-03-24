@@ -84,3 +84,5 @@ public class ProjectTestBase : TestBase
     }
 }
 ```
+
+Example can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/ProjectTestBase.cs)
