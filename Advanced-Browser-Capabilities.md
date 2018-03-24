@@ -1,5 +1,3 @@
-> This feature is currently on the 3.0.6 branch only
-
 In some scenarios, you may require more control over the browser capabilities you set.  You can achieve this by using the **CapabilitiesSet** event against the **DriverContext**.
 
 This event fires after all the capabilities have bee read from the configuration file, but before the driver is created.  It can be useful for creating runtime dependent capabilities.
@@ -30,6 +28,43 @@ public class ProjectTestBase : TestBase
     
     private void DriverContext_CapabilitiesSet(object sender, CapabilitiesSetEventArgs args)
     {
+        if (args == null || args.Capabilities == null)
+        {
+            throw new ArgumentNullException();
+        }
+
+        // Check for an existing capability
+        if (args.Capabilities.GetCapability("testcapability") != null)
+        {
+            // Capability Exists
+            .... Do something ....
+        }
+        else
+        {
+            // Add the capability
+            args.Capabilities.SetCapability("testcapability", ..some value..);
+        }
+    }
+}
+```
+
+```csharp
+
+// NUnit example
+public class ProjectTestBase : TestBase
+    {
+        private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
+
+        private readonly DriverContext
+            driverContext = new DriverContext();
+
+        public ProjectTestBase()
+        {
+            this.driverContext.CapabilitiesSet += this.DriverContext_CapabilitiesSet;
+        }
+
+        private void DriverContext_CapabilitiesSet(object sender, CapabilitiesSetEventArgs args)
+       {
         if (args == null || args.Capabilities == null)
         {
             throw new ArgumentNullException();
