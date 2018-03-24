@@ -31,7 +31,7 @@ If you have problem with opening any of sub projects in Microsoft Visual Studio:
 
 *  Install “SpecFlow” plugin. Select  Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right.
 
-* Install  NUnit 3 Test Adapter to run NUnit tests from Visual Studio. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “NUnit 3 Test Adapter” in the search field at the top right.  https://visualstudiogallery.msdn.microsoft.com/0da0f6bd-9bb6-4ae3-87a8-537788622f2d[NUnit3 Test Adapter] 
+* Install  [NUnit 3 Test Adapter](https://visualstudiogallery.msdn.microsoft.com/0da0f6bd-9bb6-4ae3-87a8-537788622f2d) to run NUnit tests from Visual Studio. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “NUnit 3 Test Adapter” in the search field at the top right.
 
 *    Install Sandcastle Help File Builder (version 2016.4.9 - all features) from [link](https://github.com/EWSoftware/SHFB/releases)
 
