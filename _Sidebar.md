@@ -21,7 +21,7 @@
 * [Webdriver Extends](Webdriver-Extends)
 * [More common locators](More-common-locators)
 * [Selenium-Grid-support](Selenium-Grid-support)
-* [Advanced Browser Capabilities](Advanced-Browser-Capabilities-and-options)
+* [Advanced Browser Capabilities and Options](Advanced-Browser-Capabilities-and-options)
 * [AngularJS synchronization](Angular-support)
 * [Update App.config](Update-App.config-file-before-test-execution)
 * [Cross browser parallel test execution with BrowserStack\SeleniumGrid](Cross-browser-parallel-test-execution-with-BrowserStack-SeleniumGrid)
