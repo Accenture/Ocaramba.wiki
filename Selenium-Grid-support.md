@@ -1,4 +1,4 @@
-For [SeleniumGrid](https://github.com/SeleniumHQ/selenium/wiki/Grid2), [SauceLab](https://saucelabs.com/) and [Browserstack](https://www.browserstack.com/) support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_ in App.config file.
+For [SeleniumGrid](https://github.com/SeleniumHQ/selenium/wiki/Grid2), [SauceLab](https://saucelabs.com/), [TestingBot](https://testingbot.com/) and [Browserstack](https://www.browserstack.com/) support  set _RemoteWebDriver_ as a browser, _DriverCapabilities_ and _RemoteWebDriverHub_ in App.config file.
 
 ```xml
     <add key="browser" value="RemoteWebDriver" />
