@@ -20,6 +20,7 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Tes
 Checkout the code to see the implementation of framework and examples how to use it.
 
 *    Firefox Driver
+We installed 32 bit version of geckodriver for Firefox, if you are using Firefox64 bit you have to uninstall current version and install https://www.nuget.org/packages/Selenium.WebDriver.GeckoDriver.Win64/ in your solution.
 
 Option FirefoxUseLegacyImplementation is set as false in all App.config files, for Firefox 47 and below set it to true, more details [here](https://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
 ```
