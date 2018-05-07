@@ -46,7 +46,7 @@ Projects examples of using Test Framework:
 * Objectivity.Test.Automation.Tests.xUNIT for xUNIT
 * Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
 * Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
-* Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser for cross browser parallel test execution with BrowserStack\SeleniumGrid
+* Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser for cross browser parallel test execution with BrowserStack\SauceLabs\TestingBot\SeleniumGrid
 * Objectivity.Test.Automation.UnitTests for unit test of framework
 
 ### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Test.Automation/blob/master/README.md)
