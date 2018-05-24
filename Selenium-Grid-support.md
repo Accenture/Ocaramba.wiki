@@ -27,3 +27,5 @@ You can run tests on [BrowserStack](https://www.browserstack.com) by setting e.g
   <add key="browserstack.key" value="ACCESS_KEY"/>
  </DriverCapabilities>
 ```
+
+More details [here](Cross-browser-parallel-test-execution-with-SeleniumGrid-or-testing-Cloud-Providers)
