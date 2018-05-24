@@ -1,4 +1,4 @@
-Running test in parallel on different browsers at the same time is possible with [Selenium Grid , [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2) or e.g BrowserStack ](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support)
+Running test in parallel on different browsers at the same time is possible with [Selenium Grid](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support), [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2) or e.g BrowserStack
 
 Sample [test case](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
 ```csharp
@@ -52,61 +52,8 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-Modify [ProjectTestBase class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/ProjectTestBase.cs) to read browsers parameters from App.config section group "environments" for parallel tests:
-```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit
-{
-    using System;
-    using System.Collections.Specialized;
-    using System.Configuration;
-    using System.Globalization;
-    using Common;
-    using Common.Logger;
-    using global::NUnit.Framework;
-    using global::NUnit.Framework.Interfaces;
-    using NLog;
 
-    /// <summary>
-    /// The base class for all tests <see href="https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class">More details on wiki</see>
-    /// </summary>
-    public class ProjectTestBase : TestBase
-    {
-        ...
-        private string environment;
-
-        public ProjectTestBase(string environment)
-        {
-            this.environment = environment;
-            this.driverContext.CapabilitiesSet += this.DriverContext_CapabilitiesSet;
-        }
-        
-        ...
- 
-        private void DriverContext_CapabilitiesSet(object sender, CapabilitiesSetEventArgs args)
-        {
-            if (args == null || args.Capabilities == null)
-            {
-                throw new ArgumentNullException();
-            }
-
-            var settings = ConfigurationManager.GetSection("environments/" + this.environment) as NameValueCollection;
-
-            // if there are any settings
-            if (settings != null)
-             {
-                 // loop through all of them
-                 foreach (string key in settings.AllKeys)
-                 {
-                      Logger.Trace(CultureInfo.CurrentCulture, "Adding driver capability {0}", key);
-                      args.Capabilities.SetCapability(key, settings[key]);
-                  }
-             }
-        }
-    }
-}
-
-```
-Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "BrowserStack". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
+Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "CloudProvider". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -133,6 +80,22 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
     <add key="project" value="Test.Automation"/>
     <add key="browserstack.debug" value="true" />
     <add key="build" value="Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser" />
+    <!--<add key="RemoteWebDriverHub" value="http://ondemand.saucelabs.com:80/wd/hub"/>-->
+    <!--<add key="RemoteWebDriverHub" value="https://hub.testingbot.com/wd/hub/"/>-->
+  <DriverCapabilities>
+    <add key="browserstack.user" value=""/>
+    <add key="browserstack.key" value=""/>
+    <add key="project" value="Test.Automation"/>
+    <add key="browserstack.debug" value="true" />
+    <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
+    <add key="browserstack.networkLogs" value="true" />
+    <!-->testingbot Settings/-->
+    <add key="key" value=""/>
+    <add key="secret" value=""/>
+    <!-->saucelabs Settings/-->
+    <add key="username" value=""/>
+    <add key="accessKey" value=""/>
+    <add key="extendedDebugging" value="true"/>
   </DriverCapabilities>
   <environments>
     <Chrome>
@@ -152,6 +115,9 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
       <add key="os" value="OS X"/>
       <add key="os_version" value="High Sierra"/>
       <add key="name" value="parallel_test" />
+      <!-->testingbot Settings/-->
+      <add key="platform" value="HIGH-SIERRA" />
+      <add key="version" value="11" />
     </Safari>
     <Edge>
     <add key="browser" value="edge" />
