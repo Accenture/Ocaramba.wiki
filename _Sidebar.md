@@ -24,5 +24,5 @@
 * [Advanced Browser Capabilities and Options](Advanced-Browser-Capabilities-and-options)
 * [AngularJS synchronization](Angular-support)
 * [Update App.config](Update-App.config-file-before-test-execution)
-* [Cross browser parallel test execution with BrowserStack\SeleniumGrid](Cross-browser-parallel-test-execution-with-BrowserStack-SeleniumGrid)
+* [Cross browser parallel test execution with testing-Cloud-Providers\SeleniumGrid](Cross-browser-parallel-test-execution-with-SeleniumGrid-or-testing-Cloud-Providers)
 * [Verifying Javascript Errors from browser](Verifying-Javascript-Errors-from-browser)
