@@ -324,14 +324,14 @@ Name of test will be set from name of Excel sheet plus row number.
 - [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx)
 
 ## 1.3 Data driven tests from CSV files 
-Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118) class methods from our Test.Automation framework to read
 CSV files and pass test data to your tests. Test data is passed to the test as parameters (key - name of parameter and key value). Data in first row is used for name of parameters - keys.
 
 ### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestDataCsv.csv) file with test data to your NUnit project e.g
 
 [[images/CsvFile.PNG]]
 
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in [TestData.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs) file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in [TestData.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs#L61) file.
 
 ```csharp
      public static IEnumerable CredentialsCSV()
