@@ -1,10 +1,11 @@
-Our framework supports overriding browser profile preferences set in [DriverContext class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) or adding additional not included in our code and installing browser extensions. It can be done by adding settings in FirefoxPreferences and FirefoxExtensions or ChromePreferences and ChromeExtensions sections of [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config) file. 
+Our framework supports overriding browser profile preferences set in [DriverContext class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) or adding additional not included in our code, passing arguments to browsers and installing browser extensions. It can be done by adding settings in FirefoxPreferences, FirefoxArguments and FirefoxExtensions or ChromePreferences, ChromeArguments and ChromeExtensions sections of [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config) file. 
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
   <configSections>
     <section name="FirefoxPreferences" type="System.Configuration.NameValueSectionHandler"/>
     <section name="FirefoxExtensions" type="System.Configuration.NameValueSectionHandler"/>
+    <section name="FirefoxArguments" type="System.Configuration.NameValueSectionHandler"/>
     <section name="ChromePreferences" type="System.Configuration.NameValueSectionHandler"/>
     <section name="ChromeExtensions" type="System.Configuration.NameValueSectionHandler"/>
     <section name="DriverCapabilities" type="System.Configuration.NameValueSectionHandler"/>
@@ -24,12 +25,20 @@ Our framework supports overriding browser profile preferences set in [DriverCont
   <ChromeExtensions>
     <add key="ChromePluginName.crx" value=""/>
   </ChromeExtensions>
+  <ChromeArguments>
+    <add key="--headless" value=""/>
+  </ChromeArguments>
  <InternetExplorerPreferences>
 +    <add key="EnsureCleanSession" value="false"/>
 +  </InternetExplorerPreferences>
 </configuration>
 ```
-
+To pass arguments to Chrome browser to e.g. start in headless mode add this section to your _App.config_ file
+```xml
+  <ChromeArguments>
+    <add key="--headless" value=""/>
+  </ChromeArguments>
+```
 
 To start e.g. FireFox with FireBug extension copy firebug-x.x.x-fx.xpi file to _bin_ folder of your project and add this section to your _App.config_ file
 ```xml
