@@ -1,0 +1,46 @@
+Our framework allows you to take screenshots: full desktop, selenium full browser, screenshots of elements. It also allows you to save page source. 
+
+Screenshots can be taken automatically in case of test failure by setting it in _app.config_ file:
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+...
+    <!--Screenshots and logging-->
+    <add key="FullDesktopScreenShotEnabled" value="true"/>
+    <add key="SeleniumScreenShotEnabled" value="true"/>
+    <add key="GetPageSourceEnabled" value="true"/>
+...
+</configuration>
+```
+
+Folder where screenshots will be saved is also set in in _app.config_ file:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+...
+    <!--Downloaded files, screenshots and page source location-->
+    <add key="UseCurrentDirectory" value="true"/>
+    <add key="ScreenShotFolder" value="\TestOutput"/>
+    <add key="PageSourceFolder" value="\TestOutput"/>
+...
+</configuration>
+```
+
+Screenshots of elements can be saved to allow you images comparison with e.g baseline:
+
+```csharp
+var el = this.Driver.GetElement(this.menu);
+TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
+```
+more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L104)
+
+Screenshots of specific element within iframe can be taken by passing location of iframe to TakeScreenShotOfElement method:
+
+```csharp
+var iFrame = this.Driver.GetElement(this.iframe);
+int x = iFrame.Location.X;
+int y = iFrame.Location.Y;
+this.Driver.SwitchTo().Frame(0);
+var el = this.Driver.GetElement(this.elelemtInIFrame);
+TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
+```
+more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
