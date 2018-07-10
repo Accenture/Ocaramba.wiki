@@ -25,7 +25,7 @@ Folder where screenshots will be saved is also set in in _app.config_ file:
 </configuration>
 ```
 
-Screenshots of elements can be saved to allow you images comparison with e.g baseline:
+Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
 
 ```csharp
 var el = this.Driver.GetElement(this.menu);
