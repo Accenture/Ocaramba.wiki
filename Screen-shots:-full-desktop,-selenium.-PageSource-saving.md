@@ -45,4 +45,33 @@ TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirect
 ```
 more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
 
-Test example of comparing screen shot of elements using  MagickImage can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46)
+Test example of comparing screen shot of elements using  [ImageMagick](https://www.imagemagick.org/script/index.php), more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46)
+
+```csharp
+        [Test]
+        public void TakingScreehShotsOfElementInIFrameTest()
+        {
+            var internetPage = new InternetPage(this.DriverContext).OpenHomePage();
+            internetPage.GoToIFramePage();
+            
+            IFramePage page = new IFramePage(this.DriverContext);
+            var path = page.TakeScreenShotsOfTextInIFrame(TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "TextWithinIFrame" + BaseConfiguration.TestBrowser);
+            var path2 = TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder + "\\TextWithinIFrameChromeError.png";
+            bool flag = true;
+            using (var img1 = new MagickImage(path))
+            {
+                using (var img2 = new MagickImage(path2))
+                {
+                    using (var imgDiff = new MagickImage())
+                    {
+                        img1.Compose = CompositeOperator.Src;
+                        img1.Compare(img2, new ErrorMetric(), imgDiff);
+                        flag = img1.Equals(img2);
+                        imgDiff.Write(TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder + "\\" + BaseConfiguration.TestBrowser + "TextWithinIFrameDIFF.png");
+                    }
+                }
+            }
+
+            Assert.IsFalse(flag);
+        }
+```
