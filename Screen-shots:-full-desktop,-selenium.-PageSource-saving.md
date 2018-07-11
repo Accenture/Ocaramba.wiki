@@ -1,6 +1,6 @@
 Our framework allows you to take screenshots: full desktop, selenium full browser, screenshots of elements. It also allows you to save page source. 
 
-Screenshots can be taken automatically in case of test failure by setting it in _app.config_ file:
+# Screenshots can be taken automatically in case of test failure by setting it in _app.config_ file:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -25,7 +25,7 @@ Folder where screenshots will be saved is also set in in _app.config_ file:
 </configuration>
 ```
 
-Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
+# Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
 
 ```csharp
 var el = this.Driver.GetElement(this.menu);
@@ -44,3 +44,5 @@ var el = this.Driver.GetElement(this.elelemtInIFrame);
 TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
 ```
 more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
+
+Test example of comparing screen shot of elements using  MagickImage can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46)
