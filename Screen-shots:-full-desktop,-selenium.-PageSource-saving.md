@@ -75,3 +75,18 @@ Test example of comparing screen shot of elements using  [ImageMagick](https://w
             Assert.IsFalse(flag);
         }
 ```
+
+Result of image comparison:
+
+Expected result:
+
+[[images/ScreenShot_live.png]]
+
+Actual result:
+
+[[images/ScreenShot_branch.png]]
+
+Result with marked differences:
+
+[[images/ScreenShot_diff.png]]
+
