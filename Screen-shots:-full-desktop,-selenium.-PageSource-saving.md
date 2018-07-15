@@ -41,7 +41,7 @@ int x = iFrame.Location.X;
 int y = iFrame.Location.Y;
 this.Driver.SwitchTo().Frame(0);
 var el = this.Driver.GetElement(this.elelemtInIFrame);
-TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
+TakeScreenShot.TakeScreenShotOfElement(x, y, el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
 ```
 more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
 
