@@ -41,7 +41,7 @@ int x = iFrame.Location.X;
 int y = iFrame.Location.Y;
 this.Driver.SwitchTo().Frame(0);
 var el = this.Driver.GetElement(this.elelemtInIFrame);
-TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
+TakeScreenShot.TakeScreenShotOfElement(x, y, el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
 ```
 more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
 
@@ -75,3 +75,18 @@ Test example of comparing screen shot of elements using  [ImageMagick](https://w
             Assert.IsFalse(flag);
         }
 ```
+
+Result of image comparison:
+
+Expected result:
+
+[[images/ScreenShot_live.png]]
+
+Actual result:
+
+[[images/ScreenShot_branch.png]]
+
+Result with marked differences:
+
+[[images/ScreenShot_diff.png]]
+
