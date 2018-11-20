@@ -71,7 +71,7 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
 ...
     <add key="browser" value="RemoteWebDriver"/>
     <add key="RemoteWebDriverHub" value="http://hub-cloud.browserstack.com/wd/hub"/>
-    <add key="DriverCapabilities" value="BrowserStack"/>
+    <add key="DriverCapabilities" value="CloudProvider"/>
   </appSettings>
 ...
   <DriverCapabilities>
