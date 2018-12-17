@@ -10,6 +10,8 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
     using global::NUnit.Framework;
 
     [TestFixture("Chrome")]
+    [TestFixture("Android")]
+    [TestFixture("Iphone")]
     [TestFixture("Firefox")]
     [TestFixture("Safari")]
     [TestFixture("Edge")]
@@ -66,11 +68,15 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
       <section name="Safari" type="System.Configuration.NameValueSectionHandler" />
       <section name="Edge" type="System.Configuration.NameValueSectionHandler" />
       <section name="IE" type="System.Configuration.NameValueSectionHandler" />
+      <section name="Android" type="System.Configuration.NameValueSectionHandler" />
+      <section name="Iphone" type="System.Configuration.NameValueSectionHandler" />
     </sectionGroup>
  <appSettings>
 ...
-    <add key="browser" value="RemoteWebDriver"/>
-    <add key="RemoteWebDriverHub" value="http://hub-cloud.browserstack.com/wd/hub"/>
+    <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub"/>
+    <!--<add key="RemoteWebDriverHub" value="http://user:key@hub-cloud.browserstack.com/wd/hub"/>-->
+    <!--<add key="RemoteWebDriverHub" value="http://user:key@ondemand.saucelabs.com:80/wd/hub"/>-->
+    <!--<add key="RemoteWebDriverHub" value="https://hub.testingbot.com/wd/hub/"/>-->
     <add key="DriverCapabilities" value="CloudProvider"/>
   </appSettings>
 ...
@@ -83,35 +89,25 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
     <!--<add key="RemoteWebDriverHub" value="http://ondemand.saucelabs.com:80/wd/hub"/>-->
     <!--<add key="RemoteWebDriverHub" value="https://hub.testingbot.com/wd/hub/"/>-->
   <DriverCapabilities>
-    <add key="browserstack.user" value=""/>
-    <add key="browserstack.key" value=""/>
     <add key="project" value="Test.Automation"/>
     <add key="browserstack.debug" value="true" />
     <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
     <add key="browserstack.networkLogs" value="true" />
-    <!-->testingbot Settings/-->
-    <add key="key" value=""/>
-    <add key="secret" value=""/>
     <!-->saucelabs Settings/-->
-    <add key="username" value=""/>
-    <add key="accessKey" value=""/>
     <add key="extendedDebugging" value="true"/>
   </DriverCapabilities>
   <environments>
     <Chrome>
-      <add key="browser" value="chrome" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
     </Chrome>
     <Firefox>
-      <add key="browser" value="firefox" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
     </Firefox>
     <Safari>
-      <add key="browser" value="safari" />
       <add key="os" value="OS X"/>
       <add key="os_version" value="High Sierra"/>
       <add key="name" value="parallel_test" />
@@ -120,17 +116,25 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
       <add key="version" value="11" />
     </Safari>
     <Edge>
-    <add key="browser" value="edge" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
     </Edge>
     <IE>
-      <add key="browser" value="IE" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
     </IE>
+    <Android>
+      <add key="device" value="Samsung Galaxy S8"/>
+      <add key="realMobile" value="true"/>
+      <add key="name" value="parallel_test" />
+    </Android>
+    <Iphone>
+      <add key="device" value="iPhone 7"/>
+      <add key="realMobile" value="true"/>
+      <add key="name" value="parallel_test" />
+    </Iphone>
   </environments>
 <startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
 ```
