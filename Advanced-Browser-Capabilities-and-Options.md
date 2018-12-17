@@ -2,6 +2,8 @@ In some scenarios, you may require more control over the browser capabilities or
 
 This event fires after all the capabilities or options have bee read from the configuration file, but before the driver is created.  It can be useful for creating runtime dependent capabilities or options.
 
+Method CapabilitiesSet was removed in framework 3.1.8, please use DriverOptionsSet instead.
+
 ### Browser Capabilities
 ```csharp
 
