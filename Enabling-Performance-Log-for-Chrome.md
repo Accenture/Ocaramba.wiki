@@ -1,0 +1,1 @@
+[ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.Angular/ProjectTestBase.cs#L103) class.
