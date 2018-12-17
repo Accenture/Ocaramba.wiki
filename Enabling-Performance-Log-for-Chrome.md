@@ -26,19 +26,11 @@ and collect them after test
         [TearDown]
         public void AfterTest()
         {
-            this.DriverContext.IsTestFailed = TestContext.CurrentContext.Result.Outcome.Status == TestStatus.Failed || !this.driverContext.VerifyMessages.Count.Equals(0);
-            this.SaveTestDetailsIfTestFailed(this.driverContext);
-            this.LogTest.LogTestEnding(this.driverContext);
-            this.LogTest.LogTestEnding(this.driverContext);
             var logs = this.driverContext.Driver.Manage().Logs;
             var perfLogs = logs.GetLog("performance");
             foreach (var perfLog in perfLogs)
             {
                 Logger.Info(perfLog.ToString);
-            }
-            if (this.IsVerifyFailedAndClearMessages(this.driverContext) && TestContext.CurrentContext.Result.Outcome.Status != TestStatus.Failed)
-            {
-                Assert.Fail();
             }
         }
 ```
