@@ -1,6 +1,6 @@
-Running test in parallel on different browsers at the same time is possible with [Selenium Grid](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support), [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2), SauceLabs or e.g BrowserStack
+Running test in parallel on different browsers at the same time is possible with [Selenium Grid](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support), [BrowserStack](https://www.browserstack.com/automate/public-build/TmV0eWg4WElNTVBER2M2YWZSYVc2UjFCS2tJWjV4TUEwOFFpb0FXdGZVND0tLTJqRkVubVhnQWd2NHlISkFnMlBsM0E9PQ==--f3a8ace2e27c1ddf49487dd172e969dcacef037d), [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2) or e.g SauceLabs  
 
-Sample [test case](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
+Sample [test case](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
 ```csharp
 namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 {
@@ -138,5 +138,30 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
   </environments>
 <startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
 ```
+Add this constructor to [ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/ProjectTestBase.cs) class.
+```csharp
+namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+{
+            public class ProjectTestBase : TestBase
+    {
+        private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
+
+        private readonly DriverContext
+            driverContext = new DriverContext();
+
+        public ProjectTestBase(string environment)
+        {
+            BrowserType browserType;
+            bool supportedBrowser = Enum.TryParse(environment, out browserType);
+            Logger.Info(CultureInfo.CurrentCulture, "supportedBrowser {0} : {1}", supportedBrowser, browserType);
+
+            if (supportedBrowser)
+            {
+                this.DriverContext.CrossBrowserEnvironment = browserType;
+            }
+        }
+}
+```
+
 
 You can also execute tests in parallel on one browser and repeat it for different browsers. Here you can found [Update App.config](Update-App.config-file-before-test-execution) instruction how App.config file can be modified by powershell script.
