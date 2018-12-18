@@ -81,14 +81,6 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
   </appSettings>
 ...
   <DriverCapabilities>
-    <add key="browserstack.user" value=""/>
-    <add key="browserstack.key" value=""/>
-    <add key="project" value="Test.Automation"/>
-    <add key="browserstack.debug" value="true" />
-    <add key="build" value="Objectivity.Test.Automation.Tests.BrowserStackCrossBrowser" />
-    <!--<add key="RemoteWebDriverHub" value="http://ondemand.saucelabs.com:80/wd/hub"/>-->
-    <!--<add key="RemoteWebDriverHub" value="https://hub.testingbot.com/wd/hub/"/>-->
-  <DriverCapabilities>
     <add key="project" value="Test.Automation"/>
     <add key="browserstack.debug" value="true" />
     <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
