@@ -1,4 +1,4 @@
-You can use PowerShell set_AppConfig_for_tests.ps1 script for updating App.config file before test execution. Script can be found in folder _"\scripts"_
+You can use PowerShell set_AppConfig_for_tests.ps1 script for updating App.config file before test execution. Script can be found in folder _"\scripts"_ [set_AppConfig_for_tests.ps1](https://github.com/ObjectivityLtd/Test.Automation/blob/master/scripts/set_AppConfig_for_tests.ps1)
 
 Parameters:
 - OutDir: Working directory.
