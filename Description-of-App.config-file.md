@@ -18,22 +18,21 @@ Set proper ```<add key="protocol" value="http" />``` or ```<add key="protocol" v
 </configuration>
 ```
 
-Option FirefoxUseLegacyImplementation set as true in all App.config files, for Firefox 48 and higher set it to false, more details [here](http://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
+Option FirefoxUseLegacyImplementation set as false in all App.config files, for Firefox 47 and lower set it to true, more details [here](http://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
 ```xml
-<add key="FirefoxUseLegacyImplementation" value="true" />
+<add key="FirefoxUseLegacyImplementation" value="false" />
 ```
 
-If you selected _[FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable)_ as a browser set proper _FireFoxPath_ (relative) or full path e.g. _D:\FirefoxPortable\FirefoxPortable.exe_.
+If you want to pass path to Firefox browser e.g. [FirefoxPortable](http://portableapps.com/apps/internet/firefox_portable) set Firefox as a browser and set proper _FireFoxBrowserExecutableLocation_ full path e.g. _C:\FirefoxPortable\FirefoxPortable.exe_.
 ```xml
-    <add key="browser" value="FirefoxPortable" />
-    <add key="FireFoxPath" value="\..\..\..\FirefoxPortable\FirefoxPortable.exe" /> 
+    <add key="browser" value="Firefox" />
+    <add key="FireFoxBrowserExecutableLocation" value="C:\FirefoxPortable\FirefoxPortable.exe" /> 
+```
+If you want to pass full path to the directory containing geckodriver.exe set proper _PathToFirefoxDriverDirectory_ full directory path e.g. _C:\GeckoDriver_.
+```xml
+    <add key="PathToFirefoxDriverDirectory" value="C:\GeckoDriver" /> 
 ```
 
-If you selected _[PhantomJs](http://phantomjs.org/)_ as a browser set proper _PhantomJsPath_ (relative).
-```xml
-    <add key="browser" value="PhantomJs" />
-    <add key="PhantomJsPath" value="\..\..\..\packages\PhantomJS.2.1.1\tools\phantomjs\" /> 
-```
 
 If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set also _DriverCapabilities_ and _RemoteWebDriverHub_.
 ```xml
@@ -67,10 +66,9 @@ Click on links to find more details about settings for [taking screen shots: ful
     <add key="SeleniumScreenShotEnabled" value="true"/>
     <add key="GetPageSourceEnabled" value="true"/>
 ```
-Set UseDefaultFirefoxProfile to true if you want to use default FireFox profile instead of creating new one.
+Set PathToFirefoxProfile if you want to use default FireFox profile instead of creating new one.
 ```xml
     <!--Use default firefox profile?-->
-    <add key="UseDefaultFirefoxProfile" value="true"/>
     <add key="PathToFirefoxProfile" value="C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles" />
 ```
 Set SynchronizationWithAngularEnabled to true if you want to enable synchronization with AngularJS.
