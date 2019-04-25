@@ -3,12 +3,12 @@ Ocaramba framework to automate tests using Selenium WebDriver in C#
 
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk/branch/master?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation/branch/master)
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation)
-[![Coverage Status](https://coveralls.io/repos/github/ObjectivityLtd/Ocaramba/badge.svg?branch=master)](https://coveralls.io/github/ObjectivityLtd/Test.Automation?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/ObjectivityLtd/Ocaramba/badge.svg?branch=master)](https://coveralls.io/github/ObjectivityLtd/Ocaramba?branch=master)
 [![AppVeyor tests](https://img.shields.io/appveyor/tests/ObjectivityAdminsTeam/test-automation.svg)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation/build/tests)
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
-Project API documentation can be found here: http://ObjectivityLtd.github.io/Test.Automation
+Project API documentation can be found here: http://ObjectivityLtd.github.io/Ocaramba
 
 ### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 

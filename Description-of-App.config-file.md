@@ -139,7 +139,7 @@ Full content of _[App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/ma
     <!--mandatory keys-->
     <add key="protocol" value="https"/>
     <add key="host" value="github.com"/>
-    <add key="url" value="/ObjectivityLTD/Test.Automation"/>
+    <add key="url" value="/ObjectivityLTD/Ocaramba"/>
     <!--<add key="browser" value="Chrome" />-->
     <!--<add key="browser" value="InternetExplorer" />-->
     <!--<add key="browser" value="Firefox" />-->
