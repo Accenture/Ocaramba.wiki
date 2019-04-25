@@ -16,7 +16,7 @@ In case of fail you will see below message:
  
 And details in a log file:
 
-> 2018-02-05 10:02:34.3895|Error|Objectivity.Test.Automation.Common.DriverContext.LogJavaScriptErrors|JavaScript error(s): 
+> 2018-02-05 10:02:34.3895|Error|Ocaramba.DriverContext.LogJavaScriptErrors|JavaScript error(s): 
 http://the-internet.herokuapp.com/javascript_error 6:51 Uncaught TypeError: Cannot read property 'xyz' of undefined> 
 
 Javascript errors are check in ProjectTestBase class in AfterTest() method.

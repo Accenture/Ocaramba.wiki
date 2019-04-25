@@ -1,4 +1,4 @@
-Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/DriverContext.cs) file:
+Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba/DriverContext.cs) file:
 
 * Firefox
 ```csharp
@@ -42,9 +42,9 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
         }
 ```
 
-Please notice that you can **override browser profile preferences** or add additional, more info [here.](https://github.com/ObjectivityLtd/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions)
+Please notice that you can **override browser profile preferences** or add additional, more info [here.](https://github.com/ObjectivityLtd/Ocaramba/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions)
 
-We implemented several methods in class [FileHelper](http://ObjectivityLtd.github.io/Test.Automation/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
+We implemented several methods in class [FileHelper](http://ObjectivityLtd.github.io/Ocaramba/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
 
 ### The location for downloading files can be set in _app.config_ file:
 
@@ -71,9 +71,9 @@ We implemented several methods in class [FileHelper](http://ObjectivityLtd.githu
 ```
 
 ### You can wait for file on three ways:
-Framework waits for file with default timeout [LongTimeout](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file) or you can set your own timeout in seconds. If file is **not** downloaded **in given time the exception is thrown**.
+Framework waits for file with default timeout [LongTimeout](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file) or you can set your own timeout in seconds. If file is **not** downloaded **in given time the exception is thrown**.
 
-* when you know the name of downloaded file, wait for file with default [LongTimeout](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file):
+* when you know the name of downloaded file, wait for file with default [LongTimeout](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file):
 ```csharp
 this.Driver.GetElement(this.fileLink.Format(fileName), "Click on file").Click();
 FilesHelper.WaitForFileOfGivenName(fileName, this.DriverContext.DownloadFolder);
@@ -102,8 +102,8 @@ FileInfo file = FilesHelper.GetLastFile(this.DriverContext.DownloadFolder)
 
 Please notice that all _FilesHelper.**WaitForFile...**_  methods verify also if size of downloaded file is bigger than **0 bytes**.
 
-More examples of downloading files can be found here [DownloadPage.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs).
+More examples of downloading files can be found here [DownloadPage.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs).
 
-With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings).
+With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings).
 
 

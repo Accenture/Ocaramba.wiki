@@ -1,6 +1,6 @@
 # 1. NUnit test framework
 ## 1.1 Data driven tests from Xml files
-Data driven tests from Xml files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+Data driven tests from Xml files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 xml files and pass test data to your tests.
 
 ### 1.1.1 Just add xml file with test data to your NUnit project e.g:
@@ -12,7 +12,7 @@ xml files and pass test data to your tests.
   <links number="3"/>
 </tests>
 ```
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -26,7 +26,7 @@ Make sure that file properties "Copy to Output Directory" is set to "Copy always
 
 ### 1.1.2 Create a class for relation between data driven tests and xml file with test data e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+namespace Ocaramba.Tests.NUnit.DataDriven
 {
     using System.Collections;
 
@@ -64,19 +64,19 @@ public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(strin
 
 *testName* - Name of the test, use as prefix for test case name
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
 ### 1.1.3 Set tests to use test data from xml file e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.Collections.Generic;
 
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
-    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+    using Ocaramba;
+    using Ocaramba.Tests.NUnit.DataDriven;
+    using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     [TestFixture]
     [Parallelizable(ParallelScope.Fixtures)]
@@ -164,20 +164,20 @@ Names of test remain unchanged e.g:
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
  
 ### 1.1.6 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
-- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
-- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
-- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xml)
+- [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [XML file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDriven.xml)
 
 ## 1.2 Data driven tests from Excel files 
-Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
+Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Test.Automation framework to read
 Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/). Test data is passed to the test as parameters (key - name of parameter and key value). You can store test data for several tests at separate Excel sheets. Data in first row at each sheet is used for name of parameters - keys.
 
-### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
+### 1.2.1 Just add [Excel xlsx](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDriven.xlsx) file with test data to your NUnit project e.g
 
 [[images/DataDrivenExcelFile.png]]
 
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file)_ file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
@@ -191,7 +191,7 @@ Make sure that file properties "Copy to Output Directory" is set to "Copy always
 
 ### 1.2.2 Create a class for relation between data driven tests and xlsx file with test data e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+namespace Ocaramba.Tests.NUnit.DataDriven
 {
     using System.Collections;
 
@@ -229,19 +229,19 @@ from its definitions:
 
 *testName* - Optional name of the test, use as prefix for test case name.
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L207)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L207)
 
 ### 1.2.3 Set tests to use test data from xlsx file e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.Collections.Generic;
 
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
-    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+    using Ocaramba;
+    using Ocaramba.Tests.NUnit.DataDriven;
+    using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     [TestFixture]
     [Parallelizable(ParallelScope.Fixtures)]
@@ -318,20 +318,20 @@ public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<strin
 Name of test will be set from name of Excel sheet plus row number.
  
 ### 1.2.6 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
-- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
-- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
-- [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDriven.xlsx)
+- [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDriven.xlsx)
 
 ## 1.3 Data driven tests from CSV files 
-Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118) class methods from our Test.Automation framework to read
+Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118) class methods from our Test.Automation framework to read
 CSV files and pass test data to your tests. Test data is passed to the test as parameters (key - name of parameter and key value). Data in first row is used for name of parameters - keys.
 
-### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestDataCsv.csv) file with test data to your NUnit project e.g
+### 1.3.1 Just add [CSV](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestDataCsv.csv) file with test data to your NUnit project e.g
 
 [[images/CsvFile.PNG]]
 
-Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in [TestData.cs](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs#L61) file.
+Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in [TestData.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs#L61) file.
 
 ```csharp
      public static IEnumerable CredentialsCSV()
@@ -344,7 +344,7 @@ Make sure that file properties "Copy to Output Directory" is set to "Copy always
 
 ### 1.3.2 Create a class for relation between data driven tests and CSV file with test data e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+namespace Ocaramba.Tests.NUnit.DataDriven
 {
     using System.Collections;
 
@@ -377,19 +377,19 @@ from its definitions:
 
 *testName* - Name of the test, use as prefix for test case name.
 
-Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118)
+Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118)
 
 ### 1.3.3 Set tests to use test data from CSV file e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.Collections.Generic;
 
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
-    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+    using Ocaramba;
+    using Ocaramba.Tests.NUnit.DataDriven;
+    using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     [TestFixture]
     [Parallelizable(ParallelScope.Fixtures)]
@@ -429,7 +429,7 @@ Names of test are set dynamically by the values of test data read from CSV file 
 as many time as you need corresponding row in CSV file 
 
 ### 1.3.5 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
-- [TestData class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestData.cs)
-- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
-- [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/TestDataCsv.csv)
+- [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
+- [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
+- [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
+- [CSV file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestDataCsv.csv)

@@ -1,4 +1,4 @@
-App.config file should be added as a content to your project during installation of each _Objectivity.Test.Automation.Common...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://ObjectivityLtd.github.io/Test.Automation/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
+App.config file should be added as a content to your project during installation of each _Ocaramba...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://ObjectivityLtd.github.io/Ocaramba/html/f4719844-316f-7604-9f30-52e4cb9631e4.htm) class.
 ```csharp
  this.Driver.IsElementPresent(this.downloadPageHeader, BaseConfiguration.ShortTimeout);
 ```
@@ -54,7 +54,7 @@ Set timeouts to better fit performance of your web application under tests.
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
 ```
-Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityLtd/Test.Automation/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityLtd/Test.Automation/wiki/Downloading%20files).
+Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
 ```xml
     <!--Downloaded files, screenshots and page source location-->
     <add key="UseCurrentDirectory" value="true"/>
@@ -75,11 +75,11 @@ Set SynchronizationWithAngularEnabled to true if you want to enable synchronizat
 ```xml
 <add key="SynchronizationWithAngularEnabled" value="true"/>
 ```
-Description about nlog section can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Logging).
+Description about nlog section can be found [here](https://github.com/ObjectivityLtd/Ocaramba/wiki/Logging).
 
-Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
+Description about FirefoxPreferences, FirefoxExtensions and ChromePreferences, ChromeExtensions sections can be found [here](https://github.com/ObjectivityLtd/Ocaramba/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions).
 
-The _DataDrivenFile_ setting in needed only in Objectivity.Test.Automation.Common.NUnit, more details [here](https://github.com/ObjectivityLtd/Test.Automation/wiki/DataDriven-tests-from-Xml-files).
+The _DataDrivenFile_ setting in needed only in Ocaramba.NUnit, more details [here](https://github.com/ObjectivityLtd/Ocaramba/wiki/DataDriven-tests-from-Xml-files).
 
 You can add new settings to App.config file and make them available in your test project by implementing similar methods in e.g. ProjectBaseConfiguration class.
 ```csharp
@@ -118,9 +118,9 @@ You can add new settings to App.config file and make them available in your test
         }
 ```
 You can update App.config file by powershell script before test execution, more details [here](
-https://github.com/ObjectivityLtd/Test.Automation/wiki/Update-App.config-file-before-test-execution)
+https://github.com/ObjectivityLtd/Ocaramba/wiki/Update-App.config-file-before-test-execution)
 
-Full content of _[App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config)_ file.
+Full content of _[App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/App.config)_ file.
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>

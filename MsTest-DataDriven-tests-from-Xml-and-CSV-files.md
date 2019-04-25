@@ -25,21 +25,21 @@ Data driven tests from Xml or Csv files are supported with MSTest by default.
 
 ### 1.1.2 Set tests to use that file e.g:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.MsTest.Tests
+namespace Ocaramba.Tests.MsTest.Tests
 {
     using System;
     using System.Diagnostics.CodeAnalysis;
 
     using Microsoft.VisualStudio.TestTools.UnitTesting;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Common.Extensions;
-    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+    using Ocaramba;
+    using Ocaramba.Extensions;
+    using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     [TestClass]
     public class HerokuappTestsMsTest : ProjectTestBase
     {
-       [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.xml"),
+       [DeploymentItem("Ocaramba.MsTests\\DDT.xml"),
         DataSource("Microsoft.VisualStudio.TestTools.DataSource.XML",
         "|DataDirectory|\\DDT.xml", "credential",
          DataAccessMethod.Sequential), TestMethod]
@@ -68,7 +68,7 @@ wronguser,wrongpassword,Your username is invalid!
 
 ### 1.2.2 Set tests to use that file e.g:
 ```csharp
-        [DeploymentItem("Objectivity.Test.Automation.MsTests\\DDT.csv")]
+        [DeploymentItem("Ocaramba.MsTests\\DDT.csv")]
         [DataSource("Microsoft.VisualStudio.TestTools.DataSource.CSV", "|DataDirectory|\\DDT.csv", "DDT#csv", DataAccessMethod.Sequential)]
         [TestMethod]
         public void FormAuthenticationPageCsvDataDrivenTest()
@@ -87,6 +87,6 @@ wronguser,wrongpassword,Your username is invalid!
 ```
 
 ## 1.3 Examples of implementation can be found here: 
-- [Tests class](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
-- [XML file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/DDT.xml)
-- [CSV file with test data](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/DDT.csv)
+- [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
+- [XML file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/DDT.xml)
+- [CSV file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/DDT.csv)

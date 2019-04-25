@@ -1,15 +1,15 @@
 Each of test class should inherits ProjectTestBase ```public class HerokuappTestsNUnit : ProjectTestBase```
 
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.Collections.Generic;
 
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
-    using Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet;
+    using Ocaramba;
+    using Ocaramba.Tests.NUnit.DataDriven;
+    using Ocaramba.Tests.PageObjects.PageObjects.TheInternet;
 
     [TestFixture]
     [Parallelizable(ParallelScope.Fixtures)]

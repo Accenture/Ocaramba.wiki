@@ -1,5 +1,5 @@
 Performance logging is NOT enabled by default. So when creating a new session, you have to enable it in 
-[ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.Angular/ProjectTestBase.cs#L103) class.
+[ProjectTestBase](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.Angular/ProjectTestBase.cs#L103) class.
 
 ```csharp
 public ProjectTestBase()

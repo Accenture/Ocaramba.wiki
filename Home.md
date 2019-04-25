@@ -1,9 +1,9 @@
-<img align="left" src="https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common.Documentation/icons/Objectivity_logo_avatar.png">
-Objectivity.Test.Automation framework to automate tests using Selenium WebDriver in C#
+<img align="left" src="https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Documentation/icons/Objectivity_logo_avatar.png">
+Ocaramba framework to automate tests using Selenium WebDriver in C#
 
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk/branch/master?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation/branch/master)
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation)
-[![Coverage Status](https://coveralls.io/repos/github/ObjectivityLtd/Test.Automation/badge.svg?branch=master)](https://coveralls.io/github/ObjectivityLtd/Test.Automation?branch=master)
+[![Coverage Status](https://coveralls.io/repos/github/ObjectivityLtd/Ocaramba/badge.svg?branch=master)](https://coveralls.io/github/ObjectivityLtd/Test.Automation?branch=master)
 [![AppVeyor tests](https://img.shields.io/appveyor/tests/ObjectivityAdminsTeam/test-automation.svg)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/test-automation/build/tests)
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
@@ -12,10 +12,10 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Tes
 
 ### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 
-* **Objectivity.Test.Automation.Common.NUnit [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.NUnit)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/)**
-* **Objectivity.Test.Automation.Common.Features [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.Features)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/)**
-* **Objectivity.Test.Automation.Common.MsTest [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.MsTest)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/)**
-* **Objectivity.Test.Automation.Common.xUnit [![NuGet Badge](https://buildstats.info/nuget/Objectivity.Test.Automation.Common.xUnit)](https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUnit/)**
+* **Ocaramba.NUnit [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.NUnit)](https://www.nuget.org/packages/Ocaramba.NUnit/)**
+* **Ocaramba.Features [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.Features)](https://www.nuget.org/packages/Ocaramba.Features/)**
+* **Ocaramba.MsTest [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.MsTest)](https://www.nuget.org/packages/Ocaramba.MsTest/)**
+* **Ocaramba.xUnit [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.xUnit)](https://www.nuget.org/packages/Ocaramba.xUnit/)**
 
 Checkout the code to see the implementation of framework and examples how to use it.
 
@@ -39,18 +39,18 @@ If you have problem with opening any of sub projects in Microsoft Visual Studio:
 
 Projects examples of using Test Framework:
 
-* Objectivity.Test.Automation.Tests.Angular for AngularJS
-* Objectivity.Test.Automation.Tests.Features for Specflow
-* Objectivity.Test.Automation.Tests.MsTests for MSTest
-* Objectivity.Test.Automation.Tests.NUnit for NUnit
-* Objectivity.Test.Automation.Tests.xUNIT for xUNIT
-* Objectivity.Test.Automation.Tests.PageObjects for Page Object Pattern
-* Objectivity.Test.Automation.Common.Documentation.shfbproj for building API documentation 
-* Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser for cross browser parallel test execution with BrowserStack\SauceLabs\TestingBot\SeleniumGrid
-* Objectivity.Test.Automation.UnitTests for unit test of framework
+* Ocaramba.Tests.Angular for AngularJS
+* Ocaramba.Tests.Features for Specflow
+* Ocaramba.Tests.MsTests for MSTest
+* Ocaramba.Tests.NUnit for NUnit
+* Ocaramba.Tests.xUNIT for xUNIT
+* Ocaramba.Tests.PageObjects for Page Object Pattern
+* Ocaramba.Documentation.shfbproj for building API documentation 
+* Ocaramba.Tests.CloudProviderCrossBrowser for cross browser parallel test execution with BrowserStack\SauceLabs\TestingBot\SeleniumGrid
+* Ocaramba.UnitTests for unit test of framework
 
-### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Test.Automation/blob/master/README.md)
+### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Ocaramba/blob/master/README.md)
 
 #### Where to start?
 -------------
-- See [Getting started](https://github.com/ObjectivityLtd/Test.Automation/wiki/Getting%20started).
+- See [Getting started](https://github.com/ObjectivityLtd/Ocaramba/wiki/Getting%20started).

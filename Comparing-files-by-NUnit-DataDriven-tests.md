@@ -8,22 +8,22 @@ All pairs of files will be listed in results as separated tests, with test names
 
 [[images/ComparingFilesResults.png]]
 
-You can use [FilesHelper.RenameFile](http://ObjectivityLtd.github.io/Test.Automation/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityLtd/Test.Automation/wiki/Downloading%20files).
+You can use [FilesHelper.RenameFile](http://ObjectivityLtd.github.io/Ocaramba/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
 
 As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be easily use in C# code, or you can implement your own class for comparing files.
 
-In Objectivity.Test.Automation.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
+In Ocaramba.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
 
-Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
+Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.IO;
     using NLog;
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Tests.NUnit;
-    using Objectivity.Test.Automation.Tests.NUnit.DataDriven;
+    using Ocaramba.Tests.NUnit;
+    using Ocaramba.Tests.NUnit.DataDriven;
 
     [TestFixture]
     public class CompareDataDrivenTests
@@ -62,9 +62,9 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 }
 ```
 
-NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/DataDriven/CompareFiles.cs)
+NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/CompareFiles.cs)
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
+namespace Ocaramba.Tests.NUnit.DataDriven
 {
     using System.Collections;
     using System.Collections.Generic;
@@ -74,8 +74,8 @@ namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
     using NLog;
     using global::NUnit.Framework;
 
-    using Objectivity.Test.Automation.Common.Helpers;
-    using Objectivity.Test.Automation.Tests.NUnit;
+    using Ocaramba.Helpers;
+    using Ocaramba.Tests.NUnit;
 
     public static class CompareFiles
     {
@@ -125,4 +125,4 @@ namespace Objectivity.Test.Automation.Tests.NUnit.DataDriven
 }
 ```
 
-[ProjectBaseConfiguration](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectBaseConfiguration.cs) class 
+[ProjectBaseConfiguration](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectBaseConfiguration.cs) class 

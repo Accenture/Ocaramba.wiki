@@ -113,4 +113,4 @@ private void DriverContext_DriverOptionsSet(object sender, DriverOptionsSetEvent
             args.DriverOptions.SetLoggingPreference(LogType.Browser, OpenQA.Selenium.LogLevel.All);
         }
 ```
-Example can be found [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.Angular/ProjectTestBase.cs)
+Example can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.Angular/ProjectTestBase.cs)

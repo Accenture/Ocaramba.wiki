@@ -5,7 +5,7 @@ Our framework allows to enable EventFiringWebDriver logs. It's disabled by defau
 <add key="EnableEventFiringWebDriver" value="true"/>
 ```
 
-NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/App.config).
+NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/App.config).
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>

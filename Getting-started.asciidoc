@@ -1,9 +1,9 @@
 To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
 
- * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.NUnit/[Objectivity.Test.Automation.Common.NUnit]
- * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.MsTest/[Objectivity.Test.Automation.Common.MSTest]
- * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.Features/[Objectivity.Test.Automation.Common.Features]
- * https://www.nuget.org/packages/Objectivity.Test.Automation.Common.xUNIT/[Objectivity.Test.Automation.Common.xUNIT]
+ * https://www.nuget.org/packages/Ocaramba.NUnit/[Ocaramba.NUnit]
+ * https://www.nuget.org/packages/Ocaramba.MsTest/[Ocaramba.MSTest]
+ * https://www.nuget.org/packages/Ocaramba.Features/[Ocaramba.Features]
+ * https://www.nuget.org/packages/Ocaramba.xUNIT/[Ocaramba.xUNIT]
 
 In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
@@ -12,47 +12,47 @@ In case of problems with running tests in your internet browser remember to upda
 
   * 1.1. Create a new class library project in Visual Studio, Target framework: .Net Framework 4.5
 
-  * 1.2. Install Objectivity.Test.Automation.Common.NUnit package. 
+  * 1.2. Install Ocaramba.NUnit package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 ```
-PM> Install-Package Objectivity.Test.Automation.Common.NUnit
+PM> Install-Package Ocaramba.NUnit
 ```
-  * 1.3 Edit https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added as a content to you project during installation of _Objectivity.Test.Automation.Common.NUnit_ nuget package. Change settings stored in _App.config_ to target your application under tests.
+  * 1.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added as a content to you project during installation of _Ocaramba.NUnit_ nuget package. Change settings stored in _App.config_ to target your application under tests.
  
-  * 1.4 Create  https://github.com/ObjectivityLtd/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during installation of nuget package.
+  * 1.4 Create  https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during installation of nuget package.
 
- * 1.5 Create your https://github.com/ObjectivityLtd/Test.Automation/wiki/First%20test[first test class] inherits 
-https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during installation of nuget package. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class[here].
+ * 1.5 Create your https://github.com/ObjectivityLtd/Ocaramba/wiki/First%20test[first test class] inherits 
+https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during installation of nuget package. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
 
 * 1.6 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://www.nuget.org/packages/NUnit3TestAdapter/[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
 ```
 .\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
 
-You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with NUnit from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit[here] and edit it to target your needs
+You can also *clone* project example of using our framework Ocaramba with NUnit from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.NUnit[here] and edit it to target your needs
 
 [start=2]
  . If you want to use our framework with MsTest
 
   * 2.1. Create a new unit test project in Visual Studio
 
-  * 2.2. Install Objectivity.Test.Automation.Common.MSTest package. 
+  * 2.2. Install Ocaramba.MSTest package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 ```
-PM> Install-Package Objectivity.Test.Automation.Common.MSTest
+PM> Install-Package Ocaramba.MSTest
 ```
-   * 2.3 Edit https://github.com/ObjectivityLtd/Test.Automation/wiki/Description%20of%20App.config%20file[App.config] added from _Objectivity.Test.Automation.Common_ nuget package
+   * 2.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added from _Ocaramba_ nuget package
 
-  * 2.4 Create your first  https://github.com/ObjectivityLtd/Test.Automation/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
+  * 2.4 Create your first  https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
 
- * 2.5 Create your https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
-https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Test.Automation/wiki/ProjectTestBase-class[here].
+ * 2.5 Create your https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
+https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
 
-* 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Test.Automation/wiki/MsTest-.runsettings-.testsettings[here].
+* 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings[here].
 
-You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with MsTest from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.MSTest[here] and edit it to target your needs.
+You can also *clone* project example of using our framework Ocaramba with MsTest from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.MSTest[here] and edit it to target your needs.
 
 [start=3]
  . If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
 
-You can also *clone* project example of using our framework Objectivity.Test.Automation.Common with SpecFlow from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.Features[here] and edit it to target your needs.
+You can also *clone* project example of using our framework Ocaramba with SpecFlow from https://github.com/ObjectivityLtd/Test.Automation.ProjectExample.Features[here] and edit it to target your needs.

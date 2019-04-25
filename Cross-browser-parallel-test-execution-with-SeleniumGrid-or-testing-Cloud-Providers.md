@@ -1,8 +1,8 @@
-Running test in parallel on different browsers at the same time is possible with [Selenium Grid](https://github.com/ObjectivityLtd/Test.Automation/wiki/Selenium-Grid-support), [BrowserStack](https://www.browserstack.com/automate/public-build/TmV0eWg4WElNTVBER2M2YWZSYVc2UjFCS2tJWjV4TUEwOFFpb0FXdGZVND0tLTJqRkVubVhnQWd2NHlISkFnMlBsM0E9PQ==--f3a8ace2e27c1ddf49487dd172e969dcacef037d), [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2) or e.g SauceLabs  
+Running test in parallel on different browsers at the same time is possible with [Selenium Grid](https://github.com/ObjectivityLtd/Ocaramba/wiki/Selenium-Grid-support), [BrowserStack](https://www.browserstack.com/automate/public-build/TmV0eWg4WElNTVBER2M2YWZSYVc2UjFCS2tJWjV4TUEwOFFpb0FXdGZVND0tLTJqRkVubVhnQWd2NHlISkFnMlBsM0E9PQ==--f3a8ace2e27c1ddf49487dd172e969dcacef037d), [TestingBot](https://testingbot.com/builds/6c99f8b7ca2f26bce10eda33fb54d14d?auth=5aa956b811a0824f120d2eb984a671a2) or e.g SauceLabs  
 
-Sample [test case](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
+Sample [test case](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.CloudProviderCrossBrowser/Tests/HerokuappTestsNUnit.cs): 
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
     using System.Collections.Generic;
     using Automation.Tests.PageObjects.PageObjects.TheInternet;
@@ -55,7 +55,7 @@ namespace Objectivity.Test.Automation.Tests.NUnit.Tests
 ```
 
 
-Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "CloudProvider". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
+Add section group "environments" in [App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.CloudProviderCrossBrowser/App.config). Set "browser" value to "RemoteWebDriver" and "DriverCapabilities" value to "CloudProvider". Set "RemoteWebDriverHub" value to "http://localhost:4444/wd/hub" to use your own Selenium Grid server instead of BrowserStack:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -83,7 +83,7 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
   <DriverCapabilities>
     <add key="project" value="Test.Automation"/>
     <add key="browserstack.debug" value="true" />
-    <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
+    <add key="build" value="Ocaramba.Tests.CloudProviderCrossBrowser" />
     <add key="browserstack.networkLogs" value="true" />
     <!-->saucelabs Settings/-->
     <add key="extendedDebugging" value="true"/>
@@ -130,9 +130,9 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
   </environments>
 <startup><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.5"/></startup></configuration>
 ```
-Add this constructor to [ProjectTestBase](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser/ProjectTestBase.cs) class.
+Add this constructor to [ProjectTestBase](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.CloudProviderCrossBrowser/ProjectTestBase.cs) class.
 ```csharp
-namespace Objectivity.Test.Automation.Tests.NUnit.Tests
+namespace Ocaramba.Tests.NUnit.Tests
 {
             public class ProjectTestBase : TestBase
     {

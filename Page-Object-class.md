@@ -28,17 +28,17 @@ private readonly ElementLocator pageHeader = new ElementLocator(Locator.XPath, "
 
 ### Examples of Page object clases:
 ```csharp
-namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
+namespace Ocaramba.Tests.PageObjects.PageObjects.TheInternet
 {
     using System;
     using System.Globalization;
 
     using NLog;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Common.Extensions;
-    using Objectivity.Test.Automation.Common.Types;
-    using Objectivity.Test.Automation.Tests.PageObjects;
+    using Ocaramba;
+    using Ocaramba.Extensions;
+    using Ocaramba.Types;
+    using Ocaramba.Tests.PageObjects;
  public class InternetPage : ProjectPageBase
     {
         private static readonly Logger Logger = LogManager.GetCurrentClassLogger();
@@ -74,17 +74,17 @@ namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
 ```
 
 ```csharp
-namespace Objectivity.Test.Automation.Tests.PageObjects.PageObjects.TheInternet
+namespace Ocaramba.Tests.PageObjects.PageObjects.TheInternet
 {
     using System;
     using System.Globalization;
 
     using NLog;
 
-    using Objectivity.Test.Automation.Common;
-    using Objectivity.Test.Automation.Common.Extensions;
-    using Objectivity.Test.Automation.Common.Types;
-    using Objectivity.Test.Automation.Tests.PageObjects;
+    using Ocaramba;
+    using Ocaramba.Extensions;
+    using Ocaramba.Types;
+    using Ocaramba.Tests.PageObjects;
 
     public class FormAuthenticationPage : ProjectPageBase
     {
