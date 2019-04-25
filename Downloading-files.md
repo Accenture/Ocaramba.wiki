@@ -44,7 +44,7 @@ Our test framework supports downloading files, in Firefox and Chrome browsers is
 
 Please notice that you can **override browser profile preferences** or add additional, more info [here.](https://github.com/ObjectivityLtd/Ocaramba/wiki/Override%20browser%20profile%20preferences,%20install%20browser%20extensions)
 
-We implemented several methods in class [FileHelper](http://ObjectivityLtd.github.io/Ocaramba/html/13e952e9-67f2-1de9-9196-7fb2abb9813d.htm) allow you to wait in your test until file will be downloaded.
+We implemented several methods in class [FileHelper](http://objectivityltd.github.io/Ocaramba/html/c60befc3-14eb-44a9-f423-4e9aad847612.htm) allow you to wait in your test until file will be downloaded.
 
 ### The location for downloading files can be set in _app.config_ file:
 

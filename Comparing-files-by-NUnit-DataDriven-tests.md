@@ -8,7 +8,7 @@ All pairs of files will be listed in results as separated tests, with test names
 
 [[images/ComparingFilesResults.png]]
 
-You can use [FilesHelper.RenameFile](http://ObjectivityLtd.github.io/Ocaramba/html/dd83415d-d84a-0899-eb53-e24ba1e23ff4.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
+You can use [FilesHelper.RenameFile](http://objectivityltd.github.io/Ocaramba/html/dd3eaf06-a672-f4ea-3b2c-708f6c79f156.htm) method for setting proper names of [downloaded files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
 
 As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be easily use in C# code, or you can implement your own class for comparing files.
 

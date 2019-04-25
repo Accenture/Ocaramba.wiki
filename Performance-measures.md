@@ -29,7 +29,7 @@ namespace Ocaramba.Tests.NUnit.Tests
     }
 }
 ```
-Results of performance measures must be printed in [ProjectTestBase](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs) class, more details [here](http://objectivityltd.github.io/Ocaramba/html/611a4090-f274-1c21-b671-93b6053744c6.htm). Our framework supports only displaying performance results in TeamCity and AppVeyor.
+Results of performance measures must be printed in [ProjectTestBase](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs) class, more details [here](http://objectivityltd.github.io/Ocaramba/html/fff1cf94-c8b6-7708-0f94-7abd9f7bac65.htm). Our framework supports only displaying performance results in TeamCity and AppVeyor.
 Below example of how use it for NUnit. 
 ```csharp
         /// <summary>
@@ -45,4 +45,4 @@ Below example of how use it for NUnit.
             this.DriverContext.Stop();
         }
 ```
-Performance printing class API can be found [here](http://objectivityltd.github.io/Ocaramba/html/48280242-a505-e893-2b4a-f0ced1258360.htm).
+Performance printing class API can be found [here](http://objectivityltd.github.io/Ocaramba/html/e0b238e7-5549-fcc4-3ed2-81652c3ca50f.htm).
