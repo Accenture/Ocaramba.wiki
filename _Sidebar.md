@@ -28,3 +28,4 @@
 * [Verifying Javascript Errors from browser](Verifying-Javascript-Errors-from-browser)
 * [Enabling Performance Log for Chrome](Enabling-Performance-Log-for-Chrome)
 * [Azure DevOps Support](Azure-DevOps-Support)
+* [Edge browser Support](Edge-browser-Support)
