@@ -26,7 +26,7 @@ Selenium Grid must be downloaded to the folder with Selenium Drivers. More detai
 
     $appHub=Start-Process java -ArgumentList '-jar', $output' -role hub' -RedirectStandardOutput $outputLogs'console_hub.out' -RedirectStandardError $outputLogs'console_hub.err' -passthru`
 
-    Start-Sleep -s 5`
+    Start-Sleep -s 5
     
     echo "Selenium Grid hub started"
 
