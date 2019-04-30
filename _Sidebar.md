@@ -29,3 +29,4 @@
 * [Enabling Performance Log for Chrome](Enabling-Performance-Log-for-Chrome)
 * [Azure DevOps Support](Azure-DevOps-Support)
 * [Edge browser Support](Edge-browser-Support)
+* [Downloading and running Selenium Grid with Powershell](Downloading-and-running-Selenium-Grid-with-Powershell)
