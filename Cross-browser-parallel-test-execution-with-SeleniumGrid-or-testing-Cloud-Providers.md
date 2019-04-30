@@ -9,13 +9,13 @@ namespace Ocaramba.Tests.NUnit.Tests
     using Common;
     using global::NUnit.Framework;
 
-    [TestFixture("Chrome")]
+    [TestFixture("ChromeWindows")]
     [TestFixture("Android")]
     [TestFixture("Iphone")]
-    [TestFixture("Firefox")]
-    [TestFixture("Safari")]
-    [TestFixture("Edge")]
-    [TestFixture("IE")]
+    [TestFixture("FirefoxWindows")]
+    [TestFixture("SafariMac")]
+    [TestFixture("EdgeWindows")]
+    [TestFixture("IEWindows")]
     [Parallelizable(ParallelScope.Fixtures)]
     public class HerokuappTestsNUnit : ProjectTestBase
     {
@@ -63,11 +63,11 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
   <configSections>
 ...
     <sectionGroup name="environments">
-      <section name="Chrome" type="System.Configuration.NameValueSectionHandler" />
-      <section name="Firefox" type="System.Configuration.NameValueSectionHandler" />
-      <section name="Safari" type="System.Configuration.NameValueSectionHandler" />
-      <section name="Edge" type="System.Configuration.NameValueSectionHandler" />
-      <section name="IE" type="System.Configuration.NameValueSectionHandler" />
+      <section name="ChromeWindows" type="System.Configuration.NameValueSectionHandler" />
+      <section name="FirefoxWindows" type="System.Configuration.NameValueSectionHandler" />
+      <section name="SafariMac" type="System.Configuration.NameValueSectionHandler" />
+      <section name="EdgeWindows" type="System.Configuration.NameValueSectionHandler" />
+      <section name="IEWindows" type="System.Configuration.NameValueSectionHandler" />
       <section name="Android" type="System.Configuration.NameValueSectionHandler" />
       <section name="Iphone" type="System.Configuration.NameValueSectionHandler" />
     </sectionGroup>
@@ -76,47 +76,53 @@ Add section group "environments" in [App.config](https://github.com/ObjectivityL
     <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub"/>
     <!--<add key="RemoteWebDriverHub" value="http://user:key@hub-cloud.browserstack.com/wd/hub"/>-->
     <!--<add key="RemoteWebDriverHub" value="http://user:key@ondemand.saucelabs.com:80/wd/hub"/>-->
-    <!--<add key="RemoteWebDriverHub" value="https://hub.testingbot.com/wd/hub/"/>-->
+    <!--<add key="RemoteWebDriverHub" value="https://user:key@hub.testingbot.com/wd/hub/"/>-->
     <add key="DriverCapabilities" value="CloudProvider"/>
   </appSettings>
 ...
   <DriverCapabilities>
     <add key="project" value="Test.Automation"/>
     <add key="browserstack.debug" value="true" />
-    <add key="build" value="Ocaramba.Tests.CloudProviderCrossBrowser" />
+    <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
     <add key="browserstack.networkLogs" value="true" />
+    <add key="browserstack.local" value="false" />
     <!-->saucelabs Settings/-->
     <add key="extendedDebugging" value="true"/>
   </DriverCapabilities>
   <environments>
-    <Chrome>
+   <ChromeWindows>
+      <add key="browser" value="chrome" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
-    </Chrome>
-    <Firefox>
+    </ChromeWindows>
+    <FirefoxWindows>
+      <add key="browser" value="firefox" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
-    </Firefox>
-    <Safari>
+    </FirefoxWindows>
+    <SafariMac>
+      <add key="browser" value="safari" />
       <add key="os" value="OS X"/>
-      <add key="os_version" value="High Sierra"/>
+      <add key="os_version" value="Mojave"/>
       <add key="name" value="parallel_test" />
-      <!-->testingbot Settings/-->
-      <add key="platform" value="HIGH-SIERRA" />
-      <add key="version" value="11" />
-    </Safari>
-    <Edge>
+      <!-->saucelabs Settings/-->
+      <add key="platform" value="macOS 10.14" />
+      <add key="version" value="12.0" />
+    </SafariMac>
+    <EdgeWindows>
+      <add key="browser" value="edge" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
-    </Edge>
-    <IE>
+    </EdgeWindows>
+    <IEWindows>
+      <add key="browser" value="IE" />
       <add key="os" value="Windows"/>
       <add key="os_version" value="10"/>
       <add key="name" value="parallel_test" />
-    </IE>
+    </IEWindows>
     <Android>
       <add key="device" value="Samsung Galaxy S8"/>
       <add key="realMobile" value="true"/>
@@ -143,14 +149,9 @@ namespace Ocaramba.Tests.NUnit.Tests
 
         public ProjectTestBase(string environment)
         {
-            BrowserType browserType;
-            bool supportedBrowser = Enum.TryParse(environment, out browserType);
-            Logger.Info(CultureInfo.CurrentCulture, "supportedBrowser {0} : {1}", supportedBrowser, browserType);
+            Logger.Info(CultureInfo.CurrentCulture, "environment {0}", environment);
 
-            if (supportedBrowser)
-            {
-                this.DriverContext.CrossBrowserEnvironment = browserType;
-            }
+            this.DriverContext.CrossBrowserEnvironment = environment;
         }
 }
 ```
