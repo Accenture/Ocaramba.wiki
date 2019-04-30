@@ -6,14 +6,19 @@ For [SeleniumGrid](https://github.com/SeleniumHQ/selenium/wiki/Grid2), [SauceLab
     <add key="RemoteWebDriverHub" value="http://localhost:4444/wd/hub" />
 ```
 
-to start Selenium Grid hub and nodes follow the [instructions](https://github.com/SeleniumHQ/selenium/wiki/Grid2) 
+to start Selenium Grid hub and nodes follow the [instructions](https://github.com/SeleniumHQ/selenium/wiki/Grid2), more details [here](Downloading-and-running-Selenium-Grid-with-Powershell) 
 
 You can set any additional DriverCapabilities in app.config, section _DriverCapabilities_. There you can define what kind capabilties you want to add. Example:
 
 ```xml
 <DriverCapabilities>
-  <add key="browserstack.user" value="USERNAME"/>
-  <add key="browserstack.key" value="ACCESS_KEY"/>
+    <add key="project" value="Test.Automation"/>
+    <add key="browserstack.debug" value="true" />
+    <add key="build" value="Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" />
+    <add key="browserstack.networkLogs" value="true" />
+    <add key="browserstack.local" value="false" />
+    <!-->saucelabs Settings/-->
+    <add key="extendedDebugging" value="true"/>
  </DriverCapabilities>
 ```
 
@@ -21,10 +26,8 @@ You can run tests on [BrowserStack](https://www.browserstack.com) by setting e.g
 ```xml
     <add key="browser" value="RemoteWebDriver" />
     <add key="DriverCapabilities" value="Firefox" />
-    <add key="RemoteWebDriverHub" value="http://hub-cloud.browserstack.com/wd/hub" />
+    <add key="RemoteWebDriverHub" value="http://user:key@hub-cloud.browserstack.com/wd/hub" />
 <DriverCapabilities>
-  <add key="browserstack.user" value="USERNAME"/>
-  <add key="browserstack.key" value="ACCESS_KEY"/>
  </DriverCapabilities>
 ```
 
