@@ -1,9 +1,6 @@
-To get started using **Objectivity Test Framework** create new project in Visual Studio and install one of nuget packages:
+To get started using **Objectivity Test Framework** create new project in Visual Studio and install nuget package:
 
- * https://www.nuget.org/packages/Ocaramba.NUnit/[Ocaramba.NUnit]
- * https://www.nuget.org/packages/Ocaramba.MsTest/[Ocaramba.MSTest]
- * https://www.nuget.org/packages/Ocaramba.Features/[Ocaramba.Features]
- * https://www.nuget.org/packages/Ocaramba.xUNIT/[Ocaramba.xUNIT]
+ * https://www.nuget.org/packages/Ocaramba/[Ocaramba]
 
 In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
@@ -12,10 +9,10 @@ In case of problems with running tests in your internet browser remember to upda
 
   * 1.1. Create a new class library project in Visual Studio, Target framework: .Net Framework 4.5
 
-  * 1.2. Install Ocaramba.NUnit package. 
+  * 1.2. Install Ocaramba package. 
 You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
 ```
-PM> Install-Package Ocaramba.NUnit
+PM> Install-Package Ocaramba
 ```
   * 1.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added as a content to you project during installation of _Ocaramba.NUnit_ nuget package. Change settings stored in _App.config_ to target your application under tests.
  
