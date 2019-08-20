@@ -15,10 +15,7 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Oca
 
 ### Install one of available nuget packages from nuget.org to use framework **in your test automation project**:
 
-* **Ocaramba.NUnit [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.NUnit)](https://www.nuget.org/packages/Ocaramba.NUnit/)**
-* **Ocaramba.Features [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.Features)](https://www.nuget.org/packages/Ocaramba.Features/)**
-* **Ocaramba.MsTest [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.MsTest)](https://www.nuget.org/packages/Ocaramba.MsTest/)**
-* **Ocaramba.xUnit [![NuGet Badge](https://buildstats.info/nuget/Ocaramba.xUnit)](https://www.nuget.org/packages/Ocaramba.xUnit/)**
+* **Ocaramba.NUnit [![NuGet Badge](https://buildstats.info/nuget/Ocaramba)](https://www.nuget.org/packages/Ocaramba/)**
 
 Checkout the code to see the implementation of framework and examples how to use it.
 
