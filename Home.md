@@ -13,7 +13,9 @@ Test Framework was designed in Objectivity to propose common way how people shou
 
 Project API documentation can be found here: http://ObjectivityLtd.github.io/Ocaramba
 
-### Install nuget package from nuget.org to use framework **in your test automation project**:
+### Download Visual Studio templates [here](https://github.com/ObjectivityLtd/Ocaramba.templates)
+
+### or install nuget package from nuget.org to use framework **in your test automation project**:
 
 * **Ocaramba [![NuGet Badge](https://buildstats.info/nuget/Ocaramba)](https://www.nuget.org/packages/Ocaramba/)**
 
