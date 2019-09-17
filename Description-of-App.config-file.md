@@ -47,8 +47,8 @@ Uncomment proxy setting if you are going to use your tests with other tools like
     <add key="proxy" value="127.0.0.1:9999" />
 ```
 As of version 3.1.17, there are new options for proxy:
-If you want to use one adress for all proxy types you can still use above line
-```
+If you want to use one adress for all proxy types you can still use above line other wise using setting bellow is recommended.
+```xml
     <add key="httpProxy" value="127.0.0.1:9999" />
     <add key="ftpProxy" value="127.0.0.1:9999" />
     <add key="sslProxy" value="127.0.0.1:9999" />
@@ -58,6 +58,7 @@ If you want to use one adress for all proxy types you can still use above line
 *Note* if both proxy and one of the specific proxies are uncommented value from specific proxy takes priority.
 
 *Note* that Safari Webdriver doesn't support proxy.
+
 Set timeouts to better fit performance of your web application under tests.
 ```xml
     <!--Timeouts-->
@@ -65,6 +66,13 @@ Set timeouts to better fit performance of your web application under tests.
     <add key="mediumTimeout" value="10" />
     <add key="shortTimeout" value="3" />
 ```
+In case of using remote webdriver there is an opiton to control it's time out: 
+```xml
+    <!-- used by remote web drvier -->
+    <add key="remoteTimeout" value="300"/> 
+```
+All timeout values are provided in seconds.
+
 Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
 ```xml
     <!--Downloaded files, screenshots and page source location-->
