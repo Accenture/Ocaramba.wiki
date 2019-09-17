@@ -49,10 +49,10 @@ Uncomment proxy setting if you are going to use your tests with other tools like
 As of version 3.1.17, there are new options for proxy:
 If you want to use one adress for all proxy types you can still use above line
 ```
-    <!--<add key="httpProxy" value="127.0.0.1:9999" />-->
-    <!--<add key="ftpProxy" value="127.0.0.1:9999" />-->
-    <!--<add key="sslProxy" value="127.0.0.1:9999" />-->
-    <!--<add key="socksproxy" value="127.0.0.1:9999" />-->
+    <add key="httpProxy" value="127.0.0.1:9999" />
+    <add key="ftpProxy" value="127.0.0.1:9999" />
+    <add key="sslProxy" value="127.0.0.1:9999" />
+    <add key="socksproxy" value="127.0.0.1:9999" />
 ```
 
 *Note* if both proxy and one of the specific proxies are uncommented value from specific proxy takes priority.
