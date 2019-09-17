@@ -8,6 +8,7 @@ In case of problems with running tests in your internet browser remember to upda
  . If you want to use our framework with NUnit and .Net framework
 
   * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: .Net Framework 4.5
+
 [[images/new-project.png]]
 
   * 1.2. Install Ocaramba package. 
