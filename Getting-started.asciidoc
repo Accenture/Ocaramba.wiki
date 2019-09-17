@@ -21,13 +21,13 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Proj
 * 1.5 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://www.nuget.org/packages/NUnit3TestAdapter/[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
 
 * 1.6 Add new Page Object classes or test classes using New Item Ocaramba templates
+
 image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978-11e9-812f-ca9d4d4c880d.png[New Item]
 
+* 1.6 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://www.nuget.org/packages/NUnit3TestAdapter/[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
 ```
 .\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
-
-You can also *clone* project example of using our framework Ocaramba with NUnit from https://github.com/ObjectivityLtd/Ocaramba.ProjectExample.NUnit[here] and edit it to target your needs
 
 [start=2]
  . If you want to use our framework with MsTest
