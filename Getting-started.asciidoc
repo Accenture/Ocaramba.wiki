@@ -18,9 +18,7 @@ image::https://user-images.githubusercontent.com/12324498/65060495-421cd700-d978
  * 1.4 Edit your https://github.com/ObjectivityLtd/Ocaramba/wiki/First%20test[first test class] inherits 
 https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during creation new project. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
 
-* 1.5 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://www.nuget.org/packages/NUnit3TestAdapter/[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
-
-* 1.6 Add new Page Object classes or test classes using New Item Ocaramba templates
+* 1.5 Add new Page Object classes or test classes using New Item Ocaramba templates
 
 image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978-11e9-812f-ca9d4d4c880d.png[New Item]
 
