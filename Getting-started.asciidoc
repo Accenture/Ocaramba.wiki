@@ -30,18 +30,13 @@ image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978
 [start=2]
  . If you want to use our framework with MsTest
 
-  * 2.1. Create a new unit test project in Visual Studio
+  * 2.1. Create a new Ocaramba.ProjectExample.MsTest.NetFramework project in Visual Studio, Target framework: .Net Framework 4.5
 
-  * 2.2. Install Ocaramba.MSTest package. 
-You can do this by selecting the packages via the _Tools>NuGet Package Manager>Manage NuGet Packages for Solution_ dialog or run the following commands in the Package Manager Console:
-```
-PM> Install-Package Ocaramba.MSTest
-```
    * 2.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added from _Ocaramba_ nuget package
 
-  * 2.4 Create your first  https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
+  * 2.4 Edit your first  https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
 
- * 2.5 Create your https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
+ * 2.5 Edit your https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
 https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
 
 * 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings[here].
