@@ -1,4 +1,4 @@
-<img align="left" src="https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Documentation/icons/Objectivity_logo_avatar.png">
+<img align="left" src="https://github.com/ObjectivityLtd/Ocaramba/wiki/images/Ocaramba-logo-64x64.png">
 Ocaramba framework to automate tests using Selenium WebDriver in C#
 
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk/branch/master?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/ocaramba/branch/master)
