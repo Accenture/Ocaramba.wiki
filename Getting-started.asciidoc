@@ -26,6 +26,9 @@ image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978
 ```
 .\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
 ```
+* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium drivers
+
+image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
 
 [start=2]
  . If you want to use our framework with MsTest
