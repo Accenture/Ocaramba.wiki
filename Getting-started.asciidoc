@@ -7,7 +7,7 @@ In case of problems with running tests in your internet browser remember to upda
 [start=1]
  . If you want to use our framework with NUnit and .Net framework
 
-  * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: .Net Framework 4.5
+  * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: .Net Framework 4.7.2
 
 image::https://user-images.githubusercontent.com/12324498/65060495-421cd700-d978-11e9-87f1-b796a6d99817.png[New Project]
 
@@ -33,7 +33,7 @@ image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d
 [start=2]
  . If you want to use our framework with MsTest
 
-  * 2.1. Create a new Ocaramba.ProjectExample.MsTest.NetFramework project in Visual Studio, Target framework: .Net Framework 4.5
+  * 2.1. Create a new Ocaramba.ProjectExample.MsTest.NetFramework project in Visual Studio, Target framework: .Net Framework 4.7.2
 
    * 2.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added from _Ocaramba_ nuget package
 
