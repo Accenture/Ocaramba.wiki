@@ -22,10 +22,8 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Proj
 
 image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978-11e9-812f-ca9d4d4c880d.png[New Item]
 
-* 1.6 Build your project and run first test, to run NUnit tests from Visual Studio remember to install https://www.nuget.org/packages/NUnit3TestAdapter/[NUnit3 Test Adapter] - make sure that adapter is available for your version of Visual Studio. You can run also test in NUnit.ConsoleRunner by executing following command in \bin\debug folder of your test project.
-```
-.\..\..\..\packages\NUnit.ConsoleRunner.3.2.1\tools\nunit3-console.exe YourTestProject.dll
-```
+* 1.6 Build your project and run first test
+
 * 1.7 In case of problems with executing test, update at least TestAdapter and Selenium drivers
 
 image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
