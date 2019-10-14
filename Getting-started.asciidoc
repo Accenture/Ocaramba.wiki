@@ -24,9 +24,11 @@ image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978
 
 * 1.6 Build your project and run first test
 
-* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium drivers
+* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers
 
 image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
+
+You can also try to uninstall and install back one of browser drivers.
 
 [start=2]
  . If you want to use our framework with MsTest and .NET Framework
@@ -42,7 +44,9 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Pro
 
 * 2.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings[here].
 
-You can also *clone* project example of using our framework Ocaramba with MsTest from https://github.com/ObjectivityLtd/Ocaramba.ProjectExample.MSTest[here] and edit it to target your needs.
+* 2.7 In case of problems with executing test, update at least TestFramework and Selenium browser drivers
+
+You can also try to uninstall and install back one of browser drivers.
 
 [start=3]
  . If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
@@ -81,6 +85,8 @@ image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978
 
 * 1.6 Build your project and run first test
 
-* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium drivers
+* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers.
 
 image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
+
+You can also try to uninstall and install back one of browser drivers.
