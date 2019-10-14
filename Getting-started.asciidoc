@@ -1,6 +1,6 @@
 To get started using **Objectivity Test Framework** download and install Visual Studio templates from here:
 
- * https://github.com/ObjectivityLtd/Ocaramba.templates/[Ocaramba.templates]
+ * https://marketplace.visualstudio.com/items?itemName=Ocaramba.Ocaramba1[Visual Studio marketplace]
 
 In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
