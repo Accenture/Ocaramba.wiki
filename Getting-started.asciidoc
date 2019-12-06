@@ -9,7 +9,7 @@ In case of problems with running tests in your internet browser remember to upda
 
   * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: *.Net Framework 4.7.2*
 
-image::https://user-images.githubusercontent.com/12324498/65060495-421cd700-d978-11e9-87f1-b796a6d99817.png[New Project]
+image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834-11ea-85b3-40ff58f174f9.png[New Project]
 
   * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config]. Change settings stored in _App.config_ to target your application under tests.
  
@@ -20,13 +20,13 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Proj
 
 * 1.5 Add new Page Object classes or test classes using New Item Ocaramba templates
 
-image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978-11e9-812f-ca9d4d4c880d.png[New Item]
+image::https://user-images.githubusercontent.com/12324498/70326602-3e8d4380-1835-11ea-84ed-f4844b017cf4.png[New Item]
 
 * 1.6 Build your project and run first test
 
 * 1.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers
 
-image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
+image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835-11ea-93c7-8e7fb46b350e.png[update]
 
 You can also try to uninstall and install back one of browser drivers.
 
@@ -58,7 +58,7 @@ You can also *clone* project example of using our framework Ocaramba with SpecFl
 
   * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetCore project in Visual Studio, Target framework: *.Net Framework 4.7.2*, created project will targeting *.Net Core 2.2* anyway.
 
-image::https://user-images.githubusercontent.com/12324498/65060495-421cd700-d978-11e9-87f1-b796a6d99817.png[New Project]
+image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834-11ea-85b3-40ff58f174f9.png[New Project]
 
   * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux.
 
@@ -81,12 +81,12 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Proj
 
 * 1.5 Add new Page Object classes or test classes using New Item Ocaramba templates
 
-image::https://user-images.githubusercontent.com/12324498/65060718-b0fa3000-d978-11e9-812f-ca9d4d4c880d.png[New Item]
+image::https://user-images.githubusercontent.com/12324498/70326602-3e8d4380-1835-11ea-84ed-f4844b017cf4.png[New Item]
 
 * 1.6 Build your project and run first test
 
 * 1.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers.
 
-image::https://user-images.githubusercontent.com/12324498/66146545-45b58c80-e60d-11e9-94c7-02a0c2b02735.png[update]
+image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835-11ea-93c7-8e7fb46b350e.png[update]
 
 You can also try to uninstall and install back one of browser drivers.
