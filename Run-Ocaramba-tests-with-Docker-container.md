@@ -13,9 +13,20 @@
 
 ### Configure your local docker for windows
 
+[[images/Docker_Settings.png]]
 
+### Docker share your local drivers
+
+[[images/Docker_SharedDrivers.png]]
 ### Build docker image  [Dockerfile](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Dockerfile)
 `
 docker build -t ocaramba/selenium .
 `
+
+### Create container from image and start
+`
+docker run -it -v C:\projects\Docker:/Ocaramba ocaramba/selenium /bin/bash
+`
+
+Mount a volume from your local drive _C:\projects\Docker_ on docker container _/Ocaramba_
 
