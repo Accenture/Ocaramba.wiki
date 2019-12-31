@@ -30,3 +30,17 @@ docker run -it -v C:\projects\Docker:/Ocaramba ocaramba/selenium /bin/bash
 
 Mount a volume from your local drive _C:\projects\Docker_ on docker container _/Ocaramba_
 
+### Build project inside container and run tests
+
+`
+cd Ocaramba/Ocaramba.UITests/
+`
+
+`
+dotnet build Ocaramba.UITests
+`
+
+`
+dotnet vstest Ocaramba.UITests/bin/Debug/netcoreapp2.2/Ocaramba.UITests.dll
+`
+
