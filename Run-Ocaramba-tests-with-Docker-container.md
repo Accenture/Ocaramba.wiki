@@ -23,6 +23,11 @@
 docker build -t ocaramba/selenium .
 `
 
+### or Pull docker Ocaramba/Selenium image from docker [hub](https://hub.docker.com/r/ocaramba/selenium)
+`
+docker pull ocaramba/selenium
+`
+
 ### Create container from image and start
 `
 docker run -it -v C:\projects\Docker:/Ocaramba ocaramba/selenium /bin/bash
