@@ -14,7 +14,7 @@
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Downloading files](Downloading-files)
 * [Helpers](Helpers)
-* [Override browser profile preferences, install browser extensions](Override-browser-profile-preferences,-install-browser-extensions)
+* [Override browser profile preferences, install browser extensions, Headless mode](Override-browser-profile-preferences,-install-browser-extensions,-Headless-mode)
 * [Debugging Test.Automation framework](Debugging-Test.Automation-framework)
 * [Logging](Logging)
 * [Performance measures](Performance-measures)
