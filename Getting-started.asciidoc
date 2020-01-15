@@ -62,7 +62,7 @@ image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834
 
   * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux.
 
-Set valid paths to browser drivers
+Set valid paths to browser drivers (not needed in version 3.2.6 and above)
 ```
 For Windows
     "PathToChromeDriverDirectory": "C:\\projects\\ocaramba\\Ocaramba.Tests.NUnit\\bin\\Release\\netcoreapp2.2",
