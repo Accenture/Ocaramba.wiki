@@ -9,7 +9,7 @@
 * [MsTest DataDriven tests from Xml and CSV files](MsTest-DataDriven-tests-from-Xml-and-CSV-files)
 * [NUnit DataDriven tests from Xml, CSV and Excel files](NUnit-DataDriven-tests-from-Xml,-CSV-and-Excel-files)
 * [Comparing files by NUnit DataDriven tests](Comparing-files-by-NUnit-DataDriven-tests)
-* [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving)
+* [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots---full-desktop---selenium---PageSource-saving)
 * [Interact with kendo controls](Interact-with-kendo-controls)
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Downloading files](Downloading-files)
