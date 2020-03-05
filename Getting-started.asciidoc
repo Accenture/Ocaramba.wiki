@@ -60,7 +60,7 @@ You can also *clone* project example of using our framework Ocaramba with SpecFl
 
 image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834-11ea-85b3-40ff58f174f9.png[New Project]
 
-  * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux.
+  * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux. File appsettings.Linux.json is used if environment variable ASPNETCORE_ENVIRONMENT is set to "Linux".
 
 Set valid paths to browser drivers (not needed in version 3.2.6 and above)
 ```
