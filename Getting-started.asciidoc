@@ -4,8 +4,8 @@ To get started using **Objectivity Test Framework** download and install Visual 
 
 In case of problems with running tests in your internet browser remember to update version of Selenium WebDriver from Nuget packages.
 
-[start=1]
- . If you want to use our framework with NUnit and .Net Framework
+
+### 1. If you want to use our framework with *NUnit* and *.Net Framework*
 
   * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: *.Net Framework 4.7.2*
 
@@ -30,8 +30,7 @@ image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835
 
 You can also try to uninstall and install back one of browser drivers.
 
-[start=2]
- . If you want to use our framework with MsTest and .NET Framework
+### 2. If you want to use our framework with MsTest and .NET Framework
 
   * 2.1. Create a new Ocaramba.ProjectExample.MsTest.NetFramework project in Visual Studio, Target framework: *.Net Framework 4.7.2*
 
@@ -48,19 +47,20 @@ https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Pro
 
 You can also try to uninstall and install back one of browser drivers.
 
-[start=3]
- . If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
+
+
+### 3. If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
 
 You can also *clone* project example of using our framework Ocaramba with SpecFlow from https://github.com/ObjectivityLtd/Ocaramba.ProjectExample.Features[here] and edit it to target your needs.
 
-[start=4]
- . If you want to use our framework with NUnit and .Net Core
 
-  * 1.1. Create a new Ocaramba.ProjectExample.NUnit.NetCore project in Visual Studio, Target framework: *.Net Framework 4.7.2*, created project will targeting *.Net Core 2.2* anyway.
+### 4. If you want to use our framework with *NUnit* and *.Net Core*
+
+  * 4.1. Create a new Ocaramba.ProjectExample.NUnit.NetCore project in Visual Studio.
 
 image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834-11ea-85b3-40ff58f174f9.png[New Project]
 
-  * 1.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux. File appsettings.Linux.json is used if environment variable ASPNETCORE_ENVIRONMENT is set to "Linux".
+  * 4.2 Edit https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.json[appsettings.json]. Change settings stored in _appsettings.json_ to target your application under tests, or https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.json[appsettings.Linux.json] if you are planning to run test on Linux. File appsettings.Linux.json is used if environment variable ASPNETCORE_ENVIRONMENT is set to "Linux".
 
 Set valid paths to browser drivers (not needed in version 3.2.6 and above)
 ```
@@ -74,18 +74,18 @@ For Linux
     "PathToInternetExplorerDriverDirectory": "",
 ```
  
-  * 1.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during creation of new project.
+  * 4.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during creation of new project.
 
- * 1.4 Edit your https://github.com/ObjectivityLtd/Ocaramba/wiki/First%20test[first test class] inherits 
+ * 4.4 Edit your https://github.com/ObjectivityLtd/Ocaramba/wiki/First%20test[first test class] inherits 
 https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during creation of new project. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
 
-* 1.5 Add new Page Object classes or test classes using New Item Ocaramba templates
+* 4.5 Add new Page Object classes or test classes using New Item Ocaramba templates
 
 image::https://user-images.githubusercontent.com/12324498/70326602-3e8d4380-1835-11ea-84ed-f4844b017cf4.png[New Item]
 
-* 1.6 Build your project and run first test
+* 4.6 Build your project and run first test
 
-* 1.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers.
+* 4.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers.
 
 image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835-11ea-93c7-8e7fb46b350e.png[update]
 
