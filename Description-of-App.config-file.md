@@ -1,4 +1,4 @@
-App.config file should be added as a content to your project during installation of each _Ocaramba...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://objectivityltd.github.io/Ocaramba/html/f7e1a1aa-16cb-0fd0-5d4a-717c338e1740.htm) class.
+App.config or appsettings.json if you are using version for .Net Core (appsettings.Linux.json if environment variable ASPNETCORE_ENVIRONMENT is set to "Linux") file should be added as a content to your project during installation of each _Ocaramba...._ nuget packages. Each of setting from that file is also available in your test project by using properties from [**BaseConfiguration**](http://objectivityltd.github.io/Ocaramba/html/f7e1a1aa-16cb-0fd0-5d4a-717c338e1740.htm) class.
 ```csharp
  this.Driver.IsElementPresent(this.downloadPageHeader, BaseConfiguration.ShortTimeout);
 ```
