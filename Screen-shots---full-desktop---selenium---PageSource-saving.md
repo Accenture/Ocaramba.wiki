@@ -25,13 +25,13 @@ Folder where screenshots will be saved is also set in in _app.config_ file:
 </configuration>
 ```
 # Visual Testing
-## Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
+## Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
 
 ```csharp
 var el = this.Driver.GetElement(this.menu);
 TakeScreenShot.TakeScreenShotOfElement(el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
 ```
-more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L104)
+more details [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Common/Helpers/TakeScreenShot.cs#L104)
 
 Screenshots of specific element within iframe can be taken by passing location of iframe to TakeScreenShotOfElement method:
 
@@ -43,9 +43,9 @@ this.Driver.SwitchTo().Frame(0);
 var el = this.Driver.GetElement(this.elelemtInIFrame);
 TakeScreenShot.TakeScreenShotOfElement(x, y, el, TestContext.CurrentContext.TestDirectory + BaseConfiguration.ScreenShotFolder, "MenuOutSideTheIFrame");
 ```
-more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.Common/Helpers/TakeScreenShot.cs#L122)
+more details [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Common/Helpers/TakeScreenShot.cs#L122)
 
-Test example of comparing screen shot of elements using  [ImageMagick](https://www.imagemagick.org/script/index.php), more details [here](https://github.com/ObjectivityLtd/Test.Automation/blob/master/Objectivity.Test.Automation.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46)
+Test example of comparing screen shot of elements using  [ImageMagick](https://www.imagemagick.org/script/index.php), more details [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46)
 
 ```csharp
         [Test]
