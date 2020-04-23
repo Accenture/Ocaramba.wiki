@@ -31,3 +31,4 @@
 * [Edge browser Support](Edge-browser-Support)
 * [Downloading and running Selenium Grid with Powershell](Downloading-and-running-Selenium-Grid-with-Powershell)
 * [Run Ocaramba tests with Docker container](Run-Ocaramba-tests-with-Docker-container)
+* [HTTP auth in Internet explorer](HTTP-auth-in-Internet-explorer)
