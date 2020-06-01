@@ -1,4 +1,4 @@
-Our framework allows you to take screenshots: full desktop, selenium full browser, screenshots of elements. It also allows you to save page source. 
+Our framework allows you to take screenshots: full desktop (not supported in .NET Core), selenium browser, screenshots of elements. It also allows you to save page source. 
 
 # Screenshots can be taken automatically in case of test failure by setting it in _app.config_ file:
 
@@ -24,7 +24,7 @@ Folder where screenshots will be saved is also set in in _app.config_ file:
 ...
 </configuration>
 ```
-# Visual Testing
+# Visual Testing (not supported in .NET Core)
 ## Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
 
 ```csharp
