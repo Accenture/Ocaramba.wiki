@@ -1,13 +1,12 @@
 <img align="left" src="https://github.com/ObjectivityLtd/Ocaramba/wiki/images/Ocaramba-logo-64x64.png">
 Ocaramba framework to automate tests using Selenium WebDriver in C#
 
-[![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk/branch/master?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/ocaramba/branch/master)
 [![Build status](https://ci.appveyor.com/api/projects/status/p8p3bndotyknv7rk?svg=true)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/ocaramba)
-[![Azure DevOps tests](https://img.shields.io/azure-devops/tests/ocaramba/Ocaramba/Build/1?compact_message)](https://dev.azure.com/ocaramba/Ocaramba/Build/_build?definitionId=1&_a=summary)
+[![AppVeyor tests](https://img.shields.io/appveyor/tests/ObjectivityAdminsTeam/ocaramba.svg)](https://ci.appveyor.com/project/ObjectivityAdminsTeam/ocaramba/build/tests)
+[![Build Status](https://dev.azure.com/ocaramba/Ocaramba/_apis/build/status/ObjectivityLtd.Ocaramba)](https://dev.azure.com/ocaramba/Ocaramba/_build/latest?definitionId=2)
 [![Azure DevOps tests](https://img.shields.io/azure-devops/tests/ocaramba/Ocaramba/Build/1?compact_message)](https://dev.azure.com/ocaramba/Ocaramba/Build/_build?definitionId=1&_a=summary)
 [![BrowserStack Status](https://www.browserstack.com/automate/badge.svg?badge_key=TmV0eWg4WElNTVBER2M2YWZSYVc2UjFCS2tJWjV4TUEwOFFpb0FXdGZVND0tLTJqRkVubVhnQWd2NHlISkFnMlBsM0E9PQ==--f3a8ace2e27c1ddf49487dd172e969dcacef037d)](https://www.browserstack.com/automate/public-build/TmV0eWg4WElNTVBER2M2YWZSYVc2UjFCS2tJWjV4TUEwOFFpb0FXdGZVND0tLTJqRkVubVhnQWd2NHlISkFnMlBsM0E9PQ==--f3a8ace2e27c1ddf49487dd172e969dcacef037d)
 [![Build Status](https://saucelabs.com/buildstatus/jraczek)](https://saucelabs.com/beta/builds/8de234710c7c46f1b5d0e9c9438e5d06)
-
 
 Test Framework was designed in Objectivity to propose common way how people should create **Selenium WebDriver** tests:
 
