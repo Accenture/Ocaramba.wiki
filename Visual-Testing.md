@@ -1,4 +1,3 @@
-# Visual Testing
 ## Screenshots of elements can be saved to allow you images [comparison](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.UnitTests/Tests/TakingScreehShotsOfElementsTests.cs#L46) with e.g baseline:
 
 ```csharp
