@@ -1,3 +1,5 @@
+**Note:** this function is temporarily unavailable due to an issue within Selenium: https://github.com/SeleniumHQ/selenium/issues/7335
+
 Performance logging is NOT enabled by default. So when creating a new session, you have to enable it in 
 [ProjectTestBase](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.Angular/ProjectTestBase.cs#L103) class.
 
