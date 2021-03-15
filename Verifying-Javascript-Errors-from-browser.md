@@ -1,3 +1,5 @@
+Note: this function is temporarily unavailable due to an issue with Selenium: https://github.com/SeleniumHQ/selenium/issues/7900
+
 Our test framework supports Javascript error logging from a browser. In case of any defined Javascript error, the test will fail and log details. 
 To enable Javascript error logging you have to set below flag to trues (default) in App.config file:
 
