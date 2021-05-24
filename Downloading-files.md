@@ -1,5 +1,7 @@
 Our test framework supports downloading files, in Firefox and Chrome browsers is perform by instructing the browser to download files to a specific location without being prompted. It's done by configuring a browser profiles in [DriverContext.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba/DriverContext.cs) file:
 
+### If downloading files doesn't work for you, check _PromptForDownloadLocation_ policy in Chrome (e.g. chrome://policy/) or in Firefox. Policy should be set to false. 
+
 * Firefox
 ```csharp
         private FirefoxProfile FirefoxProfile
@@ -105,7 +107,5 @@ Please notice that all _FilesHelper.**WaitForFile...**_  methods verify also if 
 More examples of downloading files can be found here [DownloadPage.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/PageObjects/TheInternet/DownloadPage.cs) and [SecureFileDownloadPage.cs](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/PageObjects/TheInternet/SecureFileDownloadPage.cs).
 
 With MsTest unit tests additionally you have to use  a *.runsettings file or *.testsettings. More details [here](https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings).
-
-### If downloading files doesn't work for you, check _PromptForDownloadLocation_ policy in Chrome (e.g. chrome://policy/) or in Firefox. Policy should be set to false. 
 
 
