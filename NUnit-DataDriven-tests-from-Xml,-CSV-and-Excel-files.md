@@ -123,6 +123,8 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 [[images/NUnitDataDrivenTestNames.png]]
 
+In The example the name “FormAuthenticationPageExcelTest” is an original name of the test. That name is change according to test data in Excel file to the “credentialExcel_user_password”
+
 ### 1.1.4 If you want to execute any of your test repeatedly with different test data, just repeat 
 as many time as you need corresponding child element in xml file 
 
@@ -288,6 +290,7 @@ Names of test are set dynamically by the values of test data read from xlsx file
 
 [[images/DataDrivenExcelFileTestNames.png]]
 
+In the example the name “FormAuthenticationPageExcelTest” is an original name of the test. That name is change according to test data in Excel file to the “credentialExcel_user_password”
 Only parameters set in _diffParam_ will be used in test case name.
 
 ### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
