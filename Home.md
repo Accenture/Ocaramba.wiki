@@ -12,6 +12,9 @@ Test Framework was designed in Objectivity to propose common way how people shou
 
 Project API documentation can be found here: http://ObjectivityLtd.github.io/Ocaramba
 
+[[images/ocarambadiagram.png]]
+
+
 ### Download Ocaramba Visual Studio templates [from marketplace](https://marketplace.visualstudio.com/items?itemName=Ocaramba.Ocaramba1)
 [![Ocaramba Templates](https://img.shields.io/badge/get-Ocaramba_Templates-green.svg?color=4BC21F)](https://marketplace.visualstudio.com/items?itemName=Ocaramba.Ocaramba1)
 
