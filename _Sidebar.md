@@ -11,7 +11,6 @@
 * [Comparing files by NUnit DataDriven tests](Comparing-files-by-NUnit-DataDriven-tests)
 * [Visual Testing](Visual-Testing)
 * [Screen shots: full desktop, selenium. PageSource saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots---full-desktop---selenium---PageSource-saving)
-* [Interact with kendo controls](Interact-with-kendo-controls)
 * [Verify-asserts without stop tests](Verify-asserts-without-stop-tests)
 * [Downloading files](Downloading-files)
 * [Helpers](Helpers)
