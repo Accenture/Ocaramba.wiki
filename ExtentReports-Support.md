@@ -1,4 +1,4 @@
-Ocaramba.Tests.NUnitExtentReports project in Ocaramba framework implements ExtentReports framework (https://www.extentreports.com/) to generate HTML reports.
+`Ocaramba.Tests.NUnitExtentReports` project in Ocaramba framework implements ExtentReports framework (https://www.extentreports.com/) to generate HTML reports.
 # Reporting concept
 ExtentReports framework is implemented in a way resulting with a single `index.html` report file containing logs related to all executed tests.
 Each `ExtentReports Test` visible on the left side of the report represents a class containing NUnit tests. Right side of the report contains `ExtentReports TestNodes` representing particular test methods from selected test class. Each of the test nodes can be expanded to get detailed logs related to particular test methos
