@@ -11,23 +11,13 @@ Each `ExtentReports Test` visible on the left side of the report represents a cl
 Each test failure will be logged in the HTML report together with corresponding error message and embedded screenshot taken at the time of test failure
 # Example usage
 ## Test method
-`        [Test]
-        public void TablesTest()
-        {
-            const string ExpectedSurname = "Smith";
-            const string ExpectedActionLinks = "edit delete";
+`test.Info("Verifying action links displayed in the table, expected: " + ExpectedActionLinks);`
 
-            var tableElements = new InternetPage(this.DriverContext)
-                .OpenHomePage()
-                .GoToTablesPage();
-            var table = tableElements.GetTableElements();
+`test.Info("Verifying surname displayed in the table, expected: " + ExpectedSurname);`
+## Page object method
+`ExtentTestLogger.Debug("NestedFramesPage: Switching to frame: " + frame);`
 
-            test.Info("Verifying surname displayed in the table, expected: " + ExpectedSurname);
-            Assert.AreEqual(ExpectedSurname, table[0][0]);
-
-            test.Info("Verifying action links displayed in the table, expected: " + ExpectedActionLinks);
-            Assert.AreEqual(ExpectedActionLinks, table[3][5]);
-        }`
+`ExtentTestLogger.Debug("DropdownPage: Selecting element on dropdown by visible text: " + text);`
 # HTML report file location
 ## Local test execution
 Latest HTML test report (index.html) can be found in .\Ocaramba.Tests.NUnitExtentReports\bin\Debug\netcoreapp3.1\TestOutput directory
