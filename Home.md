@@ -45,6 +45,7 @@ Projects examples of using Test Framework:
 * Ocaramba.Tests.Features for Specflow
 * Ocaramba.Tests.MsTests for MSTest
 * Ocaramba.Tests.NUnit for NUnit
+* Ocaramba.Tests.NUnitExtentReports for NUnit featuring test execution HTML report based on ExtentReports framework
 * Ocaramba.Tests.xUNIT for xUNIT
 * Ocaramba.Tests.PageObjects for Page Object Pattern
 * Ocaramba.Documentation.shfbproj for building API documentation 
