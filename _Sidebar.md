@@ -23,7 +23,7 @@
 * [Selenium-Grid-support](Selenium-Grid-support)
 * [Advanced Browser Capabilities and Options](Advanced-Browser-Capabilities-and-options)
 * [AngularJS synchronization](Angular-support)
-* [Update App.config](Update-App.config-file-before-test-execution)
+* [Update App.config or appsettings.json](Update-App.config-or--appsettings.json-file-before-test-execution)
 * [Cross browser parallel test execution with testing-Cloud-Providers\SeleniumGrid](Cross-browser-parallel-test-execution-with-SeleniumGrid-or-testing-Cloud-Providers)
 * [Verifying Javascript Errors from browser](Verifying-Javascript-Errors-from-browser)
 * [Enabling Performance Log for Chrome](Enabling-Performance-Log-for-Chrome)
