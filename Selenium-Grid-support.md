@@ -16,8 +16,8 @@ You can set any additional DriverCapabilities in app.config, section _DriverCapa
     "browserstack.debug" :true ,
     "build" :"Objectivity.Test.Automation.Tests.CloudProviderCrossBrowser" ,
     "browserstack.networkLogs" :true ,
-    "browserstack.local" :false,
-    "extendedDebugging" :true,
+    "browserstack.local" : false,
+    "extendedDebugging" : true,
  },
 ```
 
