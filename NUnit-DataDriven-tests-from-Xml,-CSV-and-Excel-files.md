@@ -19,9 +19,7 @@ xml files and pass test data to your tests.
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
 
 ```json
-...
- "DataDrivenFile" :"\DataDriven\DataDriven.xml" ,
-...
+ "DataDrivenFile" :"DataDriven\\DataDriven.xml" ,
 ```
 
 ### 1.1.2 Create a class for relation between data driven tests and xml file with test data e.g:
@@ -138,7 +136,7 @@ In The example the name “FormAuthenticationPageExcelTest” is an original nam
 
 as many time as you need corresponding child element in xml file
 
-```json
+```xml
 <credential user="tomsmith" password="SuperSecretPassword!" message="You logged into a secure area!",
 <credential user="wronguser" password="wrongpassword" message="Your username is invalid!",
 ```
@@ -199,14 +197,11 @@ Excel xlsx files and pass test data to your tests. You need to install first [NP
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
 
 ```json
-<?xml version="1.0" encoding="utf-8"?>
-<configuration>
- <appSettings>
-...
-   "DataDrivenFileXlsx" :\DataDriven\DataDriven.xlsx",
-...
- </appSettings>
-</configuration>
+ "appSettings"{
+
+   "DataDrivenFileXlsx" :"DataDriven\\DataDriven.xlsx",
+
+}
 ```
 
 ### 1.2.2 Create a class for relation between data driven tests and xlsx file with test data e.g:
