@@ -4,13 +4,13 @@ Our test framework supports Javascript error logging from a browser. In case of 
 To enable Javascript error logging you have to set below flag to trues (default) in App.config file:
 
 ```json
-"JavaScriptErrorLogging" :true",
+"JavaScriptErrorLogging" :true,
 ```
 
 You can also define which Javascript errors will fail the test (also configurable from App.config file). Those ones are defined by default:
 
 ```json
-"JavaScriptErrorTypes" :SyntaxError,EvalError,ReferenceError,RangeError,TypeError,URIError,Refused to display,Internal Server Error,Cannot read property" ,
+"JavaScriptErrorTypes" :"SyntaxError,EvalError,ReferenceError,RangeError,TypeError,URIError,Refused to display,Internal Server Error,Cannot read property" ,
 ```
 
 In case of fail you will see below message:
