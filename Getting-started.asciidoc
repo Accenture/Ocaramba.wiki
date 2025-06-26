@@ -41,52 +41,7 @@ image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835
 
 You can also try to uninstall and install back one of browser drivers.
 
-
-### 2. If you want to use our framework with *NUnit* and *.Net Framework*
-
-  * 2.1. Create a new Ocaramba.ProjectExample.NUnit.NetFramework project in Visual Studio, Target framework: *.Net Framework 4.7.2*
-
-image::https://user-images.githubusercontent.com/12324498/70326473-f2da9a00-1834-11ea-85b3-40ff58f174f9.png[New Project]
-
-  * 2.2 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config]. Change settings stored in _App.config_ to target your application under tests.
- 
-  * 2.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern classes] inherits class https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase] added as a content to you project during creation of new project.
-
- * 2.4 Edit your https://github.com/ObjectivityLtd/Ocaramba/wiki/First%20test[first test class] inherits 
-https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectTestBase.cs[ProjectTestBase] added as a content to you project during creation of new project. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
-
-* 2.5 Add new Page Object classes or test classes using New Item Ocaramba templates
-
-image::https://user-images.githubusercontent.com/12324498/70326602-3e8d4380-1835-11ea-84ed-f4844b017cf4.png[New Item]
-
-* 2.6 Build your project and run first test
-
-* 2.7 In case of problems with executing test, update at least TestAdapter and Selenium browser drivers
-
-image::https://user-images.githubusercontent.com/12324498/70326684-667ca700-1835-11ea-93c7-8e7fb46b350e.png[update]
-
-You can also try to uninstall and install back one of browser drivers.
-
-### 3. If you want to use our framework with MsTest and .NET Framework
-
-  * 3.1. Create a new Ocaramba.ProjectExample.MsTest.NetFramework project in Visual Studio, Target framework: *.Net Framework 4.7.2*
-
-   * 3.3 Edit https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file[App.config] added from _Ocaramba_ nuget package
-
-  * 3.4 Edit your first  https://github.com/ObjectivityLtd/Ocaramba/wiki/Page%20Object%20class[Page Object Pattern class] inherits https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.PageObjects/ProjectPageBase.cs[ProjectPageBase]
-
- * 3.5 Edit your https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs[first test class] inherits 
-https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/ProjectTestBase.cs[ProjectTestBase]. More details about ProjectTestBase clasess can be find https://github.com/ObjectivityLtd/Ocaramba/wiki/ProjectTestBase-class[here].
-
-* 3.6 Build your project and run first test. MsTest unit tests can be configured by using a *.runsettings file or *.testsettings. More details https://github.com/ObjectivityLtd/Ocaramba/wiki/MsTest-.runsettings-.testsettings[here].
-
-* 3.7 In case of problems with executing test, update at least TestFramework and Selenium browser drivers
-
-You can also try to uninstall and install back one of browser drivers.
-
-
-
-### 4. If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
+### 2. If you want to use our framework with SpecFlow first install “SpecFlow” plugin. Select Tools | Extensions and Updates from the menu in Visual Studio, switch to the Online search on the left and enter “SpecFlow” in the search field at the top right. More details here http://specflow.org/getting-started/
 
 You can also *clone* project example of using our framework Ocaramba with SpecFlow from https://github.com/ObjectivityLtd/Ocaramba.ProjectExample.Features[here] and edit it to target your needs.
 
