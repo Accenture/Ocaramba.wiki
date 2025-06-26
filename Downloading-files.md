@@ -55,20 +55,15 @@ We implemented several methods in class [FileHelper](http://objectivityltd.githu
 - by setting flag UseCurrentDirectory to true, the location will be the subfolder of the folder with you test project library (relative path).
 
 ```json
-...
     "UseCurrentDirectory" :true,
     "DownloadFolder" :"TestOutput",
-...
 ```
 
 - you can set flag UseCurrentDirectory to false and set DownloadFolder folder to absolute path
 
 ```json
-...
-
     "UseCurrentDirectory" :false,
-    "DownloadFolder" :"c:\Tests\TestOutput",
-...
+    "DownloadFolder" :"c:\\Tests\\TestOutput",
 ```
 
 ### You can wait for file on three ways:
