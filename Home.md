@@ -17,8 +17,8 @@ Project API documentation can be found here: http://ObjectivityLtd.github.io/Oca
 
 ### or install nuget package from nuget.org to use framework **in your test automation project**:
 
-* **Ocaramba [![NuGet Badge](https://buildstats.info/nuget/Ocaramba)](https://www.nuget.org/packages/Ocaramba/)**
-* **OcarambaLite [![NuGet Badge](https://buildstats.info/nuget/OcarambaLite)](https://www.nuget.org/packages/OcarambaLite/)** - lighten version without selenium drivers
+- Ocaramba ![NuGet Downloads](https://img.shields.io/nuget/dt/Ocaramba) ![NuGet Version](https://img.shields.io/nuget/v/Ocaramba)
+- OcarambaLite ![NuGet Downloads](https://img.shields.io/nuget/dt/OcarambaLite) ![NuGet Version](https://img.shields.io/nuget/v/OcarambaLite) - lighten version without selenium drivers
 
 Checkout the code to see the implementation of framework and examples how to use it.
 
@@ -46,7 +46,8 @@ Projects examples of using Test Framework:
 * Ocaramba.Tests.xUNIT for xUNIT
 * Ocaramba.Tests.PageObjects for Page Object Pattern
 * Ocaramba.Documentation.shfbproj for building API documentation 
-* Ocaramba.Tests.CloudProviderCrossBrowser for cross browser parallel test execution with BrowserStack\SauceLabs\TestingBot\SeleniumGrid
+* Ocaramba.Tests.CloudProviderCrossBrowser for cross browser parallel test execution with SauceLabs\TestingBot\SeleniumGrid
+* Ocaramba.Tests.BrowserStack for cross browser parallel test execution with BrowserStack
 * Ocaramba.UnitTests for unit test of framework
 
 ### Provided features are listed in [README file.](https://github.com/ObjectivityLtd/Ocaramba/blob/master/README.md)
