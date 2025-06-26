@@ -1,4 +1,4 @@
-You can use PowerShell to set *AppConfig_for_tests.ps1* script for updating appsettings.json file before test execution. Script can be found in folder *"\scripts"\_ [set_AppConfig_for_tests.ps1](https://github.com/ObjectivityLtd/Ocaramba/blob/master/scripts/set_AppConfig_for_tests.ps1)
+You can use PowerShell to set *AppConfig_for_tests.ps1* script for updating appsettings.json file before test execution. Script can be found in folder *"\scripts"\* [set_AppConfig_for_tests.ps1](https://github.com/ObjectivityLtd/Ocaramba/blob/master/scripts/set_AppConfig_for_tests.ps1)
 
 Parameters:
 
