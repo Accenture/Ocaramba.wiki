@@ -29,13 +29,13 @@ If you want to pass path to Firefox browser e.g. [FirefoxPortable](http://portab
 
 ```json
      "browser": "Firefox",
-     "FireFoxBrowserExecutableLocation":"C:\FirefoxPortable\FirefoxPortable.exe"
+     "FireFoxBrowserExecutableLocation":"C:\\FirefoxPortable\\FirefoxPortable.exe"
 ```
 
 If you want to pass full path to the directory containing geckodriver.exe set proper _PathToFirefoxDriverDirectory_ full directory path e.g. _C:\GeckoDriver_.
 
 ```json
-    "PathToFirefoxDriverDirectory": "C:\GeckoDriver"
+    "PathToFirefoxDriverDirectory": "C:\\GeckoDriver"
 ```
 
 If you selected _RemoteWebDriver_ for Selenium Grid support as a browser set also _DriverCapabilities_ and _RemoteWebDriverHub_.
@@ -87,19 +87,18 @@ All timeout values are provided in seconds.
 Click on links to find more details about settings for [taking screen shots: full desktop, selenium, page source saving](https://github.com/ObjectivityLtd/Ocaramba/wiki/Screen-shots:-full-desktop,-selenium.-PageSource-saving) and [downloading files](https://github.com/ObjectivityLtd/Ocaramba/wiki/Downloading%20files).
 
 ```json
-    <!--Downloaded files, screenshots and page source location-->
-    "UseCurrentDirectory" :"true",
-    "DownloadFolder" :"\TestOutput",
-    "ScreenShotFolder" :"\TestOutput",
-    "PageSourceFolder" :"\TestOutput",
-    "SeleniumScreenShotEnabled" :"true",
-    "GetPageSourceEnabled" :"true"
+    "UseCurrentDirectory" :true,
+    "DownloadFolder" :"TestOutput",
+    "ScreenShotFolder" :"TestOutput",
+    "PageSourceFolder" :"TestOutput",
+    "SeleniumScreenShotEnabled" :true,
+    "GetPageSourceEnabled" :true
 ```
 
 Set PathToFirefoxProfile if you want to use default FireFox profile instead of creating new one.
 
 ```json
-    "PathToFirefoxProfile" :"C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles"
+    "PathToFirefoxProfile" :"C:\\Users\\username\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles"
 ```
 
 Set SynchronizationWithAngularEnabled to true if you want to enable synchronization with AngularJS.
