@@ -8,7 +8,7 @@ Our framework allows you to take screenshots: selenium browser, screenshots of e
     "GetPageSourceEnabled" :true
 ```
 
-Folder where screenshots will be saved is also set in in _app.config_ file:
+Folder where screenshots will be saved is also set in in _appsettings.json_ file:
 
 ```json
     "UseCurrentDirectory" :true,
