@@ -1,6 +1,6 @@
 - [Home](Home)
 - [[Getting started]]
-  - [appsettings.json file](Description-of-appsettings.json-file.md)
+  - [appsettings.json file](Description-of-appsettings.json-file)
   - [First test](First-test)
   - [Page Object class](Page-Object-class)
   - [ProjectTestBase class](ProjectTestBase-class)
