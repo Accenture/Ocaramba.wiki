@@ -31,3 +31,4 @@ You can run tests on [BrowserStack](https://www.browserstack.com) by setting e.g
 ```
 
 More details [here](Cross-browser-parallel-test-execution-with-SeleniumGrid-or-testing-Cloud-Providers)
+or use docker compose [docker-compose.yml](https://github.com/Accenture/Ocaramba/blob/master/Ocaramba.Tests.NUnit/docker-compose.yml)
