@@ -3,7 +3,7 @@ We are using [NLog](https://github.com/NLog/NLog) in our test framework for logg
 Our framework allows to enable EventFiringWebDriver logs. It's disabled by default, to enable it: set in App.config EnableEventFiringWebDriver to "true" and set nlog trace level to "trace" for at least one logger.
 
 ```json
-"EnableEventFiringWebDriver" :true",
+"EnableEventFiringWebDriver" :true,
 ```
 
 NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/App.config).
