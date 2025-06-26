@@ -8,7 +8,7 @@ Our framework allows to enable EventFiringWebDriver logs. It's disabled by defau
 
 NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/App.config).
 
-```json
+```xml 
 <?xml version="1.0" encoding="utf-8"?>
 ...
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
