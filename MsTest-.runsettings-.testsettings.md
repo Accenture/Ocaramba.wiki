@@ -6,11 +6,11 @@ One of solution is to use:
 
 - _[RunSettings.runsettings](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Runsettings.runsettings)_ file. More details can be found [here](https://msdn.microsoft.com/en-us/library/jj635153.aspx) or here [how to run unit tests mstest in parallel](http://stackoverflow.com/questions/3917060/how-to-run-unit-tests-mstest-in-parallel).
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <RunSettings>
 	<RunConfiguration>
-    <MaxCpuCount>4</MaxCpuCount>
+<!--<MaxCpuCount>4</MaxCpuCount>-->
 		<ResultsDirectory>.\</ResultsDirectory>
 	 </RunConfiguration>
 <!-- MSTest adapter -->
@@ -28,7 +28,7 @@ One of solution is to use:
 
 RunSettings.runsettings
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <RunSettings>
 	<RunConfiguration>
@@ -48,7 +48,7 @@ RunSettings.runsettings
 
 Testsettings.testsettings
 
-```json
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <TestSettings name="Local" id="164f37f6-b408-4a43-9caa-97fe6ccd4dc4" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
   <Description>These are default test settings for a local test run.</Description>
