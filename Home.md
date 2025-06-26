@@ -24,7 +24,7 @@ Checkout the code to see the implementation of framework and examples how to use
 Option FirefoxUseLegacyImplementation is set as false in all App.config files, for Firefox 47 and below set it to true, more details [here](https://stackoverflow.com/questions/38916650/what-are-the-benefits-of-using-marionette-firefoxdriver-instead-of-the-old-selen/)
 
 ```
-"FirefoxUseLegacyImplementation" :true" ,
+"FirefoxUseLegacyImplementation" :tru" ,
 ```
 
 If you have problem with opening any of sub projects in Microsoft Visual Studio:
