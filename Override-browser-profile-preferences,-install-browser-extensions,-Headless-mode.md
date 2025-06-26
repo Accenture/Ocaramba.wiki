@@ -39,5 +39,5 @@ In order to start FireFox with default firefox profile edit following section in
 
 ```json
 "UseDefaultFirefoxProfile" :true,
-"PathToFirefoxProfile" :"C:\Users\username\AppData\Roaming\Mozilla\Firefox\Profiles",
+"PathToFirefoxProfile" :"C:\\\username\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles",
 ```
