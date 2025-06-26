@@ -1,9 +1,11 @@
 # 1. MSTest test framework
+
 Data driven tests from Xml or Csv files are supported with MSTest by default.
 
 ## 1.1 DataDrive from XML file
 
 ### 1.1.1 Just add xml file with test data to your MSTest project e.g:
+
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Rows>
@@ -24,6 +26,7 @@ Data driven tests from Xml or Csv files are supported with MSTest by default.
 ```
 
 ### 1.1.2 Set tests to use that file e.g:
+
 ```csharp
 namespace Ocaramba.Tests.MsTest.Tests
 {
@@ -60,6 +63,7 @@ namespace Ocaramba.Tests.MsTest.Tests
 ## 1.2 DataDrive from Csv file
 
 ### 1.2.1 Just add csv file (ANSI coding) e.g. DDT.csv with test data to your MSTest project e.g:
+
 ```
 user, password, message
 tomsmith,SuperSecretPassword!,You logged into a secure area!
@@ -67,6 +71,7 @@ wronguser,wrongpassword,Your username is invalid!
 ```
 
 ### 1.2.2 Set tests to use that file e.g:
+
 ```csharp
         [DeploymentItem("Ocaramba.MsTests\\DDT.csv")]
         [DataSource("Microsoft.VisualStudio.TestTools.DataSource.CSV", "|DataDirectory|\\DDT.csv", "DDT#csv", DataAccessMethod.Sequential)]
@@ -86,7 +91,8 @@ wronguser,wrongpassword,Your username is invalid!
         }
 ```
 
-## 1.3 Examples of implementation can be found here: 
+## 1.3 Examples of implementation can be found here:
+
 - [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/Tests/HerokuappTestsMsTest.cs)
 - [XML file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/DDT.xml)
 - [CSV file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.MsTest/DDT.csv)

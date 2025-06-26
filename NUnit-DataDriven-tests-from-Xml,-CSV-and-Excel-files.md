@@ -1,9 +1,12 @@
 # 1. NUnit test framework
+
 ## 1.1 Data driven tests from Xml files
+
 Data driven tests from Xml files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Ocaramba framework to read
 xml files and pass test data to your tests.
 
 ### 1.1.1 Just add xml file with test data to your NUnit project e.g:
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <tests>
@@ -12,19 +15,17 @@ xml files and pass test data to your tests.
   <links number="3"/>
 </tests>
 ```
+
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
-```xml
-<?xml version="1.0" encoding="utf-8"?>
-<configuration>
- <appSettings>
+
+```json
 ...
- <add key="DataDrivenFile" value="\DataDriven\DataDriven.xml" />
+ "DataDrivenFile" :"\DataDriven\DataDriven.xml" ,
 ...
- </appSettings>
-</configuration>
 ```
 
 ### 1.1.2 Create a class for relation between data driven tests and xml file with test data e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.DataDriven
 {
@@ -33,7 +34,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     /// <summary>
     /// DataDriven methods for NUnit test framework
     /// </summary>
-    public static class TestData 
+    public static class TestData
     {
 
         public static IEnumerable Credentials
@@ -48,25 +49,31 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     }
 }
 ```
+
 Where calling the method ReadDataDriveFile()
+
 ```csharp
 DataDrivenHelper.ReadDataDriveFile(ProjectBaseConfiguration.DataDrivenFile, "links", new[] { "number" }, "Count_links");
 ```
+
 from its definitions:
+
 ```csharp
 public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(string folder, string testData, string[] diffParam, [Optional] string testName);
 ```
-*folder* - Full path to XML DataDriveFile file
 
-*testData* - Name of the child element in xml file
+_folder_ - Full path to XML DataDriveFile file
 
-*diffParam* - Values of listed parameters will be used in test case name
+_testData_ - Name of the child element in xml file
 
-*testName* - Name of the test, use as prefix for test case name
+_diffParam_ - Values of listed parameters will be used in test case name
+
+_testName_ - Name of the test, use as prefix for test case name
 
 Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 
 ### 1.1.3 Set tests to use test data from xml file e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
 {
@@ -111,13 +118,15 @@ namespace Ocaramba.Tests.NUnit.Tests
 }
 ```
 
-Where 
+Where
+
 ```csharp
 [TestCaseSource(typeof(TestData), "Credentials")]
 ```
-*TestData* is a a class for relation between data driven tests and xml file from 1.1.2
 
-*"Credentials"* is a method from *TestData* class.
+_TestData_ is a a class for relation between data driven tests and xml file from 1.1.2
+
+_"Credentials"_ is a method from _TestData_ class.
 
 Names of test are set dynamically by the values of test data read from xml file e.g:
 
@@ -125,15 +134,17 @@ Names of test are set dynamically by the values of test data read from xml file 
 
 In The example the name “FormAuthenticationPageExcelTest” is an original name of the test. That name is change according to test data in Excel file to the “credentialExcel_user_password”
 
-### 1.1.4 If you want to execute any of your test repeatedly with different test data, just repeat 
-as many time as you need corresponding child element in xml file 
+### 1.1.4 If you want to execute any of your test repeatedly with different test data, just repeat
 
-```xml
-<credential user="tomsmith" password="SuperSecretPassword!" message="You logged into a secure area!"/>
-<credential user="wronguser" password="wrongpassword" message="Your username is invalid!"/>
+as many time as you need corresponding child element in xml file
+
+```json
+<credential user="tomsmith" password="SuperSecretPassword!" message="You logged into a secure area!",
+<credential user="wronguser" password="wrongpassword" message="Your username is invalid!",
 ```
 
 ### 1.1.5 If you don't need to set test case name use overridden method
+
 ```csharp
  public static IEnumerable Links
         {
@@ -142,14 +153,17 @@ as many time as you need corresponding child element in xml file
 ```
 
 from its definitions:
+
 ```csharp
 public static IEnumerable<TestCaseData> DataDrivenHelper.ReadDataDriveFile(string folder, string testData);
 ```
-*folder* - Full path to XML DataDriveFile file
 
-*testData* - Name of the child element in xml file
+_folder_ - Full path to XML DataDriveFile file
 
-and set test use that method *"Links"*
+_testData_ - Name of the child element in xml file
+
+and set test use that method _"Links"_
+
 ```csharp
 [Test]
 [TestCaseSource(typeof(TestData), "Links")]
@@ -161,17 +175,20 @@ public void CountLinksAtShiftingContentTest(IDictionary<string, string> paramete
       Verify.That(this.DriverContext, () => Assert.AreEqual(parameters["number"], links.CountLinks()));
  }
 ```
+
 Names of test remain unchanged e.g:
 
 [[images/NUnitDataDrivenDoNotSetTestName.png]]
- 
-### 1.1.6 Examples of implementation can be found here: 
+
+### 1.1.6 Examples of implementation can be found here:
+
 - [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 - [XML file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDriven.xml)
 
-## 1.2 Data driven tests from Excel files 
+## 1.2 Data driven tests from Excel files
+
 Data driven tests from Excel files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs) class methods from our Ocaramba framework to read
 Excel xlsx files and pass test data to your tests. You need to install first [NPOI](https://www.nuget.org/packages/NPOI/). Test data is passed to the test as parameters (key - name of parameter and key value). You can store test data for several tests at separate Excel sheets. Data in first row at each sheet is used for name of parameters - keys.
 
@@ -180,18 +197,20 @@ Excel xlsx files and pass test data to your tests. You need to install first [NP
 [[images/DataDrivenExcelFile.png]]
 
 Make sure that file properties "Copy to Output Directory" is set to "Copy always" and proper path (relative) is set to that file in _[App.config](https://github.com/ObjectivityLtd/Ocaramba/wiki/Description%20of%20App.config%20file)_ file.
-```xml
+
+```json
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
  <appSettings>
 ...
-   <add key="DataDrivenFileXlsx" value="\DataDriven\DataDriven.xlsx"/>
+   "DataDrivenFileXlsx" :\DataDriven\DataDriven.xlsx",
 ...
  </appSettings>
 </configuration>
 ```
 
 ### 1.2.2 Create a class for relation between data driven tests and xlsx file with test data e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.DataDriven
 {
@@ -200,7 +219,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     /// <summary>
     /// DataDriven methods for NUnit test framework
     /// </summary>
-    public static class TestData 
+    public static class TestData
     {
 
         public static IEnumerable CredentialsExcel
@@ -215,25 +234,31 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     }
 }
 ```
+
 Where calling the method ReadXlsxDataDriveFile()
+
 ```csharp
 DataDrivenHelper.ReadXlsxDataDriveFile(ProjectBaseConfiguration.DataDrivenFileXlsx, "credential", new[] { "user", "password" }, "credentialExcel");
 ```
+
 from its definitions:
+
 ```csharp
  public static IEnumerable<TestCaseData> ReadXlsxDataDriveFile(string path, string sheetName, [Optional] string[] diffParam, [Optional] string testName)
 ```
-*path* - Full path to Excel DataDriveFile file
 
-*sheetName* - Name of the sheet at xlsx file.
+_path_ - Full path to Excel DataDriveFile file
 
-*diffParam* - Optional values of listed parameters will be used in test case name.
+_sheetName_ - Name of the sheet at xlsx file.
 
-*testName* - Optional name of the test, use as prefix for test case name.
+_diffParam_ - Optional values of listed parameters will be used in test case name.
+
+_testName_ - Optional name of the test, use as prefix for test case name.
 
 Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L207)
 
 ### 1.2.3 Set tests to use test data from xlsx file e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
 {
@@ -263,7 +288,7 @@ namespace Ocaramba.Tests.NUnit.Tests
                 this.DriverContext,
                 () => Assert.AreEqual(parameters["message"], formFormAuthentication.GetMessage));
         }
-        
+
         [Test]
         [TestCaseSource(typeof(TestData), "LinksExcel")]
         public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<string, string> parameters)
@@ -278,26 +303,29 @@ namespace Ocaramba.Tests.NUnit.Tests
 }
 ```
 
-Where 
+Where
+
 ```csharp
 [TestCaseSource(typeof(TestData), "CredentialsExcel")]
 ```
-*TestData* is a a class for relation between data driven tests and xlsx file from 1.2.2
 
-*"CredentialsExcel"* is a method from *TestData* class.
+_TestData_ is a a class for relation between data driven tests and xlsx file from 1.2.2
+
+_"CredentialsExcel"_ is a method from _TestData_ class.
 
 Names of test are set dynamically by the values of test data read from xlsx file e.g:
 
 [[images/DataDrivenExcelFileTestNames.png]]
 
-In the example the name “FormAuthenticationPageExcelTest” is an original name of the test. That name is change according to test data in Excel file to the “credentialExcel_user_password”
-Only parameters set in _diffParam_ will be used in test case name.
+In the example the name “FormAuthenticationPageExcelTest” is an original name of the test. That name is change according to test data in Excel file to the “credentialExcel*user_password”
+Only parameters set in \_diffParam* will be used in test case name.
 
-### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat 
-as many time as you need corresponding row in xlsx file 
+### 1.2.4 If you want to execute any of your test repeatedly with different test data, just repeat
 
+as many time as you need corresponding row in xlsx file
 
 ### 1.2.5 If you don't need to set test case name use overridden method
+
 ```csharp
         public static IEnumerable LinksExcel
         {
@@ -305,7 +333,8 @@ as many time as you need corresponding row in xlsx file
         }
 ```
 
-and set test use that method *"LinksExcel"*
+and set test use that method _"LinksExcel"_
+
 ```csharp
 [Test]
 [TestCaseSource(typeof(TestData), "LinksExcel")]
@@ -319,14 +348,16 @@ public void CountLinksAndSetTestNameAtShiftingContentExcelTest(IDictionary<strin
 ```
 
 Name of test will be set from name of Excel sheet plus row number.
- 
-### 1.2.6 Examples of implementation can be found here: 
+
+### 1.2.6 Examples of implementation can be found here:
+
 - [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)
 - [Excel xlsx file with test data](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDriven.xlsx)
 
-## 1.3 Data driven tests from CSV files 
+## 1.3 Data driven tests from CSV files
+
 Data driven tests from CSV files are not supported with NUnit by default, but you can use [DataDrivenHelper](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118) class methods from our Ocaramba framework to read
 CSV files and pass test data to your tests. Test data is passed to the test as parameters (key - name of parameter and key value). Data in first row is used for name of parameters - keys.
 
@@ -346,6 +377,7 @@ Make sure that file properties "Copy to Output Directory" is set to "Copy always
 ```
 
 ### 1.3.2 Create a class for relation between data driven tests and CSV file with test data e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.DataDriven
 {
@@ -354,7 +386,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     /// <summary>
     /// DataDriven methods for NUnit test framework
     /// </summary>
-    public static class TestData 
+    public static class TestData
     {
 
         public static IEnumerable CredentialsCSV()
@@ -366,23 +398,29 @@ namespace Ocaramba.Tests.NUnit.DataDriven
     }
 }
 ```
+
 Where calling the method ReadDataDriveFileCsv()
+
 ```csharp
 DataDrivenHelper.ReadDataDriveFileCsv(path, new[] { "user", "password" }, "credentialCsv");
 ```
+
 from its definitions:
+
 ```csharp
  public static IEnumerable<TestCaseData> ReadDataDriveFileCsv(string file, string[] diffParam, string testName)
 ```
-*file* - Full path to Excel DataDriveFile file
 
-*diffParam* - Values of listed parameters will be used in test case name.
+_file_ - Full path to Excel DataDriveFile file
 
-*testName* - Name of the test, use as prefix for test case name.
+_diffParam_ - Values of listed parameters will be used in test case name.
+
+_testName_ - Name of the test, use as prefix for test case name.
 
 Definition of class DataDrivenHelper can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs#L118)
 
 ### 1.3.3 Set tests to use test data from CSV file e.g:
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
 {
@@ -412,26 +450,30 @@ namespace Ocaramba.Tests.NUnit.Tests
                 this.DriverContext,
                 () => Assert.AreEqual(parameters["message"], formFormAuthentication.GetMessage));
         }
-        
+
      }
 ```
 
-Where 
+Where
+
 ```csharp
 [TestCaseSource(typeof(TestData), "CredentialsCSV")]
 ```
-*TestData* is a a class for relation between data driven tests and xlsx file from 1.3.2
 
-*"CredentialsCSV"* is a method from *TestData* class.
+_TestData_ is a a class for relation between data driven tests and xlsx file from 1.3.2
+
+_"CredentialsCSV"_ is a method from _TestData_ class.
 
 Names of test are set dynamically by the values of test data read from CSV file and testName property (testName + diffParam) e.g: creadentialCsv_test111_test222
 
 [[images/CsvTestNames.PNG]]
 
-### 1.3.4 If you want to execute any of your test repeatedly with different test data, just repeat 
-as many time as you need corresponding row in CSV file 
+### 1.3.4 If you want to execute any of your test repeatedly with different test data, just repeat
 
-### 1.3.5 Examples of implementation can be found here: 
+as many time as you need corresponding row in CSV file
+
+### 1.3.5 Examples of implementation can be found here:
+
 - [Tests class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/HerokuappTestsDataDrivenNUnit.cs)
 - [TestData class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/TestData.cs)
 - [DataDrivenHelper class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/DataDrivenHelper.cs)

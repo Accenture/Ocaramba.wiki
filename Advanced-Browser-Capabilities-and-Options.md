@@ -1,10 +1,11 @@
-In some scenarios, you may require more control over the browser capabilities or browser options you set.  You can achieve this by using the **CapabilitiesSet** event or **DriverOptionsSet** against the **DriverContext**.
+In some scenarios, you may require more control over the browser capabilities or browser options you set. You can achieve this by using the **CapabilitiesSet** event or **DriverOptionsSet** against the **DriverContext**.
 
-This event fires after all the capabilities or options have bee read from the configuration file, but before the driver is created.  It can be useful for creating runtime dependent capabilities or options.
+This event fires after all the capabilities or options have bee read from the configuration file, but before the driver is created. It can be useful for creating runtime dependent capabilities or options.
 
 Method CapabilitiesSet was removed in framework 3.1.8, please use DriverOptionsSet instead.
 
 ### Browser Capabilities
+
 ```csharp
 
 // SpecFlow example
@@ -16,7 +17,7 @@ public class ProjectTestBase : TestBase
     private readonly DriverContext driverContext = new DriverContext();
 
     /// <summary>
-    /// Initializes a new instance of the <see cref="ProjectTestBase"/> class.
+    /// Initializes a new instance of the <see cref="ProjectTestBase", class.
     /// </summary>
     /// <param name="scenarioContext"> Scenario Context </param>
     public ProjectTestBase(ScenarioContext scenarioContext)
@@ -28,7 +29,7 @@ public class ProjectTestBase : TestBase
         this.scenarioContext = scenarioContext;
         this.driverContext.CapabilitiesSet += DriverContext_CapabilitiesSet; ;
     }
-    
+
     private void DriverContext_CapabilitiesSet(object sender, CapabilitiesSetEventArgs args)
     {
         if (args == null || args.Capabilities == null)
@@ -89,6 +90,7 @@ public class ProjectTestBase : TestBase
 ```
 
 ### Browser Options
+
 ```csharp
 // NUnit example
     public class ProjectTestBase : TestBase
@@ -113,4 +115,5 @@ private void DriverContext_DriverOptionsSet(object sender, DriverOptionsSetEvent
             args.DriverOptions.SetLoggingPreference(LogType.Browser, OpenQA.Selenium.LogLevel.All);
         }
 ```
+
 Example can be found [here](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.Angular/ProjectTestBase.cs)

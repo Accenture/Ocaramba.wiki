@@ -1,13 +1,14 @@
 We are using [NLog](https://github.com/NLog/NLog) in our test framework for logging messages during test execution.
 
-Our framework allows to enable EventFiringWebDriver logs. It's disabled by default, to enable it: set in App.config EnableEventFiringWebDriver to "true" and set nlog trace level to  "trace" for at least one logger.
-```xml
-<add key="EnableEventFiringWebDriver" value="true"/>
+Our framework allows to enable EventFiringWebDriver logs. It's disabled by default, to enable it: set in App.config EnableEventFiringWebDriver to "true" and set nlog trace level to "trace" for at least one logger.
+
+```json
+"EnableEventFiringWebDriver" :true",
 ```
 
 NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/App.config).
 
-```xml
+```json
 <?xml version="1.0" encoding="utf-8"?>
 ...
 <nlog xmlns="http://www.nlog-project.org/schemas/NLog.xsd"
@@ -17,12 +18,12 @@ NLog is set in nlog section of [App.config](https://github.com/ObjectivityLtd/Oc
       throwExceptions="false"
       internalLogLevel="Off" internalLogFile="c:\temp\nlog-internal.log" >
     <targets>
-      <target name="logfile" xsi:type="File" fileName="${basedir}\Test.log" layout="${longdate}|${level}|${callsite}|${message}" />
-      <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${callsite}|${message}"/>
+      <target name="logfile" xsi:type="File" fileName="${basedir}\Test.log" layout="${longdate}|${level}|${callsite}|${message}" ,
+      <target name="console" xsi:type="ColoredConsole" layout="${longdate}|${level}|${callsite}|${message}",
     </targets>
     <rules>
-      <logger name="*" minlevel="Trace" writeTo="logfile" />
-      <logger name="*" minlevel="Debug" writeTo="console" />
+      <logger name="*" minlevel="Trace" writeTo="logfile" ,
+      <logger name="*" minlevel="Debug" writeTo="console" ,
     </rules>
   </nlog>
 ...

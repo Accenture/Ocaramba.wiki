@@ -1,7 +1,7 @@
 If you need to **compare files** generated during test execution of your application under test you can use for that **DataDriven mechanism** from **NUnit** framework.
-Let say that we are generating a set of files during test execution on **Live** environment and same set of files on **branch** (under development) environment. We can compare those files **in one test method**. 
+Let say that we are generating a set of files during test execution on **Live** environment and same set of files on **branch** (under development) environment. We can compare those files **in one test method**.
 
-All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. "test_weekly_report_**live**.csv" - "test_weekly_report_**branch**.csv". 
+All files in given folder will be find and paired. Files from each pair will be compared to each other. In order to be easily paired files from each pair should have the same name with different postfix e.g. "test*weekly_report***live**.csv" - "test*weekly_report***branch**.csv".
 [[images/ComparingFiles.png]]
 
 All pairs of files will be listed in results as separated tests, with test names the same as files names (without postfixes).
@@ -12,9 +12,10 @@ You can use [FilesHelper.RenameFile](http://objectivityltd.github.io/Ocaramba/ht
 
 As a tool for comparing different types of files you can use e.g. [Compare IT!](http://www.grigsoft.com/wincmp3.htm) (commercial software), it supports command line operations, so can be easily use in C# code, or you can implement your own class for comparing files.
 
-In Ocaramba.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests. 
+In Ocaramba.Tests.NUnit sub project you can find examples of comparing files by NUnit DataDriven tests.
 
 Test class [CompareFilesDataDrivenTests](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/Tests/CompareFilesDataDrivenTests.cs):
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
 {
@@ -63,6 +64,7 @@ namespace Ocaramba.Tests.NUnit.Tests
 ```
 
 NUnit DataDriven class [CompareFiles](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/DataDriven/CompareFiles.cs)
+
 ```csharp
 namespace Ocaramba.Tests.NUnit.DataDriven
 {
@@ -96,7 +98,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
         /// Get files to compare.
         /// </summary>
         /// <returns>
-        /// Pairs of files to compare <see cref="IEnumerable"/>.
+        /// Pairs of files to compare <see cref="IEnumerable",.
         /// </returns>
         private static IEnumerable<TestCaseData> FindFiles(FileType type)
         {
@@ -114,7 +116,7 @@ namespace Ocaramba.Tests.NUnit.DataDriven
 
                     TestCaseData data = new TestCaseData(liveFile.Name, fileNameBranch);
                     data.SetName(Regex.Replace(testCaseName, @"[.]+|\s+", "_"));
- 
+
                     Logger.Trace("file Name Short: {0}", testCaseName);
 
                     yield return data;
@@ -125,4 +127,4 @@ namespace Ocaramba.Tests.NUnit.DataDriven
 }
 ```
 
-[ProjectBaseConfiguration](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectBaseConfiguration.cs) class 
+[ProjectBaseConfiguration](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba.Tests.NUnit/ProjectBaseConfiguration.cs) class
