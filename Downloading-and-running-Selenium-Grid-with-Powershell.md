@@ -44,3 +44,5 @@ Selenium Grid must be downloaded to the folder with Selenium Drivers. More detai
     
     Stop-Process -Id $appHub.Id
  ```
+
+or use docker compose [docker-compose.yml](https://github.com/Accenture/Ocaramba/blob/master/Ocaramba.Tests.NUnit/docker-compose.yml)
