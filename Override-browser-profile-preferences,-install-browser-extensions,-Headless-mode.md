@@ -1,7 +1,6 @@
 Our framework supports overriding browser profile preferences set in [DriverContext class](https://github.com/ObjectivityLtd/Ocaramba/blob/master/Ocaramba/DriverContext.cs) or adding additional not included in our code, passing arguments to browsers and installing browser extensions. It can be done by adding settings in FirefoxPreferences, FirefoxArguments and FirefoxExtensions or ChromePreferences, ChromeArguments and ChromeExtensions sections of [appsettings.json](https://github.com/Accenture/Ocaramba/blob/master/Ocaramba.Tests.NUnit/appsettings.Linux.jsonn) file.
 
 ```json
-...
 "ChromeArguments": {
     "headless": "",
     "no-sandbox": "",
