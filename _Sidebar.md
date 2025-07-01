@@ -5,6 +5,7 @@
   - [Page Object class](Page-Object-class)
   - [ProjectTestBase class](ProjectTestBase-class)
   - [MsTest .runsettings .testsettings](MsTest-.runsettings-.testsettings)
+- [Ocaramba framework with Appium](Ocaramba-framework-with-Appium)
 - [Parallel tests execution](Selenium-Parallel-tests-execution)
 - [MsTest DataDriven tests from Xml and CSV files](MsTest-DataDriven-tests-from-Xml-and-CSV-files)
 - [NUnit DataDriven tests from Xml, CSV and Excel files](NUnit-DataDriven-tests-from-Xml,-CSV-and-Excel-files)
