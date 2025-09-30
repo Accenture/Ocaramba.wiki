@@ -1,8 +1,8 @@
-Our framework supports **parallel test execution** in one browser at the same time, how to enable it in your test project depends on selected **Unit** framework:
+The framework is specifically designed to support parallel test execution. It allows tests to run in parallel within a single browser instance, depending on the capabilities of the chosen unit testing framework. Additionally, it supports running tests across multiple browsers simultaneously, for example by using Selenium Grid.
 
 ### With Ocaramba.Tests.**NUnit**
 
-you have to add the attribute to the test classes _ParallelScope.Fixtures_ indicates that fixtures may be run in parallel with one another.
+To enable parallel execution of test fixtures, you need to add the ParallelScope.Fixtures attribute to your test classes. This attribute allows fixtures to run concurrently with one another. For parallel execution to take effect, you must have at least two distinct test classes marked with ParallelScope.Fixtures. Additionally, the tests within each class must be independent and must not interfere with each other when executed in parallel.
 
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
@@ -60,7 +60,7 @@ namespace Ocaramba.Tests.NUnit.Tests
 }
 ```
 
-More info about [NUnit Framework Parallel Test Execution](https://github.com/nunit/docs/wiki/Parallel-Test-Execution). Please notice that currently only Fixtures may be run in parallel with NUnit 3, more details [here](https://github.com/nunit/docs/wiki/Parallelizable-Attribute).
+More info about [NUnit Framework Parallel Test Execution](https://docs.nunit.org/articles/nunit/technical-notes/usage/Framework-Parallel-Test-Execution.html). Please notice that currently also methods may be run in parallel with NUnit 3, more details [here](https://docs.nunit.org/articles/nunit/writing-tests/attributes/parallelizable.html).
 
 ### With Ocaramba.Tests.**MsTest**
 
