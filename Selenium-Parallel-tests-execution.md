@@ -3,6 +3,7 @@ The framework is specifically designed to support parallel test execution. It al
 ### With Ocaramba.Tests.**NUnit**
 
 To enable parallel execution of test fixtures, you need to add the ParallelScope.Fixtures attribute to your test classes. This attribute allows fixtures to run concurrently with one another. For parallel execution to take effect, you must have at least two distinct test classes marked with ParallelScope.Fixtures. Additionally, the tests within each class must be independent and must not interfere with each other when executed in parallel.
+The number of tests that can run in parallel from features is also limited by the number of CPU cores available on your machine. More cores allow more tests from features to execute simultaneously.
 
 ```csharp
 namespace Ocaramba.Tests.NUnit.Tests
@@ -69,4 +70,11 @@ More details can be found here [MsTest .runsettings .testsettings](https://githu
 
 Please notice that Selenium **IEDriver** doesn't support test execution in parallel.
 
-Running tests in parallel on different browsers at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Ocaramba/wiki/Selenium-Grid-support). More details [here](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid/)
+### Running tests in parallel on different browsers
+at the same time is possible with [Selenium Grid or e.g BrowserStack ](https://github.com/ObjectivityLtd/Ocaramba/wiki/Selenium-Grid-support). More details [here](Cross-browser-parallel-test-execution-with-BrowserStack%5CSeleniumGrid/)
+
+### Running test in parallel in CI/CD 
+Using dotnet vstest with /Parallel Flag. The most common way to run tests in parallel is using the /Parallel flag with the dotnet vstest command:
+```
+dotnet vstest .\Ocaramba.Tests.NUnit\bin\Release\net8.0\Ocaramba.Tests.NUnit.dll /TestCaseFilter:"(TestCategory=Grid)" /Parallel /Logger:"trx;LogFileName=Ocaramba.Tests.EdgeChrominum.xml"
+```
