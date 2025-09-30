@@ -60,6 +60,7 @@ namespace Ocaramba.Tests.NUnit.Tests
     }
 }
 ```
+<img alt="image" src="https://github.com/user-attachments/assets/f87bbee8-ed45-4cef-bbe8-67f70720ece6" />
 
 More info about [NUnit Framework Parallel Test Execution](https://docs.nunit.org/articles/nunit/technical-notes/usage/Framework-Parallel-Test-Execution.html). Please notice that currently also methods may be run in parallel with NUnit 3, more details [here](https://docs.nunit.org/articles/nunit/writing-tests/attributes/parallelizable.html).
 
